@@ -1,15 +1,16 @@
 (function () {
   "use strict";
-  var E = window.Engine;
+  var E = window.Engine, F = window.Filters, UI = window.FilterUI;
   var index = E.buildIndex(window.CATALOG);
-  var STORE = "hc.state.v1", FONT = "hc.font";
+  var fidx = F.buildIndex(window.CATALOG, { categories: window.CATEGORIES, veg: window.VEG, synonyms: window.SYNONYMS });
+  var STORE = "hc.state.v1", FONT = "hc.font", FSTORE = "hc.filters.v1";
   var MEALS = ["lunch", "dinner"];
   var LABEL = { lunch: "Lunch", dinner: "Dinner" };
   var TITLES = { today: "Today", all: "All combinations", favs: "Favorites" };
 
   var state = load();
   var tab = TITLES[location.hash.slice(1)] ? location.hash.slice(1) : "today";
-  var filters = { meal: "any", q: "", lowOil: false, vegOnly: false, limit: 40 };
+  var fstore = loadFilters();
 
   function load() {
     try {
@@ -18,6 +19,24 @@
     } catch (e) { /* fall through */ }
     return E.emptyState();
   }
+  // Filter settings per tab plus the user's saved filters. Kept apart from the cooking history.
+  function loadFilters() {
+    var o = null;
+    try { o = JSON.parse(localStorage.getItem(FSTORE)); } catch (e) { /* ignore */ }
+    o = o || {};
+    var saved = Array.isArray(o.saved) ? o.saved.slice(0, 30).map(function (s) {
+      return { name: String((s && s.name) || "").slice(0, 40), f: F.sanitize(s && s.f) };
+    }).filter(function (s) { return s.name; }) : [];
+    return { all: F.sanitize(o.all), favs: F.sanitize(o.favs), today: F.sanitize(o.today), saved: saved };
+  }
+  function saveFilters() { try { localStorage.setItem(FSTORE, JSON.stringify(fstore)); } catch (e) { /* storage full or blocked */ } }
+  var savedApi = {
+    list: function () { return fstore.saved; },
+    add: function (name, f) { fstore.saved.push({ name: name.slice(0, 40), f: F.sanitize(f) }); fstore.saved = fstore.saved.slice(-30); saveFilters(); },
+    remove: function (i) { fstore.saved.splice(i, 1); saveFilters(); }
+  };
+  function acceptFn() { var pred = F.compile(fstore.today, fidx, state, E.todayStr()); return function (p) { return pred(p); }; }
+
   function save() { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch (e) { /* storage full or blocked */ } }
 
   // Tiny DOM helper. Uses textContent only, never innerHTML.
@@ -95,63 +114,75 @@
 
   function renderToday(view) {
     var date = E.todayStr();
-    var rerender = function () { render(); };
-    MEALS.forEach(function (meal) {
-      var keys = E.getSet(index, state, date, meal);
-      save();
-      view.appendChild(h("div", { class: "row" }, [
-        h("h2", { text: LABEL[meal] }),
-        h("button", { class: "primary", text: "Show new set", onclick: function () {
-          E.newSet(index, state, date, meal); save(); render();
-        } })
-      ]));
-      keys.forEach(function (k) { view.appendChild(card(index.byKey[k], meal, rerender)); });
-      if (keys.length < E.SET_SIZE) view.appendChild(h("p", { class: "note", text: "Only " + keys.length + " options match your rules right now." }));
+    var cards = h("div", {});
+    function draw() {
+      cards.textContent = "";
+      var accept = acceptFn();
+      MEALS.forEach(function (meal) {
+        var keys = E.getSet(index, state, date, meal, { accept: accept });
+        save();
+        cards.appendChild(h("div", { class: "row" }, [
+          h("h2", { text: LABEL[meal] }),
+          h("button", { class: "primary", text: "Show new set", onclick: function () {
+            E.newSet(index, state, date, meal, { accept: acceptFn() }); save(); draw();
+          } })
+        ]));
+        keys.forEach(function (k) { cards.appendChild(card(index.byKey[k], meal, draw)); });
+        if (keys.length < E.SET_SIZE) cards.appendChild(h("p", { class: "note", text: "Only " + keys.length + " options match your rules right now." }));
+      });
+    }
+    var panel = UI.mount({ mode: "today", f: fstore.today, idx: fidx, getState: function () { return state; }, today: E.todayStr,
+      basePairs: function () { return index.pairs; },
+      onChange: function () {
+        saveFilters();
+        var accept = acceptFn();
+        MEALS.forEach(function (meal) { E.newSet(index, state, date, meal, { accept: accept }); });
+        save(); draw();
+      } });
+    view.appendChild(panel.el);
+    view.appendChild(cards);
+    draw();
+  }
+
+  // Shows a filtered list. Without groups: one list with Show more. With groups: every group heading is visible,
+  // each group shows its first few combinations and a button to open the rest.
+  var GROUP_PEEK = 5;
+  function listView(box, res, limit, expanded, more, openGroup, refresh) {
+    box.textContent = "";
+    if (!res.list.length) { box.appendChild(h("p", { class: "empty", text: "No combinations match." })); return; }
+    var grouped = res.groups.length > 1 || (res.groups[0] && res.groups[0].label);
+    if (!grouped) {
+      res.list.slice(0, limit).forEach(function (p) { box.appendChild(card(p, null, refresh)); });
+      if (res.list.length > limit) box.appendChild(h("button", { class: "primary", text: "Show more", onclick: more }));
+      return;
+    }
+    res.groups.forEach(function (g) {
+      box.appendChild(h("h2", { text: g.label + " (" + g.items.length + ")" }));
+      var open = expanded[g.label], n = open ? g.items.length : Math.min(GROUP_PEEK, g.items.length);
+      g.items.slice(0, n).forEach(function (p) { box.appendChild(card(p, null, refresh)); });
+      if (g.items.length > n) box.appendChild(h("button", { class: "primary", text: "Show all " + g.items.length + " in " + g.label, onclick: function () { openGroup(g.label); } }));
     });
   }
 
-  function matches(p) {
-    if (filters.meal !== "any" && p.mt.indexOf(filters.meal) < 0) return false;
-    if (filters.vegOnly && p.egg) return false;
-    if (filters.lowOil && (p.fry > 0 || p.main.o === "high" || p.side.o === "high")) return false;
-    var q = filters.q.trim().toLowerCase();
-    if (q && (p.main.n + " " + p.side.n).toLowerCase().indexOf(q) < 0) return false;
-    return true;
+  function mountList(view, mode, f, basePairs, afterChange) {
+    var box = h("div", {}), limit = 40, expanded = {}, last = { groups: [], list: [] }, panel;
+    function draw() {
+      listView(box, last, limit, expanded, function () { limit += 40; draw(); }, function (label) { expanded[label] = true; draw(); }, function () { panel.refresh(); });
+    }
+    panel = UI.mount({ mode: mode, f: f, idx: fidx, getState: function () { return state; }, today: E.todayStr, basePairs: basePairs,
+      saved: mode === "all" ? savedApi : null,
+      onChange: function () { limit = 40; expanded = {}; saveFilters(); if (afterChange) afterChange(); },
+      onResult: function (res) { last = res; draw(); } });
+    view.appendChild(panel.el);
+    view.appendChild(box);
   }
 
-  function renderAll(view) {
-    var list = h("div", {});
-    var refresh = function () {
-      list.textContent = "";
-      var found = index.pairs.filter(matches);
-      list.appendChild(h("p", { class: "empty", text: found.length + " combinations" }));
-      found.slice(0, filters.limit).forEach(function (p) { list.appendChild(card(p, null, refresh)); });
-      if (found.length > filters.limit) {
-        list.appendChild(h("button", { class: "primary", text: "Show more", onclick: function () { filters.limit += 40; refresh(); } }));
-      }
-    };
-    var mealSel = h("select", { "aria-label": "Meal", onchange: function (e) { filters.meal = e.target.value; filters.limit = 40; refresh(); } },
-      [["any", "Lunch or dinner"], ["lunch", "Lunch only"], ["dinner", "Dinner only"]].map(function (o) {
-        return h("option", { value: o[0], text: o[1], selected: filters.meal === o[0] });
-      }));
-    var search = h("input", { type: "search", placeholder: "Search a dish", "aria-label": "Search a dish", value: filters.q, oninput: function (e) {
-      filters.q = e.target.value; filters.limit = 40; refresh();
-    } });
-    var low = h("input", { type: "checkbox", checked: filters.lowOil, onchange: function (e) { filters.lowOil = e.target.checked; filters.limit = 40; refresh(); } });
-    low.checked = filters.lowOil;
-    var veg = h("input", { type: "checkbox", checked: filters.vegOnly, onchange: function (e) { filters.vegOnly = e.target.checked; filters.limit = 40; refresh(); } });
-    veg.checked = filters.vegOnly;
-    view.appendChild(h("div", { class: "filters" }, [
-      search, mealSel, h("label", {}, [low, "Low oil, not fried"]), h("label", {}, [veg, "No egg"])
-    ]));
-    view.appendChild(list);
-    refresh();
-  }
+  function renderAll(view) { mountList(view, "all", fstore.all, function () { return index.pairs; }); }
 
   function renderFavs(view) {
-    var favs = state.favorites.map(function (k) { return index.byKey[k]; }).filter(Boolean);
-    if (!favs.length) { view.appendChild(h("p", { class: "empty", text: "No favorites yet. Tap the star on any combination." })); return; }
-    favs.forEach(function (p) { view.appendChild(card(p, null, render)); });
+    var favs = function () { return state.favorites.map(function (k) { return index.byKey[k]; }).filter(Boolean); };
+    if (!favs().length) { view.appendChild(h("p", { class: "empty", text: "No favorites yet. Tap the star on any combination." })); return; }
+    mountList(view, "favs", fstore.favs, favs);
   }
 
   function render() {

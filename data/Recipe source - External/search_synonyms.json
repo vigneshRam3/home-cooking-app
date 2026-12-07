@@ -1,0 +1,728 @@
+{
+ "version": 1,
+ "notes": "Each inner list is one equivalence group. When the user types any term in a group, expand the query to all terms in that group. Terms are lowercase ASCII. Spellings of Tamil, Kannada, Telugu, Malayalam and Hindi words vary a lot, so this list needs review by a native speaker. Use these only for search matching. Do not use them to infer diet: eggplant is a brinjal and is vegetarian, while the egg group only matches dishes where diet is egg.",
+ "groups": {
+  "dish_words": [
+   [
+    "sambar",
+    "sambhar",
+    "sambaar"
+   ],
+   [
+    "rasam",
+    "saaru",
+    "saru",
+    "charu"
+   ],
+   [
+    "kuzhambu",
+    "kulambu",
+    "kolambu",
+    "kozhambu",
+    "kuzhambhu",
+    "kulambhu"
+   ],
+   [
+    "poriyal",
+    "poriyel",
+    "porial",
+    "palya",
+    "thoran",
+    "upperi"
+   ],
+   [
+    "kootu",
+    "koottu",
+    "kuutu"
+   ],
+   [
+    "usili",
+    "usilli",
+    "paruppu usili"
+   ],
+   [
+    "masiyal",
+    "masial",
+    "mashed greens"
+   ],
+   [
+    "thuvaiyal",
+    "thuvayal",
+    "thogayal",
+    "thogaiyal",
+    "thovayal"
+   ],
+   [
+    "chutney",
+    "chatni"
+   ],
+   [
+    "pachadi",
+    "pacchadi"
+   ],
+   [
+    "dal",
+    "daal",
+    "dhal",
+    "paruppu",
+    "pappu",
+    "parippu",
+    "bele"
+   ],
+   [
+    "idli",
+    "idly",
+    "iddli"
+   ],
+   [
+    "dosa",
+    "dosai",
+    "dose",
+    "dosha"
+   ],
+   [
+    "uttapam",
+    "uthappam",
+    "oothappam",
+    "uttappa"
+   ],
+   [
+    "chapati",
+    "chapathi",
+    "roti",
+    "phulka",
+    "pulka",
+    "fulka"
+   ],
+   [
+    "paratha",
+    "parotta",
+    "porotta",
+    "parantha"
+   ],
+   [
+    "poori",
+    "puri"
+   ],
+   [
+    "pulao",
+    "pulav",
+    "pilaf",
+    "pulaav"
+   ],
+   [
+    "biryani",
+    "briyani",
+    "biriyani",
+    "biriani"
+   ],
+   [
+    "pongal",
+    "huggi",
+    "pongali"
+   ],
+   [
+    "upma",
+    "uppuma",
+    "uppittu",
+    "upittu"
+   ],
+   [
+    "sevai",
+    "idiyappam",
+    "string hoppers"
+   ],
+   [
+    "rice",
+    "sadam",
+    "sadham",
+    "saadam",
+    "chawal",
+    "anna",
+    "bath",
+    "bhath",
+    "sadhaam"
+   ],
+   [
+    "curd",
+    "thayir",
+    "dahi",
+    "yogurt",
+    "yoghurt",
+    "perugu",
+    "mosaru"
+   ],
+   [
+    "buttermilk",
+    "mor",
+    "moru",
+    "majjige",
+    "chaas"
+   ],
+   [
+    "papad",
+    "papadum",
+    "pappadam",
+    "appalam",
+    "happala",
+    "pappad"
+   ],
+   [
+    "pickle",
+    "urugai",
+    "oorugai",
+    "achar",
+    "uppinakai",
+    "avakaya"
+   ],
+   [
+    "pitlai",
+    "pitla",
+    "pitlay"
+   ],
+   [
+    "avial",
+    "aviyal"
+   ],
+   [
+    "fry",
+    "varuval",
+    "varuwal",
+    "roast",
+    "varattal"
+   ],
+   [
+    "curry",
+    "kari"
+   ],
+   [
+    "kurma",
+    "korma"
+   ],
+   [
+    "salna",
+    "salnaa"
+   ]
+  ],
+  "ingredient_words": [
+   [
+    "brinjal",
+    "kathirikai",
+    "kathirikkai",
+    "kathrikai",
+    "baingan",
+    "vankaya",
+    "vangi",
+    "badanekai",
+    "eggplant",
+    "aubergine"
+   ],
+   [
+    "okra",
+    "vendakkai",
+    "vendaikai",
+    "bendakaya",
+    "bhindi",
+    "ladies finger",
+    "lady finger",
+    "ladys finger"
+   ],
+   [
+    "potato",
+    "urulai",
+    "urulaikizhangu",
+    "urulai kizhangu",
+    "aloo",
+    "batata",
+    "bangaladumpa"
+   ],
+   [
+    "tomato",
+    "thakkali",
+    "tamatar",
+    "tamota"
+   ],
+   [
+    "onion",
+    "vengayam",
+    "vengaayam",
+    "pyaz",
+    "pyaaz",
+    "kanda",
+    "eerulli"
+   ],
+   [
+    "small onion",
+    "sambar onion",
+    "shallot",
+    "chinna vengayam"
+   ],
+   [
+    "coconut",
+    "thengai",
+    "thenga",
+    "nariyal",
+    "kobbari",
+    "kobri",
+    "narikela"
+   ],
+   [
+    "cabbage",
+    "muttaikose",
+    "muttai kose",
+    "patta gobi",
+    "kosu"
+   ],
+   [
+    "cauliflower",
+    "gobi",
+    "gobhi",
+    "phool gobi",
+    "cauli flower"
+   ],
+   [
+    "carrot",
+    "gajar",
+    "carrots"
+   ],
+   [
+    "beetroot",
+    "beet root",
+    "beet"
+   ],
+   [
+    "beans",
+    "french beans",
+    "green beans"
+   ],
+   [
+    "cluster beans",
+    "kothavarangai",
+    "kothavarakkai",
+    "gavar",
+    "guar",
+    "gorikayi"
+   ],
+   [
+    "broad beans",
+    "avarakkai",
+    "avarai"
+   ],
+   [
+    "bottle gourd",
+    "sorakkai",
+    "suraikkai",
+    "lauki",
+    "dudhi",
+    "sorekai",
+    "anapakaya"
+   ],
+   [
+    "ridge gourd",
+    "peerkangai",
+    "peerkankai",
+    "turai",
+    "turiya",
+    "heerekai"
+   ],
+   [
+    "snake gourd",
+    "pudalangai",
+    "pudalanga",
+    "padavalanga",
+    "padwal"
+   ],
+   [
+    "bitter gourd",
+    "pavakkai",
+    "pavaikkai",
+    "karela",
+    "hagalakai",
+    "bitter melon"
+   ],
+   [
+    "ash gourd",
+    "poosanikai",
+    "poosani",
+    "petha",
+    "kumbalanga",
+    "white pumpkin"
+   ],
+   [
+    "pumpkin",
+    "parangikai",
+    "parangi",
+    "kaddu",
+    "mathanga",
+    "kumbalakai"
+   ],
+   [
+    "ivy gourd",
+    "kovakkai",
+    "kovai",
+    "tindora",
+    "tendli",
+    "dondakaya"
+   ],
+   [
+    "raw banana",
+    "vazhakkai",
+    "vazhaikai",
+    "kaccha kela",
+    "plantain",
+    "raw plantain"
+   ],
+   [
+    "banana stem",
+    "vazhaithandu",
+    "vazhaiththandu",
+    "banana stalk"
+   ],
+   [
+    "banana flower",
+    "vazhaipoo",
+    "vazhaippoo",
+    "banana blossom"
+   ],
+   [
+    "drumstick",
+    "murungakkai",
+    "murungaikai",
+    "moringa",
+    "moringa pods"
+   ],
+   [
+    "drumstick leaves",
+    "murungai keerai",
+    "moringa leaves",
+    "moringa greens"
+   ],
+   [
+    "sweet potato",
+    "sakkaravalli kizhangu",
+    "shakarkandi",
+    "genasu"
+   ],
+   [
+    "yam",
+    "senai kizhangu",
+    "senaikizhangu",
+    "suran",
+    "elephant foot yam"
+   ],
+   [
+    "colocasia",
+    "seppankizhangu",
+    "seppan kizhangu",
+    "arbi",
+    "taro",
+    "chamadumpa"
+   ],
+   [
+    "raw papaya",
+    "pappali kai",
+    "papaya kai",
+    "kacha papita"
+   ],
+   [
+    "capsicum",
+    "kudaimilagai",
+    "kudai milagai",
+    "shimla mirch",
+    "bell pepper",
+    "green pepper"
+   ],
+   [
+    "green peas",
+    "pattani",
+    "matar",
+    "batani",
+    "peas"
+   ],
+   [
+    "chayote",
+    "chow chow",
+    "seemai kathirikai",
+    "chocho"
+   ],
+   [
+    "cucumber",
+    "vellarikai",
+    "vellarikkai",
+    "kheera",
+    "southekayi",
+    "dosakaya"
+   ],
+   [
+    "mushroom",
+    "kalaan",
+    "mushrooms",
+    "khumb"
+   ],
+   [
+    "raw mango",
+    "maangai",
+    "mangai",
+    "kacchi kairi",
+    "kairi",
+    "mamidikaya"
+   ],
+   [
+    "jackfruit",
+    "palakkai",
+    "chakka",
+    "kathal",
+    "halasu"
+   ],
+   [
+    "spinach",
+    "pasalai keerai",
+    "palak",
+    "palakura",
+    "pasalai"
+   ],
+   [
+    "amaranth",
+    "mulai keerai",
+    "thandu keerai",
+    "arai keerai",
+    "chaulai",
+    "thotakura"
+   ],
+   [
+    "fenugreek",
+    "venthayam",
+    "vendhayam",
+    "methi",
+    "menthi",
+    "menthulu"
+   ],
+   [
+    "greens",
+    "keerai",
+    "keera",
+    "soppu",
+    "saag",
+    "leafy vegetables"
+   ],
+   [
+    "gongura",
+    "pulicha keerai",
+    "roselle",
+    "sorrel leaves",
+    "pundi"
+   ],
+   [
+    "black chana",
+    "kondakadalai",
+    "kondai kadalai",
+    "kala chana",
+    "brown chickpeas"
+   ],
+   [
+    "chickpeas",
+    "chana",
+    "channa",
+    "chole",
+    "garbanzo",
+    "white chickpeas",
+    "kabuli chana",
+    "vellai kondakadalai"
+   ],
+   [
+    "kidney beans",
+    "rajma",
+    "rajmah"
+   ],
+   [
+    "green gram",
+    "pachai payaru",
+    "pasi payaru",
+    "moong",
+    "mung",
+    "whole moong",
+    "hesaru kalu",
+    "pesalu"
+   ],
+   [
+    "black eyed peas",
+    "karamani",
+    "lobia",
+    "alasande",
+    "thatta payaru",
+    "cowpeas"
+   ],
+   [
+    "horse gram",
+    "kollu",
+    "ulavalu",
+    "hurali",
+    "muthira"
+   ],
+   [
+    "field beans",
+    "mochai",
+    "mochchai",
+    "avarekalu"
+   ],
+   [
+    "peanut",
+    "verkadalai",
+    "groundnut",
+    "kadalekai",
+    "palli",
+    "moongphali",
+    "nelakadalai"
+   ],
+   [
+    "sesame",
+    "ellu",
+    "til",
+    "nuvvulu",
+    "gingelly"
+   ],
+   [
+    "ginger",
+    "inji",
+    "adrak",
+    "allam",
+    "shunti"
+   ],
+   [
+    "garlic",
+    "poondu",
+    "lahsun",
+    "velulli",
+    "vellulli"
+   ],
+   [
+    "lemon",
+    "elumichai",
+    "elumichchai",
+    "nimbu",
+    "nimmakaya",
+    "lime"
+   ],
+   [
+    "tamarind",
+    "puli",
+    "imli",
+    "chinta pandu",
+    "hunase"
+   ],
+   [
+    "curry leaves",
+    "karuveppilai",
+    "karivepillai",
+    "kadi patta",
+    "kariveppila"
+   ],
+   [
+    "coriander",
+    "kothamalli",
+    "dhania",
+    "cilantro",
+    "kothimbir",
+    "kottimeera"
+   ],
+   [
+    "mint",
+    "pudina",
+    "pudhina",
+    "puthina"
+   ],
+   [
+    "toor dal",
+    "thuvaram paruppu",
+    "tur dal",
+    "arhar",
+    "kandi pappu",
+    "togari bele"
+   ],
+   [
+    "moong dal",
+    "pasi paruppu",
+    "payatham paruppu",
+    "yellow moong",
+    "hesaru bele"
+   ],
+   [
+    "masoor dal",
+    "masoor",
+    "red lentils",
+    "malka masoor"
+   ],
+   [
+    "paneer",
+    "cottage cheese"
+   ],
+   [
+    "semolina",
+    "rava",
+    "sooji",
+    "suji",
+    "rawa"
+   ],
+   [
+    "finger millet",
+    "ragi",
+    "kezhvaragu",
+    "kelvaragu",
+    "nachni",
+    "mudde"
+   ],
+   [
+    "pearl millet",
+    "kambu",
+    "bajra",
+    "sajje"
+   ],
+   [
+    "foxtail millet",
+    "thinai",
+    "kangni",
+    "navane"
+   ],
+   [
+    "little millet",
+    "samai",
+    "kutki",
+    "saame"
+   ],
+   [
+    "sorghum",
+    "jowar",
+    "cholam",
+    "jolada",
+    "jonna"
+   ],
+   [
+    "flattened rice",
+    "aval",
+    "poha",
+    "avalakki",
+    "atukulu"
+   ],
+   [
+    "jaggery",
+    "vellam",
+    "gur",
+    "bellam",
+    "bella"
+   ],
+   [
+    "ghee",
+    "neyyi",
+    "nei",
+    "tuppa"
+   ],
+   [
+    "egg",
+    "muttai",
+    "mutta",
+    "anda",
+    "guddu"
+   ]
+  ]
+ }
+}

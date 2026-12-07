@@ -1,7 +1,7 @@
 // Cache-first service worker so the app works fully offline after the first visit.
 // Bump VERSION whenever any file changes so old caches are replaced.
-var VERSION = "hc-v1";
-var FILES = ["./", "index.html", "styles.css", "app.js", "engine.js", "data.js", "manifest.json", "icon-192.png", "icon-512.png"];
+var VERSION = "hc-v2";
+var FILES = ["./", "index.html", "styles.css", "app.js", "engine.js", "filters.js", "filterui.js", "data.js", "manifest.json", "icon-192.png", "icon-512.png"];
 
 self.addEventListener("install", function (e) {
   e.waitUntil(caches.open(VERSION).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));

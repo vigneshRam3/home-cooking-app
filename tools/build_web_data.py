@@ -9,6 +9,9 @@ OUT = ROOT / "web" / "data.js"
 
 dishes = json.loads((SRC / "dishes_catalog.json").read_text("utf-8"))
 pairings = json.loads((SRC / "pairings.json").read_text("utf-8"))
+categories = json.loads((SRC / "categories.json").read_text("utf-8"))
+synonyms = json.loads((SRC / "search_synonyms.json").read_text("utf-8"))
+vegetables = json.loads((SRC / "vegetable_matrix.json").read_text("utf-8"))
 
 # Drop dishes the supplier flagged as possibly outside the strict Indian-cuisine rule.
 def dropped(d):
@@ -43,10 +46,27 @@ for i, d in kept.items():
         continue
     out_dishes.append({"id": i, "n": d["name_en"], "r": d["role"], "d": d["diet"], "m": d["method"],
                        "o": d.get("oil_level", "medium"), "s": d.get("dish_style", ""), "g": d.get("region", ""),
-                       "mt": d["meal_types"], "k": d.get("key_ingredients", []), "sw": d.get("serve_with", [])})
+                       "mt": d["meal_types"], "k": d.get("key_ingredients", []), "sw": d.get("serve_with", []),
+                       "ct": d.get("category", ""), "sb": d.get("subcategory", ""), "pi": d.get("primary_ingredient", ""),
+                       "md": 1 if "modern" in " ".join(d.get("flags", [])).lower() else 0})
 
 data = {"dishes": out_dishes, "pairs": pairs}
+
+# Category tree for the filter chips (ids match dish "ct" and "sb").
+cats_out = [{"id": c["id"], "label": c["label"], "role": c["role"],
+             "subs": [{"id": s["id"], "label": s["label"]} for s in c["subcategories"]]} for c in categories]
+
+# Vegetable picker: only ingredients that at least one shipped dish uses as its main ingredient.
+used_pi = {d["pi"] for d in out_dishes}
+veg_out = [{"k": v["key"], "n": v["name"], "f": v["category"], "a": v["aliases"]} for v in vegetables if v["key"] in used_pi]
+
+# Search synonyms: flat list of equivalence groups.
+syn_out = [g for grp in synonyms["groups"].values() for g in grp]
+
+def js(name, obj):
+    return "window." + name + " = " + json.dumps(obj, ensure_ascii=False, separators=(",", ":")) + ";\n"
+
 OUT.parent.mkdir(exist_ok=True)
-OUT.write_text("window.CATALOG = " + json.dumps(data, ensure_ascii=False, separators=(",", ":")) + ";\n", "utf-8")
+OUT.write_text(js("CATALOG", data) + js("CATEGORIES", cats_out) + js("VEG", veg_out) + js("SYNONYMS", syn_out), "utf-8")
 print(f"wrote {OUT} ({OUT.stat().st_size // 1024} KB), mains={sum(d['r']=='main' for d in out_dishes)}, "
       f"sides={sum(d['r']=='side' for d in out_dishes)}")
