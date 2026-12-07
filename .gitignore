@@ -6,21 +6,7 @@ __pycache__/
 # Pipeline cache (raw downloads can be regenerated)
 data/cache/
 
-# Android / Gradle
-android/.gradle/
-android/build/
-android/app/build/
-android/local.properties
-*.iml
-.idea/
-captures/
-.externalNativeBuild/
-.cxx/
-
 # Signing and secrets - never commit
-*.jks
-*.keystore
-keystore.properties
 .env
 *.pem
 
