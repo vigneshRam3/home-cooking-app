@@ -17,7 +17,8 @@ from schema import Dish, Ingredient, Source
 API = "https://en.wikibooks.org/w/api.php"
 HEADERS = {"User-Agent": "HomeCookingApp/0.1 (personal, non-commercial project)"}
 CACHE = Path(__file__).resolve().parent.parent / "data" / "cache"
-CATEGORIES = ["Category:Indian recipes"]
+CATEGORIES = ["Category:Indian recipes", "Category:South Indian recipes", "Category:Dal recipes",
+              "Category:Recipes for curry"]
 LICENSE = "CC BY-SA 4.0"
 
 UNITS = r"(?:cups?|tbsp|tablespoons?|tsp|teaspoons?|g|grams?|kg|ml|l|litres?|liters?|oz|ounces?|lb|pounds?|" \
@@ -27,7 +28,11 @@ ING_RE = re.compile(rf"^(?P<q>{QTY}(?:\s*[-–to]+\s*{QTY})?)\s*(?P<u>{UNITS}\b)
 
 
 def _get(params: dict) -> dict:
-    r = requests.get(API, params={**params, "format": "json", "formatversion": 2}, headers=HEADERS, timeout=30)
+    for attempt in range(6):
+        r = requests.get(API, params={**params, "format": "json", "formatversion": 2}, headers=HEADERS, timeout=30)
+        if r.status_code != 429:
+            break
+        time.sleep(min(int(r.headers.get("Retry-After", 10)), 60) * (attempt + 1))
     r.raise_for_status()
     time.sleep(0.3)
     return r.json()
@@ -133,7 +138,9 @@ def parse_page(title: str, revid: int, wikitext: str) -> Dish:
         flags.append("some ingredient quantities missing")
 
     rejected = None
-    if diet == "non_veg":
+    if not re.search(r"India", wikitext):
+        rejected = "not clearly Indian"
+    elif diet == "non_veg":
         rejected = "contains meat/fish"
     elif course != "meal":
         rejected = f"course is {course}"

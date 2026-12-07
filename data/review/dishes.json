@@ -1,5 +1,89 @@
 [
  {
+  "id": "wb-appam-fermented-rice-pancake",
+  "name_en": "Appam (Fermented Rice Pancake)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "sauteed",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1½ cups uncooked white rice",
+    "quantity": "1½",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "1½ cups fresh grated coconut",
+    "quantity": "1½",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon sugar",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "1 teaspoon salt, or to taste",
+    "quantity": "1",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "2 tablespoons white rice, cooked",
+    "quantity": "2",
+    "unit": "tablespoons"
+   },
+   {
+    "group": null,
+    "text": "water for soaking rice, and 2 to 2½ cups for grinding",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "½ teaspoon yeast or kefir, to start the ferment (optional)",
+    "quantity": "½",
+    "unit": "teaspoon"
+   }
+  ],
+  "steps": [
+   "Soak the raw rice in water.",
+   "Grind the soaked rice until about ¼ ground.",
+   "Add the grated coconut along with a little water and continue grinding.",
+   "Add the sugar, cooked rice and yeast or kefir, and keep grinding until the whole mixture becomes smooth. It should be thinner than pancake batter.",
+   "Transfer it to a wide open container and leave it to rise overnight.",
+   "The next morning, add salt and refrigerate the batter until use.",
+   "To fry the appams, use a tava or a small bowl-shaped pan with either a non-stick coating or a little oil (coconut or any other refined oil) or ghee.",
+   "Pour a full serving spoon of batter into the middle of the pan and swirl it around a single time so that a little of the batter sticks to the sides.",
+   "Cover the pan with a hot lid and remove the appam with a spatula after 2–3 minutes, when it becomes slightly browned around the edges. It should be round, with a thick centre and thin, lacy edges."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AAppam_%28Fermented_Rice_Pancake%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AAppam_%28Fermented_Rice_Pancake%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4519100
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": null
+ },
+ {
   "id": "wb-baingan-bartha-south-indian-eggplant-with-chili-ii",
   "name_en": "Baingan Bartha (South Indian Eggplant with Chili) II",
   "name_ta": null,
@@ -184,6 +268,248 @@
   "rejected_reason": null
  },
  {
+  "id": "wb-banana-curry",
+  "name_en": "Banana Curry",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "other",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": "4 servings",
+  "ingredients": [
+   {
+    "group": null,
+    "text": "750 g banana (slightly unripe)",
+    "quantity": "750",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "½ teaspoon cumin seeds",
+    "quantity": "½",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "½ teaspoon turmeric powder",
+    "quantity": "½",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "½ teaspoon garam masala or good curry powder",
+    "quantity": "½",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "2 teaspoons lemon juice",
+    "quantity": "2",
+    "unit": "teaspoons"
+   },
+   {
+    "group": null,
+    "text": "½ glass of milk",
+    "quantity": "½",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "4 tablespoons double cream",
+    "quantity": "4",
+    "unit": "tablespoons"
+   },
+   {
+    "group": null,
+    "text": "½ teaspoon chile pepper powder",
+    "quantity": "½",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "30 g butter",
+    "quantity": "30",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "some salt",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Cut banana in 2 cm slices.",
+   "Add milk, cream, garam masala (or curry) powder, chili, and lemon (add some salt) to the bananas.",
+   "Melt butter, add cumin seeds and turmeric, and cook at medium low for a couple of minutes until a fragrant smell develops.",
+   "Add bananas and their sauce.",
+   "Cook on a gentle flame until ready (depends on banana's ripeness)&#8212;do not overcook."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ABanana_Curry",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ABanana_Curry&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517517
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
+  "id": "wb-bangladesh-curry",
+  "name_en": "Bangladesh Curry",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "4–6 medium tomatoes",
+    "quantity": "4–6",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 medium onion",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "4 tbsp vegetable oil",
+    "quantity": "4",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "3 cm (1-inch) piece ginger root",
+    "quantity": "3",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 garlic cloves",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1–2 mild green chillies",
+    "quantity": "1–2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tsp ground coriander",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 tsp ground cumin",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "¼ tsp ground turmeric",
+    "quantity": "¼",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "Salt",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Freshly-ground black pepper",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "100 ml (3½ fl oz) water",
+    "quantity": "100",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "1 free-range chicken, jointed into 8 pieces, or 8 thighs and/or drumsticks",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 tbsp yoghurt",
+    "quantity": "2",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "1 lime (or lemon)",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 small bunch of coriander leaves",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Cooked rice, to serve",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "To skin the tomatoes, nick the skin of each tomato with the point of a sharp knife, then put the tomatoes in a bowl next to the sink and pour over some very hot water from the kettle to cover. Count to 20, then carefully pour away the water. When the tomatoes are cool enough to handle, peel away the skin, halve the tomatoes, squeeze out most of the pips and juice into an empty bowl, and discard. Chop the flesh roughly and put it down on a plate to one side.",
+   "Peel and finely chop the onion. Fry the onion in the vegetable oil in a large heavy-based saucepan over low to medium heat for about 10 minutes, stirring from time to time so that it turns an even golden brown. Watch carefully to make sure it doesn't burn.",
+   "Meanwhile, peel and finely chop the ginger and the garlic.",
+   "Slit the chilli using a sharp knife. Slice the flesh away from the cluster of seeds in the middle. Avoid touching any part of the chilli with your fingers if you can, as it is very easy to get chilli in your eyes, and that will sting. You can use a fork to hold the chilli down or wear rubber gloves. Chop the chilli finely.",
+   "Measure the ground spices into a teacup. Add the ginger, garlic and chilli to the pan, stir them around and fry for another minute or so. If you want your curry to be hot as well as spicy, include some or all of the chilli seeds. Then add the spices in the cup into the onions. Fry the spices for a minute or two, stirring all the time so that they do not stick. Add some salt and freshly ground black pepper.",
+   "Pour in the water and the tomatoes, bring to the boil, turn down the heat a little and let the sauce simmer for 5–10 minutes.",
+   "Add the chicken pieces to the pan and stir them around so they are covered with the sauce. Put the lid on the pan, turn the heat down and let the chicken cook for 30–40 minutes, stirring occasionally. Chicken thighs will take longer to cook than breast pieces.",
+   "Now add the yoghurt to the chicken and stir it in. When the sauce is gently bubbling again, scoop up a little in a teaspoon, blow it cool and taste it. The sauce will probably taste quite sweet because of the tomatoes. Cut the lime in half and squeeze its juice into the sauce. Stir and taste again, and decide whether you want to add the second half.",
+   "Finally, chop the fresh coriander leaves and sprinkle them on to the curry just before you serve it with the rice."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ABangladesh_Curry",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ABangladesh_Curry&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4518850
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
   "id": "wb-basic-indian-tomato-gravy",
   "name_en": "Basic Indian Tomato Gravy",
   "name_ta": null,
@@ -279,6 +605,326 @@
    "cooking method low confidence"
   ],
   "rejected_reason": "course is basic_prep"
+ },
+ {
+  "id": "wb-basin-ki-kadi-sindhi-chickpea-flour-curry",
+  "name_en": "Basin Ki Kadi (Sindhi Chickpea Flour Curry)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": "2",
+  "ingredients": [
+   {
+    "group": null,
+    "text": "Oil",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tbsp cumin seeds and mustard seeds",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "Curry leaves",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "4–5 pieces finely-chopped chiles",
+    "quantity": "4–5",
+    "unit": "pieces"
+   },
+   {
+    "group": null,
+    "text": "200 g besan (chickpea flour)",
+    "quantity": "200",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "500 ml water",
+    "quantity": "500",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "Finely-chopped coriander leaves",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "3 average sized tomatoes, chopped",
+    "quantity": "3",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Salt",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Red chile powder",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Turmeric",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Heat oil in a skillet, and add the cumin seeds, mustard seeds, curry leaves, and chiles. Fry for a few minutes.",
+   "Stir in the besan. Cook, stirring, until the besan turns golden.",
+   "Mix in the water, and continue stirring for at least 5 minutes.",
+   "Mix in the coriander leaves, tomatoes, salt, chili powder, and turmeric. Simmer until thick.",
+   "Serve hot with white rice and fried potatoes."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ABasin_Ki_Kadi_%28Sindhi_Chickpea_Flour_Curry%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ABasin_Ki_Kadi_%28Sindhi_Chickpea_Flour_Curry%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4615156
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
+  "id": "wb-bean-and-rice-bake",
+  "name_en": "Bean and Rice Bake",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "baked",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "⅓ cup olive oil",
+    "quantity": "⅓",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "2 onions, cut into chunks",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "3 tomatoes, cut into large chunks",
+    "quantity": "3",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Several carrots, cut into large chunks",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 can chickpeas or black beans",
+    "quantity": "1",
+    "unit": "can"
+   },
+   {
+    "group": null,
+    "text": "Other vegetables (e.g. zucchini, bell pepper, etc), cut into chunks",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon curry powder",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "5–10 cloves garlic",
+    "quantity": "5–10",
+    "unit": "cloves"
+   },
+   {
+    "group": null,
+    "text": "Spices (suggested: paprika, cumin, ground chile or chili powder, ground oregano)",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 cup basmati rice",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "750 ml red wine",
+    "quantity": "750",
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Preheat oven to 250°F.",
+   "Heat 1 tablespoon of olive oil in a saucepan.",
+   "Stir in curry powder and rice. Fry briefly (about 5 minutes) while stirring to lightly brown the rice.",
+   "Combine vegetables, spices, and garlic in a baking dish with a cover. Stir in rice mixture, beans, and half the wine. Stir briefly to mix, and make sure some at least some rice is on top.",
+   "Add the rest of the olive oil to the dish, and add enough water or wine until all vegetables, beans, and rice are submerged in liquid.",
+   "Cover the dish and place in the oven. Let bake for a couple hours, periodically checking to see if rice is soft.",
+   "Serve hot."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ABean_and_Rice_Bake",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ABean_and_Rice_Bake&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517518
+  },
+  "flags": [
+   "meal type guessed",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
+  "id": "wb-beef-curry",
+  "name_en": "Beef Curry",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1 lb (450 g) minced (ground) beef",
+    "quantity": "1",
+    "unit": "lb"
+   },
+   {
+    "group": null,
+    "text": "1 onion",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 bell pepper or 1 cup (200 g) frozen mixed bell peppers",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Curry powder to taste",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 beef stock cube, crumbled",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 Tbsp tomato purée",
+    "quantity": "2",
+    "unit": "Tbsp"
+   },
+   {
+    "group": null,
+    "text": "1.5 cups rice",
+    "quantity": "1.5",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "2.75 cups water",
+    "quantity": "2.75",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "1 lemon, juiced",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": "Optional",
+    "text": "1 Tbsp mango chutney",
+    "quantity": "1",
+    "unit": "Tbsp"
+   },
+   {
+    "group": "Optional",
+    "text": "1 teaspoon paprika",
+    "quantity": "1",
+    "unit": "teaspoon"
+   }
+  ],
+  "steps": [
+   "Peel and chop the onion and pepper.",
+   "Brown the ground beef in a pan and add the curry powder.",
+   "Add the chopped onion and pepper to the pan, and fry this for one minute.",
+   "Add the crumbled stock cube, tomato purée, mango chutney and paprika to the pan and stir.",
+   "Add water into the pan till it covers the mixture.",
+   "Bring to a boil and simmer for 1 hour stirring every 10 minutes.",
+   "Meanwhile, bring the rice to a boil in the 2.75 cups of water.",
+   "If you would like the rice to be yellow, add a small amount of tumeric.",
+   "Immediately cover and reduce heat to a minimum and allow to cook for 10 minutes.",
+   "Turn off heat and allow to rest for 10 minutes.",
+   "Add lemon juice to the rice.",
+   "Fluff with a spoon or fork.",
+   "Put the rice on a plate with the curry on top. You may wish to mold the rice for a nicer presentation."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ABeef_Curry",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ABeef_Curry&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517520
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-bengal-potatoes",
@@ -870,6 +1516,149 @@
   "rejected_reason": "course is snack"
  },
  {
+  "id": "wb-burmese-pork-curry",
+  "name_en": "Burmese Pork Curry",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "steamed",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "8 dried red chillis",
+    "quantity": "8",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2.5 cm fresh root ginger, crushed",
+    "quantity": "2.5",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Lemongrass stalks, finely chopped",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "15 ml (1 tbsp) fresh galangal, chopped",
+    "quantity": "15",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "15 ml (1 tbsp) shrimp paste",
+    "quantity": "15",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "30 ml (2 tbsp) fine brown sugar",
+    "quantity": "30",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "675 g pork, diced into chunks",
+    "quantity": "675",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "600 ml (2½ cup) water",
+    "quantity": "600",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "10 ml (2 tsp) ground turmeric",
+    "quantity": "10",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "5 ml (1 tsp) dark soy sauce",
+    "quantity": "5",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "200 g French (green) beans",
+    "quantity": "200",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "5 ml (1 tsp) brown sugar",
+    "quantity": "5",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "45 ml (3 tbsp) tamarind juice or 5 ml (1 tsp) tamarind pulp concentrate",
+    "quantity": "45",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "15 ml (1 tbsp) minced garlic",
+    "quantity": "15",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "4 shallots, finely chopped",
+    "quantity": "4",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "15 ml (1 tbsp) fish sauce",
+    "quantity": "15",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "Fresh red chillis, to garnish",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Soak the dried chilli in warm water for 20 minutes.",
+   "Crush the ginger, chilli, lemongrass, and galangal in a mortar and pestle until they form a coarse paste.",
+   "Add the shrimp paste and fine sugar, and continue grinding to a dark grainy paste.",
+   "Place the pork in a wok or large frying pan over medium heat, and stir in the curry paste until the meat is well coated.",
+   "Cook the pork over a low heat, stirring occasionally, until the meat changes colour and renders some of its fat, and the curry has started to release its aroma.",
+   "Stir in the turmeric, water, and soy sauce, then simmer gently, uncovered, for 40 minutes until the meat is tender.",
+   "Steam the beans separately for about 10 minutes.",
+   "Stir the sugar, tamarind, garlic, shallots, and fish sauce into the meat until the sugar and tamarind are dissolved.",
+   "Garnish with the fresh chillis and steamed beans, and serve immediately."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ABurmese_Pork_Curry",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ABurmese_Pork_Curry&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4535155
+  },
+  "flags": [
+   "meal type guessed",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
   "id": "wb-buttermilk-curry-soup-kadi-pakora",
   "name_en": "Buttermilk Curry Soup (Kadi Pakora)",
   "name_ta": null,
@@ -1000,6 +1789,184 @@
    "some ingredient quantities missing"
   ],
   "rejected_reason": "course is snack"
+ },
+ {
+  "id": "wb-california-curry-chicken",
+  "name_en": "California Curry Chicken",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": "Meat and vegetables",
+    "text": "4 tbsp cooking oil",
+    "quantity": "4",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Meat and vegetables",
+    "text": "1 cup diced yellow onions",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": "Meat and vegetables",
+    "text": "2 tsp minced garlic",
+    "quantity": "2",
+    "unit": "tsp"
+   },
+   {
+    "group": "Meat and vegetables",
+    "text": "1 lb boneless chicken meat, cut into cubes",
+    "quantity": "1",
+    "unit": "lb"
+   },
+   {
+    "group": "Meat and vegetables",
+    "text": "6 small potatoes, peeled, quartered, and cooked (boiled, baked, or steamed)",
+    "quantity": "6",
+    "unit": null
+   },
+   {
+    "group": "Spices",
+    "text": "4 tbsp mild curry powder",
+    "quantity": "4",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Spices",
+    "text": "1 tbsp chile powder",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Spices",
+    "text": "1 tbsp paprika",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Spices",
+    "text": "1 tsp ground cumin",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Spices",
+    "text": "1 tsp garlic powder",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Spices",
+    "text": "2 tsp cardamom powder",
+    "quantity": "2",
+    "unit": "tsp"
+   },
+   {
+    "group": "Spices",
+    "text": "1 tsp turmeric powder",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Spices",
+    "text": "1 tsp mustard powder",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Spices",
+    "text": "¼ tsp ground cinnamon",
+    "quantity": "¼",
+    "unit": "tsp"
+   },
+   {
+    "group": "Spices",
+    "text": "1 bay leaf",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": "Sauce",
+    "text": "1 ½ cups (12 oz) coconut milk",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": "Sauce",
+    "text": "3 cups water",
+    "quantity": "3",
+    "unit": "cups"
+   },
+   {
+    "group": "Sauce",
+    "text": "1 cup yogurt",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": "Sauce",
+    "text": "1 can (12 oz) diced tomatoes, with liquid",
+    "quantity": "1",
+    "unit": "can"
+   },
+   {
+    "group": "Sauce",
+    "text": "4 tbsp butter",
+    "quantity": "4",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Thickener",
+    "text": "¼–½ cup of instant mashed potato flakes",
+    "quantity": "¼–½",
+    "unit": "cup"
+   },
+   {
+    "group": "Thickener",
+    "text": "Salt to taste",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": "Thickener",
+    "text": "Pepper to taste",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Heat cooking oil in a 4-quart stockpot.",
+   "Add onions and garlic. Fry for about 1 minute.",
+   "Add chicken. Stir-fry for about 5 minutes.",
+   "Add cooked potatoes.",
+   "Add all the spices, and stir to coat chicken and potatoes. Cook for about 5 minutes more.",
+   "Add sauce ingredients, stir well, bring to a simmer, and cook for 10 minutes.",
+   "Add ¼ cup of mashed potato flakes, and stir until curry is thickened. If a thicker curry is desired, add additional potato flakes a tablespoon at a time until desired thickness is achieved.",
+   "Add salt and pepper to taste."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ACalifornia_Curry_Chicken",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ACalifornia_Curry_Chicken&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4615131
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "contains meat/fish"
  },
  {
   "id": "wb-chakarai-pongal-sweet-rice-and-black-gram-pudding",
@@ -2118,6 +3085,137 @@
   "rejected_reason": "contains meat/fish"
  },
  {
+  "id": "wb-chicken-and-black-eyed-pea-stew",
+  "name_en": "Chicken and Black-eyed Pea Stew",
+  "name_ta": null,
+  "role": "unknown",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": "6–8",
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1 cup of dry black-eyed peas (or about 2 cups canned)",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "2–3 tbsp vegetable oil or chicken fat",
+    "quantity": "2–3",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "2 medium (~2 cups) chopped white or red onions",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 ea. (~2 cups) chopped carrots",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 stalk (~½–1 cup) chopped celery including the leaves",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "6 cloves garlic, minced",
+    "quantity": "6",
+    "unit": "cloves"
+   },
+   {
+    "group": null,
+    "text": "1–2 tbsp minced ginger",
+    "quantity": "1–2",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "½ tsp salt",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 tsp black pepper, preferably freshly-crushed peppercorns",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 cup uncooked long-grained rice, preferably brown rice",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "2 cups chicken stock, canned tomato liquid, water, or vegetable stock",
+    "quantity": "2",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "2 cups canned tomatoes (crushed or diced), or 1 pound diced fresh tomatoes.",
+    "quantity": "2",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "1 pound bone-in chicken meat (e.g. two chicken legs)",
+    "quantity": "1",
+    "unit": "pound"
+   },
+   {
+    "group": null,
+    "text": "2 medium to hot chile peppers (optional)",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 tsp curry powder stirred into the juice of ½ lemon",
+    "quantity": "2",
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "If using dry black-eyed peas, wash them, then cook for 20 minutes or until al dente. When done, drain.",
+   "Meanwhile, sauté onions, carrots, and celery in oil for 5 minutes.",
+   "Add garlic, ginger, salt, and pepper, and sauté for 2 more minutes.",
+   "Stir rice into vegetable mix.",
+   "Add stock and tomatoes, then bring to a boil.",
+   "Add the cooked black-eyed peas.",
+   "Add meat, cook a further 5 minutes, turn heat to low, and let simmer for 30–40 minutes. The stew is ready when the rice is soft.",
+   "Add chili peppers and curry-lemon paste, then cook for 10 more minutes. Serve hot."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AChicken_and_Black-eyed_Pea_Stew",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AChicken_and_Black-eyed_Pea_Stew&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4518586
+  },
+  "flags": [
+   "meal type guessed",
+   "role (main/side) unclear",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
   "id": "wb-chickpea-curry-masaledaar-chole",
   "name_en": "Chickpea Curry (Masaledaar Chole)",
   "name_ta": null,
@@ -2229,6 +3327,105 @@
    "some ingredient quantities missing"
   ],
   "rejected_reason": null
+ },
+ {
+  "id": "wb-chola-and-roti",
+  "name_en": "Chola and Roti",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "dinner",
+   "lunch"
+  ],
+  "servings": "4",
+  "ingredients": [
+   {
+    "group": null,
+    "text": "250 g dried chana dal",
+    "quantity": "250",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "2 average-size onions, finely chopped",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Vegetable oil",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "200 g chopped tomatoes",
+    "quantity": "200",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "5–8 green chiles, finely chopped",
+    "quantity": "5–8",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "20 g minced ginger",
+    "quantity": "20",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "50 g finely-chopped coriander leaves",
+    "quantity": "50",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "Salt to taste",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tbsp pepper",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "1 tbsp red chile powder",
+    "quantity": "1",
+    "unit": "tbsp"
+   }
+  ],
+  "steps": [
+   "Soak the chana dal in water overnight.",
+   "Drain the chana dal, and pressure cook them until tender. Drain.",
+   "Fry the onions in hot oil until golden brown. Add the tomatoes, and fry until the oil separates out.",
+   "Add chiles, ginger, salt, and drained chana dal. Boil for 1–2 minutes.",
+   "Stir in pepper and garam masala. Garnish with coriander leaves.",
+   "Serve hot with naan or roti."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AChola_and_Roti",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AChola_and_Roti&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4515531
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-cholley-chickpea-curry",
@@ -2437,6 +3634,102 @@
    "cooking method low confidence"
   ],
   "rejected_reason": null
+ },
+ {
+  "id": "wb-chuu-chee-fish",
+  "name_en": "Chuu Chee Fish",
+  "name_ta": null,
+  "role": "unknown",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "650 g whole bream or similar fish",
+    "quantity": "650",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "1 metric cup vegetable oil (reserve 1 tablespoon for stir-frying curry paste)",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 teaspoon of kaeng chu chee curry paste",
+    "quantity": "1",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "6 dried Kaffir lime leaves",
+    "quantity": "6",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 metric cup coconut milk",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon (warning: perhaps the metric 20 mL one) fish sauce",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "1 teaspoon sugar",
+    "quantity": "1",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "Fresh cilantro",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 fresh red chile pepper",
+    "quantity": "1",
+    "unit": null
+   }
+  ],
+  "steps": [
+   "In a wok or large frypan, over high heat, fry fish using most of the vegetable oil, until golden on one side. It will take about 5 minutes.",
+   "Lower heat and, using tongs, gently turn fish over.",
+   "Turn up heat again and cook until golden. Using tongs again, lift fish gently onto a serving plate.",
+   "In the wok, gently stir-fry the curry-paste and lime leaves in remaining tablespoon of oil.",
+   "Add coconut milk and fish sauce. Simmer for about 5 minutes.",
+   "Add sugar and simmer for another 5 minutes.",
+   "Taste to see if extra coconut milk, fish sauce, or sugar is required.",
+   "Pour sauce over fish and garnish with cilantro and chopped chili peppers."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AChuu_Chee_Fish",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AChuu_Chee_Fish&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4523461
+  },
+  "flags": [
+   "meal type guessed",
+   "role (main/side) unclear",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-coconut-barfi",
@@ -2680,6 +3973,96 @@
   "rejected_reason": null
  },
  {
+  "id": "wb-coconut-rice-indian",
+  "name_en": "Coconut Rice (Indian)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "sauteed",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": "4–6",
+  "ingredients": [
+   {
+    "group": null,
+    "text": "2 teaspoons oil",
+    "quantity": "2",
+    "unit": "teaspoons"
+   },
+   {
+    "group": null,
+    "text": "1 teaspoon black mustard seed",
+    "quantity": "1",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "½ cup fresh/frozen grated coconut or dry coconut flakes",
+    "quantity": "½",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "2 dry red chiles",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "7–10 curry leaves",
+    "quantity": "7–10",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 teaspoon chana dhal",
+    "quantity": "1",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "Salt to taste",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "A few cashews",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "5–7 cups of cooked, cooled white long-grain rice (light and fluffy)",
+    "quantity": "5–7",
+    "unit": "cups"
+   }
+  ],
+  "steps": [
+   "Heat the oil with the mustard seeds in a covered sauté pan.",
+   "When the mustard seeds have finished popping, add everything but the rice, and lightly toast in the oil until golden.",
+   "Add the seasonings to the cooked rice, mix well, and serve."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ACoconut_Rice_%28Indian%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ACoconut_Rice_%28Indian%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4615181
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": null
+ },
+ {
   "id": "wb-coriander-chutney",
   "name_en": "Coriander Chutney",
   "name_ta": null,
@@ -2828,6 +4211,132 @@
   "rejected_reason": null
  },
  {
+  "id": "wb-coronation-chicken",
+  "name_en": "Coronation Chicken",
+  "name_ta": null,
+  "role": "unknown",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1 ea. (2.3 kg / 5 lb) chicken, poached (or other cooked chicken)",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tbsp vegetable oil",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "1 small onion, finely chopped",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tbsp curry paste",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "1 tbsp tomato purée",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "100 ml red wine",
+    "quantity": "100",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "1 bay leaf",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "½ ea. lemon, juiced",
+    "quantity": "½",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "4 apricot halves, finely chopped",
+    "quantity": "4",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "300 ml (½ pint) mayonnaise",
+    "quantity": "300",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "100 ml (4 fl oz) whipping cream",
+    "quantity": "100",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "Salt",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Pepper",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Watercress to garnish",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Skin the chicken if needed, and cut it into small pieces. Traditionally the chicken is cooked whole in advance, but alternatively you can use raw chicken and grill the chicken pieces at this point.",
+   "In a small saucepan, warm a small amount of vegetable oil.",
+   "Add the onion to the pan and cook gently until soft (about 3 minutes).",
+   "Add the curry paste, tomato puree, wine, bay leaf and lemon juice. Simmer uncovered for about 10 minutes until well-reduced. Strain and leave to cool.",
+   "Purée the chopped apricots in a blender or processor. Beat the cooled sauce into the mayonnaise with the apricot purée.",
+   "Whip the cream to stiff peaks, and fold into the mixture.",
+   "Season with salt and pepper, and a little lemon juice if necessary.",
+   "Fold in the chicken pieces, garnish with watercress, and serve."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ACoronation_Chicken",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ACoronation_Chicken&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517533
+  },
+  "flags": [
+   "meal type guessed",
+   "role (main/side) unclear",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
   "id": "wb-curried-chiles-mirchi-ka-salan",
   "name_en": "Curried Chiles (Mirchi ka Salan)",
   "name_ta": null,
@@ -2968,6 +4477,229 @@
    "cooking method low confidence"
   ],
   "rejected_reason": null
+ },
+ {
+  "id": "wb-curry-chicken-i",
+  "name_en": "Curry Chicken I",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "sauteed",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1 whole chicken",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "4 cloves garlic, minced",
+    "quantity": "4",
+    "unit": "cloves"
+   },
+   {
+    "group": null,
+    "text": "2 tsp salt",
+    "quantity": "2",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "2 tsp red chile powder",
+    "quantity": "2",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "2 tsp garam masala",
+    "quantity": "2",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 tsp red pepper powder",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "150 ml yoghurt",
+    "quantity": "150",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "20 coriander leaves",
+    "quantity": "20",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "½ tsp ground black pepper",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "2 onions, sliced into rings",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2–3 green chiles",
+    "quantity": "2–3",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tomato, finely chopped",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 tsp olive oil or sunflower oil",
+    "quantity": "2",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "3 cashews, ground",
+    "quantity": "3",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tsp curry powder (or to taste)",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "100 ml coconut milk or cream (optional)",
+    "quantity": "100",
+    "unit": "ml"
+   }
+  ],
+  "steps": [
+   "Cut the chicken into 5–7 cm pieces and slice them at edges with a knife.",
+   "Combine garlic, 1 tsp salt, 1 tsp red chili powder, 1 tsp garam masala, red pepper powder, yoghurt, coriander leaves, and ground black pepper in a large bowl.",
+   "Add the chicken pieces, and marinate for 8 hours in refrigerator.",
+   "In a large pot, fry onion rings, green chilies, and tomato in olive or sunflower oil over low heat until onions are light yellow.",
+   "Stir in remaining 1 tsp garam masala, 1 tsp red chili powder, and ground cashews.",
+   "Add chicken pieces, and fry them for about 5 minutes while gently stirring.",
+   "Add the marinade and water until all chicken pieces are submerged. Add coconut milk if desired.",
+   "Allow the dish to cook over low to medium heat for 30–45 minutes.",
+   "Remove from heat and wait for a few minutes until the chicken pieces are tender and have absorbed the sauce.",
+   "Serve with rice (Basmati variety works well)."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ACurry_Chicken_I",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ACurry_Chicken_I&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517536
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "contains meat/fish"
+ },
+ {
+  "id": "wb-curry-chicken-ii",
+  "name_en": "Curry Chicken II",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "2 tablespoon olive oil or other vegetable oil",
+    "quantity": "2",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "1 large onion, chopped",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "8 pieces chicken thighs, cut up",
+    "quantity": "8",
+    "unit": "pieces"
+   },
+   {
+    "group": null,
+    "text": "1 teaspoon salt",
+    "quantity": "1",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "1 clove garlic, crushed (see notes)",
+    "quantity": "1",
+    "unit": "clove"
+   },
+   {
+    "group": null,
+    "text": "1 small piece fresh ginger, crushed",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2–3 tablespoons butter chicken masala powder",
+    "quantity": "2–3",
+    "unit": "tablespoons"
+   },
+   {
+    "group": null,
+    "text": "1½ cups water",
+    "quantity": "1½",
+    "unit": "cups"
+   }
+  ],
+  "steps": [
+   "In a cooking vessel over medium-high heat, add oil and chopped onion, and sauté until light brown.",
+   "Add chicken and salt, and leave for 3–5 minutes, stirring in between.",
+   "Add crushed ginger and garlic, and stir for 2 minutes. Stir in masala powder, and cook for 2 minutes.",
+   "Add water, and let it boil for 5 minutes.",
+   "Reduce heat to low, and let it cook for 15 minutes, or until the liquid has reduced."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ACurry_Chicken_II",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ACurry_Chicken_II&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517538
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "contains meat/fish"
  },
  {
   "id": "wb-curry-fried-rice",
@@ -3955,6 +5687,43 @@
   "rejected_reason": "course is snack"
  },
  {
+  "id": "wb-deep-fried-urad-and-rice-flour-dough-balls-murukku",
+  "name_en": "Deep Fried Urad and Rice Flour Dough Balls (Murukku)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "deep_fried",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [],
+  "steps": [
+   "Dry roast the urad dal. Grind it into a fine powder, and keep it aside.",
+   "In a wide bowl combine the rice flour, urad dal powder, chili powder, salt, sesame seeds, and jeera. Mix it well, then mix in the oil.",
+   "Mix in enough water to make a dough of roti consistency.",
+   "In a deep frying pan heat enough oil for deep frying.",
+   "Once the oil is hot enough for frying, press dough into a murukku mould. Fry the murukku in batches until they are light golden brown in color.",
+   "Drain the finished fritters on a paper towel."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ADeep_Fried_Urad_and_Rice_Flour_Dough_Balls_%28Murukku%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ADeep_Fried_Urad_and_Rice_Flour_Dough_Balls_%28Murukku%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4507410
+  },
+  "flags": [
+   "meal type guessed",
+   "no ingredients found"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
   "id": "wb-dharwad-pedha-sweetened-paneer-cheese",
   "name_en": "Dharwad Pedha (Sweetened Paneer Cheese)",
   "name_ta": null,
@@ -4151,6 +5920,153 @@
    "role (main/side) unclear"
   ],
   "rejected_reason": null
+ },
+ {
+  "id": "wb-dosa-i",
+  "name_en": "Dosa I",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "sauteed",
+  "meal_types": [
+   "dinner",
+   "lunch"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "3 cups uncooked white rice",
+    "quantity": "3",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "1 cup urad dal (black gram)",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "1 handful of cooked rice (if required)",
+    "quantity": "1",
+    "unit": "handful"
+   },
+   {
+    "group": null,
+    "text": "1 pinch of sugar (if desired)",
+    "quantity": "1",
+    "unit": "pinch"
+   },
+   {
+    "group": null,
+    "text": "¼ teaspoon salt",
+    "quantity": "¼",
+    "unit": "teaspoon"
+   }
+  ],
+  "steps": [
+   "Put the rice and dal in a large pot and wash twice.",
+   "Fill with water until the rice and dal are submerged by 2 inches.",
+   "Soak for 6 hours.",
+   "Grind in a blender, water and all, for 30 minutes. If the weather is cold, grind in a handful of cooked rice and a pinch of sugar to help with the fermentation process.",
+   "Let ferment overnight in a warm place. Make sure the pot is twice as large as the amount of batter, as it will rise a great deal.",
+   "Add salt; at this point the batter can be kept in the refrigerator for more than a week until you wish to fry the dosas.",
+   "Heat a tava (large flat pan) or griddle over a high flame.",
+   "Sprinkle water on the pan to cool it a little.",
+   "Pour ½&#x2013;¾ cup batter in the middle of the pan, depending on preferred thickness and crispiness.",
+   "Spread the batter with the back of a spoon, starting from the centre and spiralling outwards until the dosa is about 10 inches across and very thin.",
+   "Sprinkle a little oil around the edges of the dosa.",
+   "Cover until the dosa shows brown through the thinnest parts.",
+   "Flip the dosa to the other side, and allow it to cook for a few seconds.",
+   "Fold in half and remove with a metal spatula."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ADosa_I",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ADosa_I&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4519139
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
+  "id": "wb-dosa-ii",
+  "name_en": "Dosa II",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "other",
+  "meal_types": [
+   "dinner",
+   "lunch"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "2 cups (360 g) rice, preferably parboiled",
+    "quantity": "2",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "½ cup (90 g) split and husked urad dal (dhuli urad)",
+    "quantity": "½",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "½ tsp fenugreek seeds (methi dana)",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "2 tsp salt",
+    "quantity": "2",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "Oil for cooking dosa",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Soak rice, dal, and fenugreek seeds separately overnight. Don't soak the dal longer than 3-4 hours. Do soak the rice for at least 6-8 hours.",
+   "Grind the soaked rice, dal, and fenugreek together to a very smooth consistency; use a blender for best results.",
+   "Add the salt and enough water to make into a dropping consistency, and leave to rise for 5–6 hours, or overnight.",
+   "Check consistency of the batter, and if needed, add enough water to make into a smooth pouring consistency.",
+   "Heat a tava (dosa pan) until very hot, and splash a little water over it. With a ladle, immediately pour some batter onto the pan, spreading it thin with a circular motion, without pressing too hard. You will need some practice to get it right.",
+   "Lower the heat and dribble a little oil around the edges. When edges start browning a bit, it is almost done.",
+   "Flip the dosa to the other side, and allow it to cook for a few seconds.",
+   "Add desired filling and fold over."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ADosa_II",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ADosa_II&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4519140
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-egg-rice",
@@ -4613,6 +6529,152 @@
    "some ingredient quantities missing"
   ],
   "rejected_reason": "course is snack"
+ },
+ {
+  "id": "wb-green-chicken-curry-with-coconut-milk",
+  "name_en": "Green Chicken Curry with Coconut Milk",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": "Curry paste",
+    "text": "2 tbsp dried coriander seeds",
+    "quantity": "2",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Curry paste",
+    "text": "1 tbsp black peppercorns",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Curry paste",
+    "text": "Chiles",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": "Curry paste",
+    "text": "2 cm fresh ginger",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": "Curry paste",
+    "text": "Fresh coriander",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": "Curry paste",
+    "text": "2 big cloves of garlic",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": "Curry paste",
+    "text": "3 tbsp chopped onion",
+    "quantity": "3",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Curry paste",
+    "text": "1–5 pieces of lemongrass, coarsely cut",
+    "quantity": "1–5",
+    "unit": "pieces"
+   },
+   {
+    "group": "Curry",
+    "text": "Oil for frying",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": "Curry",
+    "text": "3–4 big leeks, coarsely chopped",
+    "quantity": "3–4",
+    "unit": null
+   },
+   {
+    "group": "Curry",
+    "text": "2 green bell peppers",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": "Curry",
+    "text": "1–2 cans of coconut milk",
+    "quantity": "1–2",
+    "unit": "cans"
+   },
+   {
+    "group": "Curry",
+    "text": "Garlic",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": "Curry",
+    "text": "Soy sauce",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": "Curry",
+    "text": "850 g cubed chicken meat",
+    "quantity": "850",
+    "unit": "g"
+   },
+   {
+    "group": "Curry",
+    "text": "Basil",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": "Curry",
+    "text": "Salt",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": "Curry",
+    "text": "1 tbsp fish sauce (optional)",
+    "quantity": "1",
+    "unit": "tbsp"
+   }
+  ],
+  "steps": [
+   "Grind all the ingredients for the curry paste together with a mortar and pestle.",
+   "Fry the curry paste with oil for a couple of minutes in a big pot. Add leeks and bell pepper. Shortly after, add the coconut milk, cover, and let simmer 20–30 minutes.",
+   "Meanwhile, crush garlic into a bowl with some soy sauce and mix in the chicken meat cubes. Let marinate.",
+   "Fry the marinated meat with oil.",
+   "Add the cooked meat to the curry pot, then season with basil, salt, and fish sauce to taste."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AGreen_Chicken_Curry_with_Coconut_Milk",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AGreen_Chicken_Curry_with_Coconut_Milk&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517539
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-green-mango-and-cumin-drink-aam-panna",
@@ -5132,6 +7194,151 @@
    "role (main/side) unclear"
   ],
   "rejected_reason": "course is dessert"
+ },
+ {
+  "id": "wb-idiyappam-south-indian-rice-noodles",
+  "name_en": "Idiyappam (South Indian Rice Noodles)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "steamed",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1 cup raw (i.e. not roasted) rice flour",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "1 cup water (hot water preferred by some)",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "½ cup grated coconut",
+    "quantity": "½",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "1 tsp ghee",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "Salt to taste",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Mix rice flour with hot water and salt.",
+   "Knead it into a smooth dough.",
+   "Press the dough through an idiyappam presser or sieve onto banana leaves on which a little grated coconut has been sprinkled. Alternatively, press it directly onto an idli pan without banana leaves.",
+   "Steam for 5–10 minutes. Some people add a little grated coconut on top before steaming."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AIdiyappam_%28South_Indian_Rice_Noodles%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AIdiyappam_%28South_Indian_Rice_Noodles%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4510794
+  },
+  "flags": [
+   "meal type guessed"
+  ],
+  "rejected_reason": null
+ },
+ {
+  "id": "wb-idli-steamed-rice-and-black-gram-bread",
+  "name_en": "Idli (Steamed Rice and Black Gram Bread)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "steamed",
+  "meal_types": [
+   "dinner",
+   "lunch"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "4 cups parboiled short-grain rice",
+    "quantity": "4",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "1 cup skinless white urad dal",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "2 teaspoons non-iodised salt",
+    "quantity": "2",
+    "unit": "teaspoons"
+   },
+   {
+    "group": null,
+    "text": "1 teaspoon fenugreek seeds (methi)",
+    "quantity": "1",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "2 cups chlorine-free water for fermenting (see note)",
+    "quantity": "2",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "Fermentation starter (optional; see note)",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Wash rice and urad dal thoroughly.",
+   "Soak the rice and urad dal in separate bowls for no more than 2 hours. Soak methi seeds along with the urad dal. You will need about twice as much water in the bowl as urad dal, as it expands as it soaks up water.",
+   "Drain the rice and urad dal. Do not discard the dal soaking water, but do discard the rice soaking water.",
+   "Grind the urad dal to a fine paste in a blender. If needed, add some of the reserved soaking water.",
+   "Grind the rice to a paste with about 1 cup of chlorine-free water (less if you can). Grind coarsely if the batter will only be used for idli, but grind finely if it will later be used for dosa.",
+   "Mix the rice and urad dal pastes together well, and season with salt.",
+   "If desired, stir in the fermentation starter and mix well (see note).",
+   "Set aside somewhere warm like to ferment for 8 hours (see note).",
+   "Grease one or more idli pans well with ghee or vegetable oil.",
+   "Gently spoon the batter into the round indentations of the idli pans. Do not stir or otherwise break the batter. The trapped bubbles should not escape as they are necessary for a fluffy texture.",
+   "Steam for 12 minutes in a steamer (16 minutes if using brown rice).",
+   "Remove idli from pans with a sharp knife or thin spatula."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AIdli_%28Steamed_Rice_and_Black_Gram_Bread%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AIdli_%28Steamed_Rice_and_Black_Gram_Bread%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4515105
+  },
+  "flags": [
+   "meal type guessed",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": null
  },
  {
   "id": "wb-indian-baked-yoghurt-with-saffron-and-cardamom",
@@ -6151,6 +8358,234 @@
   "rejected_reason": "course is dessert"
  },
  {
+  "id": "wb-jamaican-curry-chicken-with-bullga",
+  "name_en": "Jamaican Curry Chicken with Bullga",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "other",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "2 lb chicken meat",
+    "quantity": "2",
+    "unit": "lb"
+   },
+   {
+    "group": null,
+    "text": "Lime juice or vinegar",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "3 green onions, chopped",
+    "quantity": "3",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 onions, chopped",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 red chile peppers, chopped",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "4 packs of Jamaican curry powder",
+    "quantity": "4",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Salt",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Ground black pepper",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Just over ½ cup olive oil",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 pack of bulla cakes",
+    "quantity": "1",
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Cut chicken in equally-sized pieces.",
+   "Rinse the chicken in lime juice.",
+   "Combine the chicken with the green onions, onions, chile peppers, curry powder, salt, and pepper. Let marinate 5–10 minutes.",
+   "Heat olive oil in a pot. Add the chicken mixture, and cook for 30–60 minutes.",
+   "Serve with bulla cakes."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AJamaican_Curry_Chicken_with_Bullga",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AJamaican_Curry_Chicken_with_Bullga&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517541
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
+  "id": "wb-jigarthanda-milk",
+  "name_en": "Jigarthanda Milk",
+  "name_ta": null,
+  "role": "unknown",
+  "course": "meal",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": "Jelly",
+    "text": "2 tbsp badam pisin (almond gum)",
+    "quantity": "2",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Jelly",
+    "text": "1 cup (250 ml) water",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": "Nannari/sarsaparilla syrup",
+    "text": "25 g Indian sarsaparilla root",
+    "quantity": "25",
+    "unit": "g"
+   },
+   {
+    "group": "Nannari/sarsaparilla syrup",
+    "text": "300 ml water",
+    "quantity": "300",
+    "unit": "ml"
+   },
+   {
+    "group": "Nannari/sarsaparilla syrup",
+    "text": "150 g sugar",
+    "quantity": "150",
+    "unit": "g"
+   },
+   {
+    "group": "Jigarthanda ice cream",
+    "text": "1 ½ L full-fat milk",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": "Jigarthanda ice cream",
+    "text": "¼ cup sugar",
+    "quantity": "¼",
+    "unit": "cup"
+   },
+   {
+    "group": "Jigarthanda ice cream",
+    "text": "2 tbsp sugar",
+    "quantity": "2",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Jigarthanda ice cream",
+    "text": "3 tbsp khova (milk solids)",
+    "quantity": "3",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Jigarthanda ice cream",
+    "text": "½ cup cream",
+    "quantity": "½",
+    "unit": "cup"
+   },
+   {
+    "group": "Jigarthanda milk",
+    "text": "1 L full-fat milk",
+    "quantity": "1",
+    "unit": "L"
+   },
+   {
+    "group": "Jigarthanda milk",
+    "text": "¼ cup sugar",
+    "quantity": "¼",
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Wash and soak almond gum in the water for 3–4 hours or overnight. It should expand in size and form a jelly.",
+   "Keep it in an airtight container in the fridge.",
+   "Wash and crush the sarsaparilla root.",
+   "Bring the water to a boil in a saucepan, then add the sarsaparilla.",
+   "Reduce the heat, and simmer until the water is reduced by half.",
+   "Add the sugar, and cook until you get a one-string syrup.",
+   "Cool the syrup, then store in air-tight container.",
+   "Boil the milk, stirring continuously until it is frothy. Collect the malai (thick cream) that forms.",
+   "Beat the fresh cream, and stir it into the milk. Reduce the heat to medium-low.",
+   "Stir in the ¼ cup sugar until completely dissolved.",
+   "Add the milk solids, and mix well. Let cool slightly.",
+   "Heat the 2 tbsp sugar in a heavy-bottomed saucepan over low heat until it melts and caramelizes.",
+   "Quickly and carefully add the hot milk mixture. It will sizzle. If the caramel seizes, keep heating it and it will melt in slowly.",
+   "Let cool, then pour into an airtight container and cover it with cling wrap. Freeze for 4–5 hours.",
+   "Once it sets, beat it well using a whisk or a blender. Repeat 3–4 times for creamier ice cream.",
+   "Freeze for 5–6 hours.",
+   "Simmer the milk in a heavy-bottomed saucepan until it is thickened and reduced to half its volume. Collect the malai (thick cream) that forms, and reserve it.",
+   "In another pan, gently heat the sugar until it melts and caramelizes.",
+   "Stir the caramel into the milk. Mix it well until it is fully dissolved and the milk turns golden in color.",
+   "Simmer the milk for 10 minutes.",
+   "Let it cool and keep it in fridge.",
+   "Add 1–2 tbsp soaked almond gum and 1 tbsp sarsaparilla syrup to a tall glass.",
+   "Add enough jigarthanda milk to fill the glass ¾ full.",
+   "Add a scoop of the jigarthanda ice cream.",
+   "Top with the collected malai, and serve immediately."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AJigarthanda_Milk",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AJigarthanda_Milk&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4677917
+  },
+  "flags": [
+   "meal type guessed",
+   "role (main/side) unclear",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": null
+ },
+ {
   "id": "wb-kaju-barfi-indian-cashew-milk-confection",
   "name_en": "Kaju Barfi (Indian Cashew Milk Confection)",
   "name_ta": null,
@@ -6292,6 +8727,262 @@
    "role (main/side) unclear"
   ],
   "rejected_reason": "course is dessert"
+ },
+ {
+  "id": "wb-kari-ayam-indonesian-chicken-curry",
+  "name_en": "Kari Ayam (Indonesian Chicken Curry)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": "4",
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1 lb (450 g) boneless, skinless chicken parts",
+    "quantity": "1",
+    "unit": "lb"
+   },
+   {
+    "group": null,
+    "text": "5 Asian shallots, sliced (or ½ cup chopped onions)",
+    "quantity": "5",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 cloves garlic, minced",
+    "quantity": "2",
+    "unit": "cloves"
+   },
+   {
+    "group": null,
+    "text": "1 tsp ginger, minced or grated",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 tsp lemongrass, minced or grated",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "6 kimiri (candlenuts), ground",
+    "quantity": "6",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 salam leaves (Indonesian bay leaves)",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "4 kaffir lime leaves",
+    "quantity": "4",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "½ tsp turmeric root, ground or grated",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "½ tsp galangal root, ground or grated",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 cup (240 ml) coconut milk",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "½ tsp salt (or to taste)",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "2 tbsp gula jawa",
+    "quantity": "2",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "2 tbsp cooking oil",
+    "quantity": "2",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "2 hot chiles (optional)",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "¼ tsp terasi (fermented shrimp paste)",
+    "quantity": "¼",
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Wash chicken parts.",
+   "In a food processor or mortar and pestle, grind the garlic, ginger, kimiri nuts, turmeric, galangal, hot chilies, and terasi into a paste (bumbu).",
+   "In a wok or skillet, cook the paste over medium heat for 1 minute.",
+   "Add the chicken parts to the wok, and brown them.",
+   "Add the shallots, lemongrass, kaffir lime leaves, and salam leaves to the wok, and sauté for another minute.",
+   "Add the coconut milk and bring to a light boil.",
+   "Simmer on low heat for 10 minutes."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AKari_Ayam_%28Indonesian_Chicken_Curry%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AKari_Ayam_%28Indonesian_Chicken_Curry%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4520354
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "contains meat/fish"
+ },
+ {
+  "id": "wb-karnataka-style-rasam-tamarind-and-tomato-soup",
+  "name_en": "Karnataka-Style Rasam (Tamarind and Tomato Soup)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "¼ cup toovar dhal (toovar/toor/togari dal)",
+    "quantity": "¼",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "4 large (16 oz can) tomatoes OR 2 tbsp tamarind (concentrate extract) paste",
+    "quantity": "4",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "¼ tsp salt or less to taste",
+    "quantity": "¼",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "½ tsp chilli powder",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "½ tsp turmeric powder",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "½ tsp asafoetida (hing) powder",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 tbsp grated coconut",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "½ tsp coriander powder",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "3 tbsp oil",
+    "quantity": "3",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "½ tsp mustard seed",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "½ tsp cumin seed (jerra/jeerige, optional)",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "4 sprigs curry leaves, washed",
+    "quantity": "4",
+    "unit": "sprigs"
+   },
+   {
+    "group": null,
+    "text": "1 bunch coriander leaves, chopped",
+    "quantity": "1",
+    "unit": "bunch"
+   }
+  ],
+  "steps": [
+   "Pressure cook the dhal with sufficient water.",
+   "If using tomatoes, parboil first to remove skin, then chop roughly.",
+   "To the cooked dhal, add salt, chilli powder, turmeric powder, and tomatoes or tamarind extract.",
+   "Simmer for 3–4 minutes.",
+   "Add the asafoetida, grated coconut, and ground coriander.",
+   "Add any other spice as required.",
+   "Simmer for a few minutes to cook the coconut properly.",
+   "In a separate frying pan, heat the oil over medium heat.",
+   "Add the mustard seed and cumin seed.",
+   "When the mustard seeds pop, remove from the heat and add to the soup along with the curry leaves.",
+   "Garnish with coriander leaves."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AKarnataka-Style_Rasam_%28Tamarind_and_Tomato_Soup%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AKarnataka-Style_Rasam_%28Tamarind_and_Tomato_Soup%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4615175
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-kashmiri-pulao",
@@ -6985,6 +9676,110 @@
   "rejected_reason": null
  },
  {
+  "id": "wb-kesari-south-indian-semolina-pudding",
+  "name_en": "Kesari (South Indian Semolina Pudding)",
+  "name_ta": null,
+  "role": "unknown",
+  "course": "dessert",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": "4",
+  "ingredients": [
+   {
+    "group": null,
+    "text": "4 cups water",
+    "quantity": "4",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "A few strands of saffron (optional)",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 teaspoon warm milk",
+    "quantity": "1",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "1 cup white semolina",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "¾ cup jaggery or granulated sugar",
+    "quantity": "¾",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "¼ cup pineapple chunks (optional)",
+    "quantity": "¼",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon cardamom powder",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "1 cup ghee or butter",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "¼ cup chopped cashew nuts",
+    "quantity": "¼",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "¼ cup white raisins",
+    "quantity": "¼",
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "Bring the water to a boil.",
+   "Soak the saffron in the warm milk.",
+   "Lightly toast the semolina in a deep-bottom pot. When the semolina is golden brown, add the boiling water, stirring continuously to avoid lumps.",
+   "Add the sugar, pineapple, and cardamom to the mix while stirring.",
+   "Keep stirring well, and cook on low heat until the mixture comes together well.",
+   "Heat the ghee or butter in a separate pan, add cashews, and fry to golden brown.",
+   "Add raisins and fry for a few seconds until they swell up.",
+   "Add the nuts and raisins to the kesari.",
+   "Add the saffron milk along with the saffron, and mix well.",
+   "Serve hot."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AKesari_%28South_Indian_Semolina_Pudding%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AKesari_%28South_Indian_Semolina_Pudding%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4540908
+  },
+  "flags": [
+   "meal type guessed",
+   "role (main/side) unclear",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "course is dessert"
+ },
+ {
   "id": "wb-khandvi-rolled-chickpea-noodles",
   "name_en": "Khandvi (Rolled Chickpea Noodles)",
   "name_ta": null,
@@ -7089,6 +9884,247 @@
    "cooking method low confidence"
   ],
   "rejected_reason": null
+ },
+ {
+  "id": "wb-khara-pongal-rice-and-mung-bean-porridge",
+  "name_en": "Khara Pongal (Rice and Mung Bean Porridge)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "dinner",
+   "lunch"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "½ cup white rice",
+    "quantity": "½",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "½ cup moong dhal",
+    "quantity": "½",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "3 cups water",
+    "quantity": "3",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "½ tablespoon turmeric powder",
+    "quantity": "½",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "¼ cup chopped cashew nuts",
+    "quantity": "¼",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "10 curry leaves",
+    "quantity": "10",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon coarsely-ground black pepper",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon cumin seeds",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "2 green chillies, split lengthwise",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon oil",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon ghee (or substitute butter)",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "½ tablespoon mustard seed",
+    "quantity": "½",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "Salt to taste",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Cook the rice and dhal together with turmeric powder in a pot or pressure cooker until mushy.",
+   "Heat a little ghee in a large pan and brown the cashew nuts. Remove them from the pan.",
+   "Add the rest of the ghee and the oil and heat.",
+   "Throw in all of the spices, starting with the mustard seed and finishing with the cashew nuts.",
+   "Mix in the rice and dhal, warming through. If it is too thick, add a little water.",
+   "Add salt and extra ghee to taste. You can also add some grated coconut at the end."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AKhara_Pongal_%28Rice_and_Mung_Bean_Porridge%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AKhara_Pongal_%28Rice_and_Mung_Bean_Porridge%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4615203
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": null
+ },
+ {
+  "id": "wb-khatti-dal-spiced-tamarind-pigeon-peas",
+  "name_en": "Khatti Dal (Spiced Tamarind Pigeon Peas)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1 cup (240 ml) toor daal (split pigeon peas)",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "2 tbsp oil",
+    "quantity": "2",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "1 onion",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "½ tsp ginger paste",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 tsp garlic paste",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "3 tbsp diced or crushed tomato",
+    "quantity": "3",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "6–8 pieces whole tamarind",
+    "quantity": "6–8",
+    "unit": "pieces"
+   },
+   {
+    "group": null,
+    "text": "1 tsp red chilli powder",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "½ tsp turmeric",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 tsp mustard seeds",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 tsp cumin seeds (jeera)",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "Curry leaves",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Salt to taste",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Coriander leaves (cilantro) for garnish",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Wash toor daal and boil for about 20 minutes until soft. Drain and smash the dal.",
+   "In a kadai, heat the oil until hot. Add curry leaves, mustard seeds and jeera seeds. Fry for a minute. They will pop at first, so a cover will help to avoid a mess.",
+   "Add onion and fry until slightly brown.",
+   "Add ginger and garlic paste. Fry for a minute, then add the tomatoes. Cook until the oil separates.",
+   "Add tamarind pieces, turmeric powder, and red chilli powder. Cook it for 4–5 minutes.",
+   "Add the toor daal and enough water for your desired thickness.",
+   "Add salt to taste, and garnish with coriander leaves.",
+   "Serve with a roti or poured over rice."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AKhatti_Dal_%28Spiced_Tamarind_Pigeon_Peas%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AKhatti_Dal_%28Spiced_Tamarind_Pigeon_Peas%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4615154
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-kheer-rice-pudding",
@@ -7461,6 +10497,283 @@
    "cooking method low confidence"
   ],
   "rejected_reason": "course is dessert"
+ },
+ {
+  "id": "wb-langar-dal",
+  "name_en": "Langar Dal",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": "4",
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1 cup (240 ml) raw dal (any variety)",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "1 cup (240 ml) water",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "¼ ea. medium onion",
+    "quantity": "¼",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "½ tsp (2.5 ml) turmeric powder",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 tbsp (15 ml) ghee",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "½ tsp (2.5 ml) salt",
+    "quantity": "½",
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Rinse the dal three times and strain out the water.",
+   "Chop the onion into small cubes about 1 cm on each side.",
+   "Put the ghee in a pressure cooker and let it melt with the lid off.",
+   "Add the onions into the pot and sauté them for three minutes.",
+   "Add the turmeric powder to the pot and mix it well with the onions and ghee.",
+   "Add the dal, water, and salt.",
+   "Close the lid and seal the valve.",
+   "Pressure cook for 12 minutes.",
+   "Let the pressure release naturally.",
+   "Enjoy!"
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ALangar_Dal",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ALangar_Dal&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4597437
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
+  "id": "wb-leaf-masala",
+  "name_en": "Leaf Masala",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "other",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "Coriander",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Turmeric",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Chile powder",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Fennel",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Cumin",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Cloves",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Cinnamon",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Curry leaves",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Cardamom",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Permento",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Star anise",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Bay leaves",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Combine all ingredients together.",
+   "Use as directed in your given recipe."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ALeaf_Masala",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ALeaf_Masala&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4679478
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
+  "id": "wb-leaf-masala-curry",
+  "name_en": "Leaf Masala Curry",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "200 g onions, chopped",
+    "quantity": "200",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "Oil",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "20 g tomatoes, chopped",
+    "quantity": "20",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "1 tsp minced garlic",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 tsp minced ginger",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "Meat (chicken or beef), cut into pieces",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Vegetables",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 tbsp leaf masala",
+    "quantity": "2",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "2–3 cups warm water",
+    "quantity": "2–3",
+    "unit": "cups"
+   }
+  ],
+  "steps": [
+   "Fry onions in a dash of oil until golden brown.",
+   "Add the tomatoes, and cook.",
+   "Stir in garlic, ginger, meat, and vegetables. Cook until nearly done.",
+   "Stir in leaf masala and warm water. Bring to a boil, then simmer until done.",
+   "Serve."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ALeaf_Masala_Curry",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ALeaf_Masala_Curry&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517546
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-lemon-pickle-i",
@@ -8450,6 +11763,114 @@
   "rejected_reason": "contains meat/fish"
  },
  {
+  "id": "wb-mango-atchar",
+  "name_en": "Mango Atchar",
+  "name_ta": null,
+  "role": "unknown",
+  "course": "meal",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1.5 kg unripe mangoes, chopped",
+    "quantity": "1.5",
+    "unit": "kg"
+   },
+   {
+    "group": null,
+    "text": "4 tsp garlic and herb salt",
+    "quantity": "4",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "3 Tbsp chilli powder",
+    "quantity": "3",
+    "unit": "Tbsp"
+   },
+   {
+    "group": null,
+    "text": "2 Tbsp cumin powder",
+    "quantity": "2",
+    "unit": "Tbsp"
+   },
+   {
+    "group": null,
+    "text": "1 Tbsp ground coriander",
+    "quantity": "1",
+    "unit": "Tbsp"
+   },
+   {
+    "group": null,
+    "text": "3 Tbsp curry powder",
+    "quantity": "3",
+    "unit": "Tbsp"
+   },
+   {
+    "group": null,
+    "text": "1½ cups (360 ml) raw honey or fructose",
+    "quantity": "1½",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "2 cups (480 ml) balsamic vinegar",
+    "quantity": "2",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "½ cup (120 g) corn or potato starch",
+    "quantity": "½",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "2 Tbsp mustard seeds",
+    "quantity": "2",
+    "unit": "Tbsp"
+   },
+   {
+    "group": null,
+    "text": "1 handful curry leaves",
+    "quantity": "1",
+    "unit": "handful"
+   },
+   {
+    "group": null,
+    "text": "1½ cups (360 ml) virgin olive oil or cold-pressed sunflower oil",
+    "quantity": "1½",
+    "unit": "cups"
+   }
+  ],
+  "steps": [
+   "Simmer all the ingredients except the mangoes and the oil until thickened.",
+   "Pour mixture over the mangoes, add the oil, and mix well.",
+   "Cool and refrigerate for at least 12 hours."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AMango_Atchar",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AMango_Atchar&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4615138
+  },
+  "flags": [
+   "meal type guessed",
+   "role (main/side) unclear",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": null
+ },
+ {
   "id": "wb-mango-chutney-chunky",
   "name_en": "Mango Chutney (Chunky)",
   "name_ta": null,
@@ -8955,6 +12376,160 @@
    "some ingredient quantities missing"
   ],
   "rejected_reason": "course is beverage"
+ },
+ {
+  "id": "wb-masala-dosa",
+  "name_en": "Masala Dosa",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "dinner",
+   "lunch"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": "Batter",
+    "text": "1 cup uncooked ponni or sona masuri rice",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": "Batter",
+    "text": "1 cup boiled rice",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": "Batter",
+    "text": "¾ cup dried urad dal (whole skinless black gram)",
+    "quantity": "¾",
+    "unit": "cup"
+   },
+   {
+    "group": "Batter",
+    "text": "Non-iodized salt to taste",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": "Filling",
+    "text": "6 medium sized potatoes, boiled and coarsely mashed",
+    "quantity": "6",
+    "unit": null
+   },
+   {
+    "group": "Filling",
+    "text": "2 medium sized onions, finely chopped",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": "Filling",
+    "text": "3–6 green chile pepper, finely chopped",
+    "quantity": "3–6",
+    "unit": null
+   },
+   {
+    "group": "Filling",
+    "text": "1 tsp finely-grated ginger",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Filling",
+    "text": "1 tsp finely-grated garlic",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Filling",
+    "text": "2 Tbsp oil",
+    "quantity": "2",
+    "unit": "Tbsp"
+   },
+   {
+    "group": "Filling",
+    "text": "½ tsp mustard seeds",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": "Filling",
+    "text": "1 Tbsp finely-chopped cilantro",
+    "quantity": "1",
+    "unit": "Tbsp"
+   },
+   {
+    "group": "Filling",
+    "text": "1 tsp chana dal",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Filling",
+    "text": "1 tsp turmeric",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Filling",
+    "text": "1 tsp coarsely-chopped curry leaves",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Filling",
+    "text": "Onion chutney",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": "Filling",
+    "text": "Coconut chutney",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": "Cooking",
+    "text": "½ cup mixture of ghee and vegetable shortening",
+    "quantity": "½",
+    "unit": "cup"
+   }
+  ],
+  "steps": [
+   "On the day before cooking the dosa, grind all the batter ingredients in a blender or specialized dosa grinder with water. The final consistency of the batter must be similar to pancake batter.",
+   "Leave batter overnight in a warm spot and allow it to ferment. This is a very important process and must not be skipped. During fermentation the batter may rise to almost twice its volume, and therefore the container for the batter must allow for this.",
+   "Heat the oil in a wok or other deep pan.",
+   "When the oil is hot add mustard seeds, and allow them to splutter.",
+   "When the spluttering starts to recede, add chopped green chilies, curry leaves, and channa dal. Stir until the channa dal turns brown. Be careful, as channa dal can go from browned to burnt within seconds.",
+   "Add onions and fry until browned. Add turmeric and sauté for 2 minutes. Add ginger and garlic and sauté for a few seconds.",
+   "Add boiled and coarsely-mashed potatoes to the preparation, and mix well.",
+   "Turn off the heat and add lemon juice and coriander leaves, then mix well.",
+   "Dosa can easily be made on a tava, iron frying pan, or non-stick pan. Heat the pan on a medium heat until a drop of water evaporates on contact.",
+   "Spread about ½ cup of batter on the pan (like for crêpes) slowing spreading it outwards to form a thin, circular dosa.",
+   "Allow it to cook for a minute and, using a flat spatula, flip it over to the other side to cook. As the other side cooks, spread a layer of ghee-shortening mixture on the topside.",
+   "Flip it over again. As the bottom crisps add 1 teaspoon of onion chutney on the top, and spread it evenly.",
+   "Add some of the filling onto one half of the dosa and fold the other side over. Serve with coconut chutney."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AMasala_Dosa",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AMasala_Dosa&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4615140
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-matar-paneer",
@@ -10106,6 +13681,272 @@
   "rejected_reason": "course is beverage"
  },
  {
+  "id": "wb-peach-chutney",
+  "name_en": "Peach Chutney",
+  "name_ta": null,
+  "role": "side",
+  "course": "meal",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "6 ½ pounds peaches",
+    "quantity": "6",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 cup dark raisins",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "2 cup lemon juice",
+    "quantity": "2",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "1 cup golden raisins",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "2 cup brown sugar",
+    "quantity": "2",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon pickling salt",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "¾ cup finely chopped ginger",
+    "quantity": "¾",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon mustard seed",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "1 teaspoon asafoetida",
+    "quantity": "1",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "2 tablespoon celery seed",
+    "quantity": "2",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "1 hot banana pepper, seeded and chopped",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 teaspoon garam masala (curry blend)",
+    "quantity": "2",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "2 green peppers, finely chopped",
+    "quantity": "2",
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Blanch, peel, and pit peaches.",
+   "Coarsely chop peaches and combine with lemon juice in a large stainless steel or enamel saucepan. Stir in sugar.",
+   "Bring to a boil and cook, stirring frequently until the peaches are tender (about 15 minutes).",
+   "Add remaining ingredients. Boil over medium-high heat for about 45 minutes or until thick, stirring frequently.",
+   "Ladle chutney into six hot, sterilized, 1-pint (2-cup) preserving jars, leaving ½ inch of headspace. Wipe rims clean and seal according to manufacturer's directions.",
+   "Process for 15 minutes in a boiling water bath. Allow chutney to mature for at least one month before using."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3APeach_Chutney",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3APeach_Chutney&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4615132
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
+  "id": "wb-peach-curry-chutney",
+  "name_en": "Peach Curry Chutney",
+  "name_ta": null,
+  "role": "side",
+  "course": "meal",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "4 peaches, peeled and sliced into 10ths",
+    "quantity": "4",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "½ apple cider",
+    "quantity": "½",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 tbsp apple cider vinegar",
+    "quantity": "2",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "1 pinch of salt",
+    "quantity": "1",
+    "unit": "pinch"
+   },
+   {
+    "group": null,
+    "text": "¼ tsp freshly ground black pepper",
+    "quantity": "¼",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 tbsp curry powder",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "2 tbsp tikka masala paste",
+    "quantity": "2",
+    "unit": "tbsp"
+   }
+  ],
+  "steps": [
+   "Blend all ingredients on high speed just until mostly liquid. There should still be chunks.",
+   "Bring to a boil over medium high heat until reduced by ⅓.",
+   "Serve warm."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3APeach_Curry_Chutney",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3APeach_Curry_Chutney&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517553
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
+  "id": "wb-peanut-curry-sauce",
+  "name_en": "Peanut Curry Sauce",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "¾ cup (about 170 ml) roasted peanuts (unsalted)",
+    "quantity": "¾",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "4 cups (about 1 L) coconut milk (unsweetened)",
+    "quantity": "4",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "2 tbsp (about 30 ml) red curry paste",
+    "quantity": "2",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "2 tbsp (about 30 ml) sugar",
+    "quantity": "2",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "3 tbsp (about 45 ml) lemon juice",
+    "quantity": "3",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "3 tsp (about 15 ml) fish sauce",
+    "quantity": "3",
+    "unit": "tsp"
+   }
+  ],
+  "steps": [
+   "Chop or grind peanuts into a fine meal.",
+   "Heat half the coconut milk in a medium saucepan on high heat, and add red curry paste. Stir until curry paste is dissolved and then continue to heat on high for 10–12 minutes (not stirring) until the oil from the coconut milk has risen to the top.",
+   "Decrease heat to medium-high and add ground peanuts. Stir and add the rest of the coconut milk, bring to a full boil then decrease heat, and add the sugar, lemon juice and fish sauce.",
+   "Continue to cook (stirring occasionally) for 15–20 minutes, until the sauce has thickened and the oil has risen to the surface again.",
+   "Take off heat and let set for about ½ hour. Stir to blend in the oil that has risen, the sauce should be not quite as thick as peanut butter. If it seems too thick add about a teaspoon of water or coconut milk."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3APeanut_Curry_Sauce",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3APeanut_Curry_Sauce&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4518993
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
   "id": "wb-pear-chutney",
   "name_en": "Pear Chutney",
   "name_ta": null,
@@ -10585,6 +14426,84 @@
    "some ingredient quantities missing"
   ],
   "rejected_reason": null
+ },
+ {
+  "id": "wb-pineapple-curry",
+  "name_en": "Pineapple Curry",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "175 grams pineapple pieces",
+    "quantity": "175",
+    "unit": "grams"
+   },
+   {
+    "group": null,
+    "text": "2 tablespoons Thai red curry paste",
+    "quantity": "2",
+    "unit": "tablespoons"
+   },
+   {
+    "group": null,
+    "text": "½ cup coconut milk",
+    "quantity": "½",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "8 oz shrimp, or whatever meat desired",
+    "quantity": "8",
+    "unit": "oz"
+   },
+   {
+    "group": null,
+    "text": "½ tablespoons palm sugar",
+    "quantity": "½",
+    "unit": "tablespoons"
+   },
+   {
+    "group": null,
+    "text": "½ tablespoons fish sauce",
+    "quantity": "½",
+    "unit": "tablespoons"
+   },
+   {
+    "group": null,
+    "text": "1½ tablespoons ripe tamarind",
+    "quantity": "1½",
+    "unit": "tablespoons"
+   }
+  ],
+  "steps": [
+   "Simmer the coconut milk in a saucepan over medium heat for 5 minutes and add red curry paste.",
+   "Put the sliced pineapple in the curry and wait until it is soft.",
+   "Bring to a boil over high heat, then add the shrimp.",
+   "Flavor the curry by adding the palm sugar, fish sauce, and ripe tamarind. Add more palm sugar for a sweeter curry, add more fish sauce for a salty curry, and add more ripe tamarind for a sour flavor."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3APineapple_Curry",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3APineapple_Curry&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4541099
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-pohe-spiced-flattened-rice",
@@ -11222,6 +15141,110 @@
   "rejected_reason": "contains meat/fish"
  },
  {
+  "id": "wb-pulikkachal-tamil-spiced-tamarind-paste",
+  "name_en": "Pulikkachal (Tamil Spiced Tamarind Paste)",
+  "name_ta": null,
+  "role": "unknown",
+  "course": "basic_prep",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1 tsp coriander seeds (dhaniya)",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 tsp fenugreek seeds",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 tsp sesame seeds",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "3 tbsp oil",
+    "quantity": "3",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "1 tsp urad dhal (black gram)",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "1 tsp channa dhal (split chick-peas)",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "4 red chiles",
+    "quantity": "4",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 cup tamarind extract",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "Salt",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "¼ tsp asafoetida",
+    "quantity": "¼",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "Peanuts (optional)",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Roast the coriander, fenugreek, and sesame seeds without oil. Grind into fine powder.",
+   "Heat oil in a pan and add urad dhal, chickpeas and red chilies and fry for a few minutes. Add tamarind extract and salt. Allow it to boil. Add the ground spice powder and asafoetida, and mix well.",
+   "Stir constantly until it becomes thick and the oil floats on the top of the mixture and it comes without sticking to the pan. Refrigerate and store.",
+   "You can mix this with cooked rice and serve."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3APulikkachal_%28Tamil_Spiced_Tamarind_Paste%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3APulikkachal_%28Tamil_Spiced_Tamarind_Paste%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4518928
+  },
+  "flags": [
+   "meal type guessed",
+   "role (main/side) unclear",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
   "id": "wb-puliyodarai-south-indian-tamarind-rice",
   "name_en": "Puliyodarai (South Indian Tamarind Rice)",
   "name_ta": null,
@@ -11509,6 +15532,131 @@
   "rejected_reason": null
  },
  {
+  "id": "wb-puttu-steamed-rice-flour-and-coconut",
+  "name_en": "Puttu (Steamed Rice Flour and Coconut)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "steamed",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1 medium-sized coconut",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "4 cups puttu powder (rice flour)",
+    "quantity": "4",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "Salt to taste",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Water (enough to moisten the flour)",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Grate the coconut flesh finely.",
+   "Mix the puttu powder and salt in a wide bowl. Add half of the grated coconut.",
+   "Rub the mixture with your fingertips, sprinkling in water until it is moist and develops a coarse texture.",
+   "Leave the mixture for an hour if the flour is ready made, as it absorbs more water.",
+   "Check the consistency of the flour. One should be able to make a ball out of the flour that can be easily crumbled. Adjust the water content accordingly.",
+   "Spread a little coconut over the bottom of the puttu vessel (puttu kutti), and fill it with the moist flour. Layer it with coconut.",
+   "Steam it on the puttu vessel or on the pressure cooker nozzle. In a few minutes, steam will start escaping through the top of the puttu vessel. It will be done in 4 minutes.",
+   "Serve hot with kadala curry, boiled green gram and pappad (payarum pappadavum), or with steamed bananas."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3APuttu_%28Steamed_Rice_Flour_and_Coconut%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3APuttu_%28Steamed_Rice_Flour_and_Coconut%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4677921
+  },
+  "flags": [
+   "meal type guessed",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": null
+ },
+ {
+  "id": "wb-ragi-dosa-south-indian-millet-and-rice-pancake",
+  "name_en": "Ragi Dosa (South Indian Millet and Rice Pancake)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "other",
+  "meal_types": [
+   "dinner",
+   "lunch"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "2 cups ragi (finger millet)",
+    "quantity": "2",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "2 cups rice",
+    "quantity": "2",
+    "unit": "cups"
+   },
+   {
+    "group": null,
+    "text": "1 cup urad dal",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "Salt, to taste",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Soak ragi, rice and urad dal separately in water for 5 hours.",
+   "Grind the soaked rice with water first and next with urad dal and ragi (both) with water.",
+   "Mix up all the ground batter. Leave it for about 10 hours to ferment.",
+   "After 10 hours put some salt as per your taste to the batter and water if needed.",
+   "Take a cup of batter and spread it onto a hot tava."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ARagi_Dosa_%28South_Indian_Millet_and_Rice_Pancake%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ARagi_Dosa_%28South_Indian_Millet_and_Rice_Pancake%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4526639
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": null
+ },
+ {
   "id": "wb-raita",
   "name_en": "Raita",
   "name_ta": null,
@@ -11588,6 +15736,163 @@
    "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ARaita&action=history",
    "license": "CC BY-SA 4.0",
    "revision": 4518927
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": null
+ },
+ {
+  "id": "wb-rasam-tamarind-and-tomato-soup",
+  "name_en": "Rasam (Tamarind and Tomato Soup)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": "Rasam powder",
+    "text": "2 tsp oil or ghee",
+    "quantity": "2",
+    "unit": "tsp"
+   },
+   {
+    "group": "Rasam powder",
+    "text": "1 tbsp coriander seeds",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Rasam powder",
+    "text": "3–4 dried red chillies",
+    "quantity": "3–4",
+    "unit": null
+   },
+   {
+    "group": "Rasam powder",
+    "text": "1 tsp cumin seeds",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Rasam powder",
+    "text": "1 small pinch asafoetida",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": "Dhal",
+    "text": "14 g (½ oz) toovar dhal (also called red gram dhal)",
+    "quantity": "14",
+    "unit": "g"
+   },
+   {
+    "group": "Dhal",
+    "text": "1 tsp turmeric",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Dhal",
+    "text": "1 tsp cooking oil",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Dhal",
+    "text": "3 tomatoes",
+    "quantity": "3",
+    "unit": null
+   },
+   {
+    "group": "Dhal",
+    "text": "1–2 tsp tamarind paste",
+    "quantity": "1–2",
+    "unit": "tsp"
+   },
+   {
+    "group": "Dhal",
+    "text": "Salt",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": "Dhal",
+    "text": "1 tsp sugar (jaggery or palm sugar is good too)",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Dhal",
+    "text": "Water—the amount depends on the amount of rasam required as it is meant to be very watery.",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": "Mustard seed seasoning",
+    "text": "1 tbsp ghee (or butter and oil)",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Mustard seed seasoning",
+    "text": "1 tsp black mustard seeds",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Mustard seed seasoning",
+    "text": "1 tsp urad dhal or cumin seeds",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Mustard seed seasoning",
+    "text": "2 dried red chillies",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": "Mustard seed seasoning",
+    "text": "4 curry leaves",
+    "quantity": "4",
+    "unit": null
+   },
+   {
+    "group": "Mustard seed seasoning",
+    "text": "1 handful of chopped coriander leaves (cilantro)",
+    "quantity": "1",
+    "unit": "handful"
+   }
+  ],
+  "steps": [
+   "Fry the all the ingredients together, adding asafoetida last, in a skillet with oil or ghee. Toast until the spices start to brown slightly.",
+   "Grind everything to a powder. Note that coriander seed is very difficult to powder.",
+   "Wash the toovar dhal thoroughly until the water runs clear.",
+   "Cover with double the quantity of water, turmeric powder and teaspoon of oil. Cook in a microwave for half an hour, a pressure cooker, or slowly on a stove, covered. The dhal should develop a mushy consistency.",
+   "Cut the tomatoes into 4 pieces, put them in a saucepan full of water, and bring to the boil.",
+   "Add tamarind, salt and teaspoon of sugar. The tamarind is usually very bitter, so add only a little at a time. Tamarind can be added later to adjust the flavour.",
+   "When the tomatoes are half cooked add the cooked dal.",
+   "Add enough rasam powder to give the desired taste, usually 4–5 teaspoons. It should be reasonably spicy, and neither the tamarind or sugar should dominate. Stir and keep simmering.",
+   "In a small pan, heat the ghee for the mustard seed seasoning and add the mustard seeds, urad dhal, chillies and curry leaves. The dhal should start to go brown and the mustard seeds will start spitting. Don't burn any of the spices—it's easy to do. Once cooked, pour the seasoning into the rest of the rasam straight away and stir it through.",
+   "Add chopped coriander leaves. Serve with hot and soft plain boiled rice."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ARasam_%28Tamarind_and_Tomato_Soup%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ARasam_%28Tamarind_and_Tomato_Soup%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4677922
   },
   "flags": [
    "meal type guessed",
@@ -12291,6 +16596,135 @@
    "cooking method low confidence"
   ],
   "rejected_reason": "contains meat/fish"
+ },
+ {
+  "id": "wb-sai-bhaji-sindhi-vegetable-curry",
+  "name_en": "Sai Bhaji (Sindhi Vegetable Curry)",
+  "name_ta": null,
+  "role": "main",
+  "course": "snack",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "150 g dried chana dal",
+    "quantity": "150",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "1 tbsp minced ginger",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "3–4 chiles, chopped",
+    "quantity": "3–4",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Oil",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "3 small bunches fenugreek leaves, finely chopped",
+    "quantity": "3",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 bunches spinach, finely chopped",
+    "quantity": "2",
+    "unit": "bunches"
+   },
+   {
+    "group": null,
+    "text": "Small amount of soy leaves, finely chopped",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 average-size tomatoes, chopped",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 eggplants, chopped",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 potatoes, chopped",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "8–10 ea. okra",
+    "quantity": "8–10",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "50 cloves garlic, minced",
+    "quantity": "50",
+    "unit": "cloves"
+   },
+   {
+    "group": null,
+    "text": "Salt to taste",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 pinches turmeric powder",
+    "quantity": "2",
+    "unit": "pinches"
+   },
+   {
+    "group": null,
+    "text": "1 tbsp red chile powder",
+    "quantity": "1",
+    "unit": "tbsp"
+   }
+  ],
+  "steps": [
+   "Soak the chana dal overnight. Drain and transfer dal to a pot.",
+   "Add the ginger and chiles to the dal. Cover with water, and boil for at least 5 minutes until tender. Drain.",
+   "Heat the oil in a pan. Add the fenugreek leaves, spinach, soy leaves, tomatoes, eggplant, potatoes, and okra. Cook until the greens are well-wilted.",
+   "Fry the garlic in some oil until golden. Stir in the salt, turmeric, and chile powder.",
+   "Stir the garlic and dal into the vegetables.",
+   "Serve hot."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ASai_Bhaji_%28Sindhi_Vegetable_Curry%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ASai_Bhaji_%28Sindhi_Vegetable_Curry%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4515563
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-salty-namkin-lassi",
@@ -13279,6 +17713,97 @@
   "rejected_reason": "contains meat/fish"
  },
  {
+  "id": "wb-shrimp-hooman-goan-shrimp-curry",
+  "name_en": "Shrimp Hooman (Goan Shrimp Curry)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1 cup (240 ml) grated coconut, preferably fresh",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "2 dried red chile peppers",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "½ tsp turmeric powder",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "2 peppercorns",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 piece of tamarind (the size of a small marble)",
+    "quantity": "1",
+    "unit": "piece"
+   },
+   {
+    "group": null,
+    "text": "½ onion, chopped fine",
+    "quantity": "½",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 drumstick (frozen works fine), cut into 8–10 pieces",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "10–15 shrimp, cleaned and de-veined",
+    "quantity": "10–15",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 pinch asafoetida",
+    "quantity": "1",
+    "unit": "pinch"
+   }
+  ],
+  "steps": [
+   "Put the shrimp, onion, drumsticks, and asafoetida in a saucepan. Add a little water and cook until the shrimp and drumsticks are done. If using white fish instead of shrimp, then omit the shrimp at this stage.",
+   "Grind the grated coconut, chile peppers, turmeric, pepper and tamarind to a fine paste. If needed, add a tiny amount of water to form a thick fine paste. Avoid watering down the paste as far as possible.",
+   "Add to the shrimp mix and bring to a boil. If using white fish, add at this point.",
+   "Add salt to taste.",
+   "Serve with hot white rice."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AShrimp_Hooman_%28Goan_Shrimp_Curry%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AShrimp_Hooman_%28Goan_Shrimp_Curry%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517564
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
   "id": "wb-soji-indian-wheat-pudding",
   "name_en": "Soji (Indian Wheat Pudding)",
   "name_ta": null,
@@ -13423,6 +17948,116 @@
    "some ingredient quantities missing"
   ],
   "rejected_reason": null
+ },
+ {
+  "id": "wb-spicy-chicken-stew",
+  "name_en": "Spicy Chicken Stew",
+  "name_ta": null,
+  "role": "unknown",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "baked",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "2 pounds boneless skinless chicken thighs, cut into 1 ½-inch cubes",
+    "quantity": "2",
+    "unit": "pounds"
+   },
+   {
+    "group": null,
+    "text": "Flour",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "¼ cup canola oil",
+    "quantity": "¼",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "1 large onion, finely diced",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "¼ cup red curry paste",
+    "quantity": "¼",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "5 Thai chiles, stemmed",
+    "quantity": "5",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "3 tbsp fish sauce",
+    "quantity": "3",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "1 cup chicken broth",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "½ cup tomato paste",
+    "quantity": "½",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "4 red potatoes, cut into 2-inch cubes",
+    "quantity": "4",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tbsp minced garlic",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "Chopped parsley",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Dredge chicken in flour. Set aside.",
+   "Heat oil in a 6-quart cast-iron Dutch oven. Add 6 chicken pieces and cook until browned on all sides. Repeat until all chicken has been browned, then remove from pot.",
+   "Sauté onion in remaining oil until translucent and slightly browned around edges. Mix in the curry paste, chiles, fish sauce, broth, tomato paste, potatoes, and garlic.",
+   "Return the chicken to the pot. Cover tightly and place in 250°F oven for 4½ hours, or until chicken is cooked through and tender.",
+   "Sprinkle individual serving bowls with chopped parsley and serve warm."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ASpicy_Chicken_Stew",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ASpicy_Chicken_Stew&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4518687
+  },
+  "flags": [
+   "meal type guessed",
+   "role (main/side) unclear",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-spicy-chilli-chicken",
@@ -13973,6 +18608,81 @@
    "some ingredient quantities missing"
   ],
   "rejected_reason": "contains meat/fish"
+ },
+ {
+  "id": "wb-sylheti-tangy-curry",
+  "name_en": "Sylheti Tangy Curry",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "other",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1 kg organic tomatoes, chopped",
+    "quantity": "1",
+    "unit": "kg"
+   },
+   {
+    "group": null,
+    "text": "Vegetable oil (e.g. canola, sunflower, or olive oil)",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "½ cup organic garlic, minced",
+    "quantity": "½",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "½ cup onion paste",
+    "quantity": "½",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "Salt, to taste",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Turmeric",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 cups boiling water",
+    "quantity": "2",
+    "unit": "cups"
+   }
+  ],
+  "steps": [],
+  "recipe_available": false,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ASylheti_Tangy_Curry",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ASylheti_Tangy_Curry&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517568
+  },
+  "flags": [
+   "meal type guessed",
+   "recipe not available",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-tadka-dhal-spiced-lentil-curry-i",
@@ -14631,6 +19341,297 @@
   "rejected_reason": null
  },
  {
+  "id": "wb-thai-green-curry-paste",
+  "name_en": "Thai Green Curry Paste",
+  "name_ta": null,
+  "role": "main",
+  "course": "basic_prep",
+  "diet": "veg",
+  "method": "other",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "16 green piri-piri chilli-peppers, chopped",
+    "quantity": "16",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 branches lemongrass, smashed",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "3 cloves garlic, pressed",
+    "quantity": "3",
+    "unit": "cloves"
+   },
+   {
+    "group": null,
+    "text": "3 scallions, chopped",
+    "quantity": "3",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon grated ginger root",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon coriander seed",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon caraway seed",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "4 whole cloves",
+    "quantity": "4",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon nutmeg",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon trassi",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "3 tablespoons oil",
+    "quantity": "3",
+    "unit": "tablespoons"
+   }
+  ],
+  "steps": [
+   "Grind the green chilli peppers, garlic, lemongrass, and scallions in a mortar.",
+   "Add the remaining ingredients except for the oil, and keep grinding to a fluid paste.",
+   "Mix in the oil.",
+   "Store in an airtight container in the refrigerator for up to 1 month."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AThai_Green_Curry_Paste",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AThai_Green_Curry_Paste&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517570
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
+  "id": "wb-thai-green-curry-with-chicken",
+  "name_en": "Thai Green Curry with Chicken",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1 tbsp vegetable oil",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "2 tbsp Thai green curry paste (according to taste)",
+    "quantity": "2",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "1 tbsp soft dark brown sugar",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": null,
+    "text": "1–2 thick stalks lemongrass, fat ends bashed with a rolling pin (optional)",
+    "quantity": "1–2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "750 g (1½ lb) skinless, boneless chicken, cut into chunks (use breast and/or leg meat)",
+    "quantity": "750",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "6–8 kaffir lime leaves, torn into pieces (if unavailable, use the grated zest of 1 lime)",
+    "quantity": "6–8",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "400 ml (14 fl oz) coconut milk",
+    "quantity": "400",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "1 good shake of Thai fish sauce or light soy sauce",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 small handful of coriander leaves, roughly chopped",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "½–1 ea. lime, juiced",
+    "quantity": "½–1",
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Heat the oil in a wok or large frying pan.",
+   "Add the green curry paste and sugar and cook over a fairly high heat for about a minute, stirring with the lemongrass, if using.",
+   "Reduce the heat slightly and stir in the chicken pieces and lime leaves or zest until coated in the paste.",
+   "Add the coconut milk, fish sauce or soy sauce and bring to a simmer, cooking for 25–30 minutes until thickened slightly.",
+   "Stir in the coriander and lime juice.",
+   "Check for seasoning, adding more fish sauce or soy sauce if needed.",
+   "Leave the curry to sit for a few minutes so the sauce becomes creamier. You will also taste the true flavours of the curry paste ingredients when it's slightly cooler.",
+   "Serve with lots of fragrant Thai jasmine rice."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AThai_Green_Curry_with_Chicken",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AThai_Green_Curry_with_Chicken&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4599053
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
+  "id": "wb-thai-red-curry-paste",
+  "name_en": "Thai Red Curry Paste",
+  "name_ta": null,
+  "role": "main",
+  "course": "basic_prep",
+  "diet": "non_veg",
+  "method": "other",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "12 small red Thai chiles, chopped",
+    "quantity": "12",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 branch of lemongrass",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "3 cloves of garlic, pressed",
+    "quantity": "3",
+    "unit": "cloves"
+   },
+   {
+    "group": null,
+    "text": "1 small onion",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon grated ginger root",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "2 tablespoons freshly chopped cilantro, leaves and stems",
+    "quantity": "2",
+    "unit": "tablespoons"
+   },
+   {
+    "group": null,
+    "text": "1 pinch of ground cumin",
+    "quantity": "1",
+    "unit": "pinch"
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon trassi (shrimp paste)",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "2 tablespoons oil",
+    "quantity": "2",
+    "unit": "tablespoons"
+   }
+  ],
+  "steps": [
+   "Grind the red chiles, garlic, lemongrass, and onion in a mortar.",
+   "Add the remaining ingredients except for the oil, and keep grinding to make a fluid paste.",
+   "Mix in the oil. Store in an airtight container in the refrigerator for up to 1 month."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AThai_Red_Curry_Paste",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AThai_Red_Curry_Paste&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517571
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
   "id": "wb-thalassery-biryani",
   "name_en": "Thalassery Biryani",
   "name_ta": null,
@@ -14883,6 +19884,188 @@
   "rejected_reason": "contains meat/fish"
  },
  {
+  "id": "wb-tod-mun-thai-fish-cakes",
+  "name_en": "Tod Mun (Thai Fish Cakes)",
+  "name_ta": null,
+  "role": "unknown",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "other",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "½ cup (120 ml) vegetable oil (for frying)",
+    "quantity": "½",
+    "unit": "cup"
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon (15 ml) sugar",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "½ teaspoon (7.5 ml) salt",
+    "quantity": "½",
+    "unit": "teaspoon"
+   },
+   {
+    "group": null,
+    "text": "120 grams (about ¼ lb) green beans",
+    "quantity": "120",
+    "unit": "grams"
+   },
+   {
+    "group": null,
+    "text": "360 grams (about ¾ lb) ground fish or fish paste (pla kuud)",
+    "quantity": "360",
+    "unit": "grams"
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon (15 ml) red curry paste",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "1 egg",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "3 Kaffir lime leaves",
+    "quantity": "3",
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Stack the lime leaves and roll them together into a tube shape. Slice them into thin strips.",
+   "Slice the green beans into small (½ inch) pieces.",
+   "Mince the fish.",
+   "Mix all the ingredients except the green beans and lime leaves in a bowl.",
+   "Stir until the mixture is smooth.",
+   "Add the green beans and lime leaves to the mixture and stir again.",
+   "Add the oil to a frying pan and heat to a medium temperature.",
+   "Drop a tablespoon of the mixture into the pan and flatten slightly. When the bottom is cooked, turn over.",
+   "When cooked on both sides, place on a paper towel to drain any extra oil. Continue with the rest of the mixture."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ATod_Mun_%28Thai_Fish_Cakes%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ATod_Mun_%28Thai_Fish_Cakes%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4535142
+  },
+  "flags": [
+   "meal type guessed",
+   "role (main/side) unclear",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
+  "id": "wb-tomato-curry",
+  "name_en": "Tomato Curry",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "1 apple, grated",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 onion, chopped",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 tomatoes, sliced",
+    "quantity": "2",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "2 oz (55 g) butter",
+    "quantity": "2",
+    "unit": "oz"
+   },
+   {
+    "group": null,
+    "text": "1 tsp (5 ml) curry powder",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": null,
+    "text": "Milk",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Salt",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Black pepper",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Boiled rice",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Fry apple and onion in the butter until blended.",
+   "Mix curry powder in a little milk, and stir in.",
+   "Season with salt and pepper.",
+   "Fry tomatoes in a separate pan.",
+   "Cover them with the curry mixture, and serve within a wall of boiled rice."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ATomato_Curry",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ATomato_Curry&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4523275
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence",
+   "some ingredient quantities missing"
+  ],
+  "rejected_reason": "not clearly Indian"
+ },
+ {
   "id": "wb-traditional-pilau-rice",
   "name_en": "Traditional Pilau Rice",
   "name_ta": null,
@@ -15002,6 +20185,100 @@
    "some ingredient quantities missing"
   ],
   "rejected_reason": "contains meat/fish"
+ },
+ {
+  "id": "wb-tuna-curry",
+  "name_en": "Tuna Curry",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "non_veg",
+  "method": "sauteed",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "3 tablespoons (45 g / 45 ml) butter or olive oil",
+    "quantity": "3",
+    "unit": "tablespoons"
+   },
+   {
+    "group": null,
+    "text": "1 medium onion, diced",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon (8 g) flour",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon (6 g) curry powder",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "250 ml (1 cup + 1 tablespoon) milk",
+    "quantity": "250",
+    "unit": "ml"
+   },
+   {
+    "group": null,
+    "text": "100 g (3½ oz) frozen vegetables, such as carrot slices, green beans, or peas",
+    "quantity": "100",
+    "unit": "g"
+   },
+   {
+    "group": null,
+    "text": "1 can (150 g/5¼ oz) tuna in water, drained",
+    "quantity": "1",
+    "unit": "can"
+   },
+   {
+    "group": null,
+    "text": "Salt to taste",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "Pepper to taste",
+    "quantity": null,
+    "unit": null
+   }
+  ],
+  "steps": [
+   "Heat the oil or melt the butter in a saucepan.",
+   "Sauté the onion in the butter or olive oil until transparent.",
+   "Add the flour and stir until the flour is completely incorporated.",
+   "Add the curry powder and stir until it is completely incorporated.",
+   "Add the milk and frozen veggies and stir until the mixture gets hot again.",
+   "Stir in the tuna.",
+   "Salt and pepper to taste. Tuna is naturally salty, so add the tuna before tasting.",
+   "Heat thoroughly and serve over rice."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3ATuna_Curry",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3ATuna_Curry&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517577
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-upeseru-indian-lentils-with-greens",
@@ -15139,6 +20416,140 @@
    "role (main/side) unclear",
    "cooking method low confidence",
    "some ingredient quantities missing"
+  ],
+  "rejected_reason": null
+ },
+ {
+  "id": "wb-upma-indian-semolina-porridge",
+  "name_en": "Upma (Indian Semolina Porridge)",
+  "name_ta": null,
+  "role": "main",
+  "course": "meal",
+  "diet": "veg",
+  "method": "boiled",
+  "meal_types": [
+   "dinner",
+   "lunch"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": "Base",
+    "text": "1 cup semolina",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": "Base",
+    "text": "1 cup mixed finely-chopped vegetables such as onion, carrots, lima beans, potatoes, capsicum, tomatoes, peas, etc.",
+    "quantity": "1",
+    "unit": "cup"
+   },
+   {
+    "group": "Base",
+    "text": "2–3 small green chillies, chopped",
+    "quantity": "2–3",
+    "unit": null
+   },
+   {
+    "group": "Base",
+    "text": "¼-inch piece fresh ginger, chopped",
+    "quantity": "¼",
+    "unit": null
+   },
+   {
+    "group": "Base",
+    "text": "1 sprig fresh coriander, finely-chopped",
+    "quantity": "1",
+    "unit": "sprig"
+   },
+   {
+    "group": "Base",
+    "text": "2 tbsp freshly-grated coconut",
+    "quantity": "2",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Base",
+    "text": "Salt to taste",
+    "quantity": null,
+    "unit": null
+   },
+   {
+    "group": "Base",
+    "text": "½ tsp sugar",
+    "quantity": "½",
+    "unit": "tsp"
+   },
+   {
+    "group": "Seasoning",
+    "text": "1 tbsp oil/ghee",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Seasoning",
+    "text": "1 tsp mustard seeds",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Seasoning",
+    "text": "1 tsp cumin seeds",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Seasoning",
+    "text": "1 tsp urad bean",
+    "quantity": "1",
+    "unit": "tsp"
+   },
+   {
+    "group": "Seasoning",
+    "text": "1 tbsp peanuts",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Seasoning",
+    "text": "1 tbsp cashew halves",
+    "quantity": "1",
+    "unit": "tbsp"
+   },
+   {
+    "group": "Seasoning",
+    "text": "1 pinch asafoetida",
+    "quantity": "1",
+    "unit": "pinch"
+   },
+   {
+    "group": "Seasoning",
+    "text": "4–5 curry leaves",
+    "quantity": "4–5",
+    "unit": null
+   }
+  ],
+  "steps": [
+   "In a heated saucepan, lightly toast semolina until it changes to a light brown color and gives out a roasted smell. Pour it out onto a dry plate and allow to cool.",
+   "To the same pan add ½ tbsp oil/ghee and allow it to heat up (about 1 minute). Now add all the seasoning ingredients, starting first with mustard seeds, cumin, black gram, peanuts, and cashews in that order. Wait for the mustard seeds to crackle and then add asafoetida and curry leaves.",
+   "Add the chopped ginger, green chillies, and onions. Sauté for 1 minute, then add the remaining veggies and 1 tbsp coconut. Sauté again for about 1 minute, then add 1½ cups of water and salt. Bring to a boil, lower to a simmer over medium heat, and cover to let the veggies cook for a few minutes.",
+   "After the veggies are cooked, remove cover and stir in the sugar. Lower the heat further and start folding in the roasted and cooled semolina slowly while stirring constantly.",
+   "Cover and let it cook for a few minutes.",
+   "Garnish with the remaining coconut and chopped coriander leaves."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AUpma_%28Indian_Semolina_Porridge%29",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AUpma_%28Indian_Semolina_Porridge%29&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4677920
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
   ],
   "rejected_reason": null
  },
@@ -15357,6 +20768,104 @@
    "some ingredient quantities missing"
   ],
   "rejected_reason": "course is dessert"
+ },
+ {
+  "id": "wb-yellow-curry-paste",
+  "name_en": "Yellow Curry Paste",
+  "name_ta": null,
+  "role": "main",
+  "course": "basic_prep",
+  "diet": "veg",
+  "method": "roasted",
+  "meal_types": [
+   "lunch",
+   "dinner"
+  ],
+  "servings": null,
+  "ingredients": [
+   {
+    "group": null,
+    "text": "2 tablespoons coriander seed",
+    "quantity": "2",
+    "unit": "tablespoons"
+   },
+   {
+    "group": null,
+    "text": "2 tablespoons cumin seed",
+    "quantity": "2",
+    "unit": "tablespoons"
+   },
+   {
+    "group": null,
+    "text": "3 branches lemongrass, chopped",
+    "quantity": "3",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon grated ginger root",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "6 red chilli peppers, seeded and chopped",
+    "quantity": "6",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon salt",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "3 cloves garlic, smashed",
+    "quantity": "3",
+    "unit": "cloves"
+   },
+   {
+    "group": null,
+    "text": "1 shallot, chopped",
+    "quantity": "1",
+    "unit": null
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon turmeric",
+    "quantity": "1",
+    "unit": "tablespoon"
+   },
+   {
+    "group": null,
+    "text": "1 tablespoon trassi",
+    "quantity": "1",
+    "unit": "tablespoon"
+   }
+  ],
+  "steps": [
+   "Toast the cumin and coriander seeds in a pan for 3–4 minutes. Set aside.",
+   "Grind lemongrass and ginger in a mortar, add chilli-peppers and salt, and grind for 4 minutes.",
+   "Add garlic and shallot and keep grinding.",
+   "Add the roasted cumin and coriander seeds and turmeric.",
+   "Add the trassi and grind to a fluid paste.",
+   "Store in an airtight container in the refrigerator for storage (lasts 1 month)."
+  ],
+  "recipe_available": true,
+  "nutrition": null,
+  "source": {
+   "name": "Wikibooks Cookbook",
+   "url": "https://en.wikibooks.org/wiki/Cookbook%3AYellow_Curry_Paste",
+   "history_url": "https://en.wikibooks.org/w/index.php?title=Cookbook%3AYellow_Curry_Paste&action=history",
+   "license": "CC BY-SA 4.0",
+   "revision": 4517579
+  },
+  "flags": [
+   "meal type guessed",
+   "cooking method low confidence"
+  ],
+  "rejected_reason": "not clearly Indian"
  },
  {
   "id": "wb-yogurt-curry-soup-kadhi",
