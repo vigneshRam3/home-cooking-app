@@ -1,0 +1,14 @@
+{
+  "name": "Home Cooking",
+  "short_name": "Home Cooking",
+  "description": "Daily Indian vegetarian lunch and dinner ideas with side dish pairings.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#0b5d1e",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}

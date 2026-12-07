@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+  <meta name="theme-color" content="#0b5d1e">
+  <title>Home Cooking</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <h1 id="title">Today</h1>
+    <div class="fontbtns" role="group" aria-label="Text size">
+      <button id="font-down" aria-label="Smaller text">A-</button>
+      <button id="font-up" aria-label="Larger text">A+</button>
+    </div>
+  </header>
+
+  <main id="view" tabindex="-1"></main>
+
+  <nav id="tabs" aria-label="Main">
+    <button data-tab="today" aria-current="page">Today</button>
+    <button data-tab="all">All</button>
+    <button data-tab="favs">Favorites</button>
+  </nav>
+
+  <dialog id="detail">
+    <div id="detail-body"></div>
+    <button id="detail-close">Close</button>
+  </dialog>
+
+  <script src="data.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

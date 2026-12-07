@@ -1,0 +1,2210 @@
+[
+ {
+  "key": "beans",
+  "name": "French Beans",
+  "category": "vegetable",
+  "aliases": [
+   "beans",
+   "green beans"
+  ],
+  "types_or_varieties": [
+   "green french beans",
+   "flat beans"
+  ],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-beans-poriyal",
+    "name": "Beans Poriyal",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-beans-paruppu-usili",
+    "name": "Beans Paruppu Usili",
+    "role": "side",
+    "style": "usili",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "cluster_beans",
+  "name": "Cluster Beans",
+  "category": "vegetable",
+  "aliases": [
+   "kothavarangai",
+   "gavar",
+   "guar"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-cluster-beans-poriyal",
+    "name": "Cluster Beans Poriyal",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-cluster-beans-paruppu-usili",
+    "name": "Cluster Beans Paruppu Usili",
+    "role": "side",
+    "style": "usili",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "broad_beans",
+  "name": "Broad Beans",
+  "category": "vegetable",
+  "aliases": [
+   "avarakkai",
+   "sem"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-broad-beans-poriyal",
+    "name": "Broad Beans Poriyal (Avarakkai Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "cabbage",
+  "name": "Cabbage",
+  "category": "brassica",
+  "aliases": [
+   "muttaikose",
+   "patta gobi"
+  ],
+  "types_or_varieties": [
+   "green cabbage",
+   "red cabbage",
+   "Chinese cabbage"
+  ],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-cabbage-poriyal",
+    "name": "Cabbage Poriyal",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-cabbage-thoran",
+    "name": "Cabbage Thoran",
+    "role": "side",
+    "style": "thoran",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-cabbage-kootu",
+    "name": "Cabbage Kootu",
+    "role": "side",
+    "style": "kootu",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "cauliflower",
+  "name": "Cauliflower",
+  "category": "brassica",
+  "aliases": [
+   "gobi",
+   "phool gobi"
+  ],
+  "types_or_varieties": [
+   "white cauliflower",
+   "purple cauliflower",
+   "orange cauliflower",
+   "green cauliflower",
+   "romanesco"
+  ],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-gobi-paratha",
+    "name": "Gobi Paratha",
+    "role": "main",
+    "style": "paratha",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-cauliflower-poriyal",
+    "name": "Cauliflower Poriyal (Gobi Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-aloo-gobi",
+    "name": "Aloo Gobi",
+    "role": "side",
+    "style": "dry_curry",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "broccoli",
+  "name": "Broccoli",
+  "category": "brassica",
+  "aliases": [
+   "broccoli"
+  ],
+  "types_or_varieties": [
+   "green broccoli",
+   "broccolini"
+  ],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-broccoli-poriyal",
+    "name": "Broccoli Poriyal",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "kohlrabi",
+  "name": "Kohlrabi",
+  "category": "brassica",
+  "aliases": [
+   "knol khol",
+   "navalkol"
+  ],
+  "types_or_varieties": [
+   "green kohlrabi",
+   "purple kohlrabi"
+  ],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-kohlrabi-poriyal",
+    "name": "Kohlrabi Poriyal (Knol Khol Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "turnip",
+  "name": "Turnip",
+  "category": "root",
+  "aliases": [
+   "turnip",
+   "shalgam"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-turnip-poriyal",
+    "name": "Turnip Poriyal",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "radish",
+  "name": "Radish",
+  "category": "root",
+  "aliases": [
+   "mullangi",
+   "mooli"
+  ],
+  "types_or_varieties": [
+   "white radish",
+   "pink radish"
+  ],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-radish-sambar",
+    "name": "Radish Sambar (Mullangi Sambar)",
+    "role": "main",
+    "style": "sambar",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-mooli-paratha",
+    "name": "Mooli Paratha",
+    "role": "main",
+    "style": "paratha",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-radish-poriyal",
+    "name": "Radish Poriyal (Mullangi Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "carrot",
+  "name": "Carrot",
+  "category": "root",
+  "aliases": [
+   "carrot",
+   "gajar"
+  ],
+  "types_or_varieties": [
+   "orange carrot",
+   "red carrot"
+  ],
+  "dish_count": 4,
+  "dishes": [
+   {
+    "id": "cat-carrot-rice",
+    "name": "Carrot Rice",
+    "role": "main",
+    "style": "variety_rice",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-carrot-poriyal",
+    "name": "Carrot Poriyal",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-carrot-raita",
+    "name": "Carrot Raita",
+    "role": "side",
+    "style": "raita",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-carrot-kosambari",
+    "name": "Carrot Kosambari",
+    "role": "side",
+    "style": "salad",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "beetroot",
+  "name": "Beetroot",
+  "category": "root",
+  "aliases": [
+   "beetroot",
+   "beet"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 5,
+  "dishes": [
+   {
+    "id": "cat-beetroot-rice",
+    "name": "Beetroot Rice",
+    "role": "main",
+    "style": "variety_rice",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-beetroot-poriyal",
+    "name": "Beetroot Poriyal",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-beetroot-pachadi",
+    "name": "Beetroot Pachadi",
+    "role": "side",
+    "style": "pachadi",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-beetroot-raita",
+    "name": "Beetroot Raita",
+    "role": "side",
+    "style": "raita",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-beetroot-chutney",
+    "name": "Beetroot Chutney",
+    "role": "side",
+    "style": "chutney",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "potato",
+  "name": "Potato",
+  "category": "root",
+  "aliases": [
+   "urulaikizhangu",
+   "aloo"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 7,
+  "dishes": [
+   {
+    "id": "cat-masala-dosa",
+    "name": "Masala Dosa",
+    "role": "main",
+    "style": "dosa",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-aloo-paratha",
+    "name": "Aloo Paratha",
+    "role": "main",
+    "style": "paratha",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-potato-podimas",
+    "name": "Potato Podimas (Urulaikizhangu Podimas)",
+    "role": "side",
+    "style": "podimas",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-potato-roast",
+    "name": "Potato Roast (Urulai Roast)",
+    "role": "side",
+    "style": "fry",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-jeera-aloo",
+    "name": "Jeera Aloo",
+    "role": "side",
+    "style": "dry_curry",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-aloo-matar",
+    "name": "Aloo Matar",
+    "role": "side",
+    "style": "gravy",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-poori-masala",
+    "name": "Poori Masala (Potato Masala)",
+    "role": "side",
+    "style": "tiffin_gravy",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "sweet_potato",
+  "name": "Sweet Potato",
+  "category": "root",
+  "aliases": [
+   "sakkaravalli kizhangu",
+   "shakarkandi"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-sweet-potato-poriyal",
+    "name": "Sweet Potato Poriyal (Sakkaravalli Kizhangu Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "yam",
+  "name": "Elephant Foot Yam",
+  "category": "root",
+  "aliases": [
+   "senai kizhangu",
+   "suran"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-yam-poriyal",
+    "name": "Yam Poriyal (Senai Kizhangu Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-yam-roast",
+    "name": "Yam Roast (Senai Kizhangu Roast)",
+    "role": "side",
+    "style": "fry",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "colocasia",
+  "name": "Colocasia",
+  "category": "root",
+  "aliases": [
+   "seppankizhangu",
+   "arbi",
+   "taro root"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-colocasia-roast",
+    "name": "Colocasia Roast (Seppankizhangu Roast)",
+    "role": "side",
+    "style": "fry",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-arbi-masala",
+    "name": "Arbi Masala (Dry Colocasia Curry)",
+    "role": "side",
+    "style": "dry_curry",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "brinjal",
+  "name": "Brinjal",
+  "category": "fruit_vegetable",
+  "aliases": [
+   "kathirikai",
+   "baingan",
+   "vankaya"
+  ],
+  "types_or_varieties": [
+   "round purple",
+   "long green",
+   "small round for stuffing",
+   "white"
+  ],
+  "dish_count": 10,
+  "dishes": [
+   {
+    "id": "cat-brinjal-sambar",
+    "name": "Brinjal Sambar (Kathirikai Sambar)",
+    "role": "main",
+    "style": "sambar",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-kathirikai-kara-kuzhambu",
+    "name": "Kathirikai Kara Kuzhambu (Brinjal Spicy Gravy)",
+    "role": "main",
+    "style": "kuzhambu",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-ennai-kathirikai-kuzhambu",
+    "name": "Ennai Kathirikai Kuzhambu (Stuffed Brinjal Gravy)",
+    "role": "main",
+    "style": "kuzhambu",
+    "oil_level": "high"
+   },
+   {
+    "id": "cat-vangi-bath",
+    "name": "Vangi Bath (Brinjal Rice)",
+    "role": "main",
+    "style": "variety_rice",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-brinjal-poriyal",
+    "name": "Brinjal Poriyal (Kathirikai Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-brinjal-fry",
+    "name": "Brinjal Fry (Kathirikai Varuval)",
+    "role": "side",
+    "style": "fry",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-kathirikai-pachadi",
+    "name": "Kathirikai Pachadi (Brinjal Pachadi)",
+    "role": "side",
+    "style": "pachadi",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-brinjal-chutney",
+    "name": "Brinjal Chutney (Kathirikai Thogayal)",
+    "role": "side",
+    "style": "thogayal",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-kathirikai-gotsu",
+    "name": "Kathirikai Gotsu (Brinjal Gotsu)",
+    "role": "side",
+    "style": "tiffin_gravy",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-baingan-bharta",
+    "name": "Baingan Bharta",
+    "role": "side",
+    "style": "dry_curry",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "okra",
+  "name": "Okra",
+  "category": "fruit_vegetable",
+  "aliases": [
+   "vendakkai",
+   "bhindi",
+   "ladies finger"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 5,
+  "dishes": [
+   {
+    "id": "cat-okra-sambar",
+    "name": "Okra Sambar (Vendakkai Sambar)",
+    "role": "main",
+    "style": "sambar",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-vendakkai-puli-kuzhambu",
+    "name": "Vendakkai Puli Kuzhambu (Okra Tamarind Gravy)",
+    "role": "main",
+    "style": "kuzhambu",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-okra-poriyal",
+    "name": "Okra Poriyal (Vendakkai Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-vendakkai-pachadi",
+    "name": "Vendakkai Pachadi (Okra Yogurt Pachadi)",
+    "role": "side",
+    "style": "pachadi",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-bhindi-masala",
+    "name": "Bhindi Masala",
+    "role": "side",
+    "style": "dry_curry",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "tomato",
+  "name": "Tomato",
+  "category": "fruit_vegetable",
+  "aliases": [
+   "thakkali"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 7,
+  "dishes": [
+   {
+    "id": "cat-tomato-rasam",
+    "name": "Tomato Rasam",
+    "role": "main",
+    "style": "rasam",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-tomato-pappu",
+    "name": "Tomato Pappu (Andhra Dal)",
+    "role": "main",
+    "style": "dal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-tomato-rice",
+    "name": "Tomato Rice (Thakkali Sadam)",
+    "role": "main",
+    "style": "variety_rice",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-tomato-kootu",
+    "name": "Tomato Kootu (Thakkali Kootu)",
+    "role": "side",
+    "style": "kootu",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-tomato-raita",
+    "name": "Tomato Raita",
+    "role": "side",
+    "style": "raita",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-tomato-chutney",
+    "name": "Tomato Chutney (Thakkali Chutney)",
+    "role": "side",
+    "style": "chutney",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-tomato-thokku",
+    "name": "Tomato Thokku",
+    "role": "side",
+    "style": "pickle",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "capsicum",
+  "name": "Capsicum",
+  "category": "fruit_vegetable",
+  "aliases": [
+   "kudaimilagai",
+   "shimla mirch",
+   "bell pepper"
+  ],
+  "types_or_varieties": [
+   "green",
+   "red",
+   "yellow"
+  ],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-capsicum-rice",
+    "name": "Capsicum Rice",
+    "role": "main",
+    "style": "variety_rice",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-capsicum-masala",
+    "name": "Capsicum Masala (Dry)",
+    "role": "side",
+    "style": "dry_curry",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "chayote",
+  "name": "Chayote",
+  "category": "gourd",
+  "aliases": [
+   "chow chow",
+   "seemai kathirikai"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-chow-chow-poriyal",
+    "name": "Chow Chow Poriyal (Chayote Stir Fry)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-chow-chow-kootu",
+    "name": "Chow Chow Kootu (Chayote Kootu)",
+    "role": "side",
+    "style": "kootu",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "cucumber",
+  "name": "Cucumber",
+  "category": "gourd",
+  "aliases": [
+   "vellarikai",
+   "kheera"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 4,
+  "dishes": [
+   {
+    "id": "cat-cucumber-pachadi",
+    "name": "Cucumber Pachadi",
+    "role": "side",
+    "style": "pachadi",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-cucumber-raita",
+    "name": "Cucumber Raita",
+    "role": "side",
+    "style": "raita",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-cucumber-kosambari",
+    "name": "Cucumber Kosambari",
+    "role": "side",
+    "style": "salad",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-kachumber-salad",
+    "name": "Kachumber Salad (Cucumber Tomato Onion)",
+    "role": "side",
+    "style": "salad",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "yellow_cucumber",
+  "name": "Yellow Cucumber",
+  "category": "gourd",
+  "aliases": [
+   "dosakaya"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-dosakaya-pappu",
+    "name": "Dosakaya Pappu (Yellow Cucumber Dal)",
+    "role": "main",
+    "style": "dal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-dosakaya-pachadi",
+    "name": "Dosakaya Pachadi (Yellow Cucumber Chutney)",
+    "role": "side",
+    "style": "chutney",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "bottle_gourd",
+  "name": "Bottle Gourd",
+  "category": "gourd",
+  "aliases": [
+   "sorakkai",
+   "lauki",
+   "dudhi"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-bottle-gourd-dal",
+    "name": "Bottle Gourd Dal (Sorakkai Paruppu)",
+    "role": "main",
+    "style": "dal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-bottle-gourd-poriyal",
+    "name": "Bottle Gourd Poriyal (Sorakkai Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-sorakkai-kootu",
+    "name": "Sorakkai Kootu (Bottle Gourd Kootu)",
+    "role": "side",
+    "style": "kootu",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "ridge_gourd",
+  "name": "Ridge Gourd",
+  "category": "gourd",
+  "aliases": [
+   "peerkangai",
+   "turai"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-ridge-gourd-poriyal",
+    "name": "Ridge Gourd Poriyal (Peerkangai Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-peerkangai-thol-thuvaiyal",
+    "name": "Peerkangai Thol Thuvaiyal (Ridge Gourd Peel Chutney)",
+    "role": "side",
+    "style": "thogayal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-peerkangai-kootu",
+    "name": "Peerkangai Kootu (Ridge Gourd Kootu)",
+    "role": "side",
+    "style": "kootu",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "snake_gourd",
+  "name": "Snake Gourd",
+  "category": "gourd",
+  "aliases": [
+   "pudalangai",
+   "padavalanga"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-snake-gourd-poriyal",
+    "name": "Snake Gourd Poriyal (Pudalangai Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-snake-gourd-thoran",
+    "name": "Snake Gourd Thoran (Padavalanga Thoran)",
+    "role": "side",
+    "style": "thoran",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-pudalangai-kootu",
+    "name": "Pudalangai Kootu (Snake Gourd Kootu)",
+    "role": "side",
+    "style": "kootu",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "bitter_gourd",
+  "name": "Bitter Gourd",
+  "category": "gourd",
+  "aliases": [
+   "pavakkai",
+   "karela"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 4,
+  "dishes": [
+   {
+    "id": "cat-bitter-gourd-poriyal",
+    "name": "Bitter Gourd Poriyal (Pavakkai Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-bitter-gourd-fry",
+    "name": "Bitter Gourd Fry (Pavakkai Varuval)",
+    "role": "side",
+    "style": "fry",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-pavakkai-pitlai",
+    "name": "Pavakkai Pitlai (Bitter Gourd Pitlai)",
+    "role": "side",
+    "style": "kootu",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-pavakkai-pachadi",
+    "name": "Pavakkai Pachadi (Bitter Gourd Pachadi)",
+    "role": "side",
+    "style": "pachadi",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "ash_gourd",
+  "name": "Ash Gourd",
+  "category": "gourd",
+  "aliases": [
+   "poosanikai",
+   "petha",
+   "kumbalanga"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-poosanikai-kootu",
+    "name": "Poosanikai Kootu (Ash Gourd Kootu)",
+    "role": "side",
+    "style": "kootu",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-olan",
+    "name": "Olan",
+    "role": "side",
+    "style": "kerala_curry",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "pumpkin",
+  "name": "Pumpkin",
+  "category": "gourd",
+  "aliases": [
+   "parangikai",
+   "kaddu",
+   "mathanga"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 4,
+  "dishes": [
+   {
+    "id": "cat-pumpkin-sambar",
+    "name": "Pumpkin Sambar (Parangikai Sambar)",
+    "role": "main",
+    "style": "sambar",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-pumpkin-poriyal",
+    "name": "Pumpkin Poriyal (Parangikai Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-parangikai-kootu",
+    "name": "Parangikai Kootu (Pumpkin Kootu)",
+    "role": "side",
+    "style": "kootu",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-mathanga-erissery",
+    "name": "Mathanga Erissery (Pumpkin Erissery)",
+    "role": "side",
+    "style": "kerala_curry",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "ivy_gourd",
+  "name": "Ivy Gourd",
+  "category": "gourd",
+  "aliases": [
+   "kovakkai",
+   "tindora",
+   "tendli"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-ivy-gourd-poriyal",
+    "name": "Ivy Gourd Poriyal (Kovakkai Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-ivy-gourd-fry",
+    "name": "Ivy Gourd Fry (Kovakkai Fry)",
+    "role": "side",
+    "style": "fry",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "pointed_gourd",
+  "name": "Pointed Gourd",
+  "category": "gourd",
+  "aliases": [
+   "parwal"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-parwal-masala",
+    "name": "Parwal Masala (Pointed Gourd Curry)",
+    "role": "side",
+    "style": "dry_curry",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "tinda",
+  "name": "Apple Gourd",
+  "category": "gourd",
+  "aliases": [
+   "tinda"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-tinda-masala",
+    "name": "Tinda Masala (Apple Gourd Curry)",
+    "role": "side",
+    "style": "dry_curry",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "raw_banana",
+  "name": "Raw Banana",
+  "category": "banana",
+  "aliases": [
+   "vazhakkai",
+   "kaccha kela"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-raw-banana-poriyal",
+    "name": "Raw Banana Poriyal (Vazhakkai Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-raw-banana-fry",
+    "name": "Raw Banana Fry (Vazhakkai Varuval)",
+    "role": "side",
+    "style": "fry",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-raw-banana-podimas",
+    "name": "Raw Banana Podimas (Vazhakkai Podimas)",
+    "role": "side",
+    "style": "podimas",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "banana_stem",
+  "name": "Banana Stem",
+  "category": "banana",
+  "aliases": [
+   "vazhaithandu"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-banana-stem-poriyal",
+    "name": "Banana Stem Poriyal (Vazhaithandu Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-banana-stem-kootu",
+    "name": "Banana Stem Kootu (Vazhaithandu Kootu)",
+    "role": "side",
+    "style": "kootu",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "banana_flower",
+  "name": "Banana Flower",
+  "category": "banana",
+  "aliases": [
+   "vazhaipoo",
+   "banana blossom"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-banana-flower-poriyal",
+    "name": "Banana Flower Poriyal (Vazhaipoo Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-banana-flower-usili",
+    "name": "Banana Flower Usili (Vazhaipoo Usili)",
+    "role": "side",
+    "style": "usili",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "drumstick",
+  "name": "Drumstick",
+  "category": "vegetable",
+  "aliases": [
+   "murungakkai",
+   "moringa pods"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-drumstick-sambar",
+    "name": "Drumstick Sambar (Murungakkai Sambar)",
+    "role": "main",
+    "style": "sambar",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-drumstick-masala",
+    "name": "Drumstick Masala (Murungakkai Masala)",
+    "role": "side",
+    "style": "dry_curry",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "raw_papaya",
+  "name": "Raw Papaya",
+  "category": "fruit_used_as_vegetable",
+  "aliases": [
+   "pappali kai"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-raw-papaya-poriyal",
+    "name": "Raw Papaya Poriyal",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-raw-papaya-kootu",
+    "name": "Raw Papaya Kootu (Pappali Kootu)",
+    "role": "side",
+    "style": "kootu",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "jackfruit",
+  "name": "Raw Jackfruit",
+  "category": "fruit_used_as_vegetable",
+  "aliases": [
+   "palakkai",
+   "kathal",
+   "chakka"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-raw-jackfruit-thoran",
+    "name": "Raw Jackfruit Thoran (Chakka Thoran)",
+    "role": "side",
+    "style": "thoran",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-raw-jackfruit-masala",
+    "name": "Raw Jackfruit Masala (Kathal Sabzi)",
+    "role": "side",
+    "style": "dry_curry",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "raw_mango",
+  "name": "Raw Mango",
+  "category": "fruit_used_as_vegetable",
+  "aliases": [
+   "maangai",
+   "kacchi kairi"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-raw-mango-rice",
+    "name": "Raw Mango Rice (Maangai Sadam)",
+    "role": "main",
+    "style": "variety_rice",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-maangai-pachadi",
+    "name": "Maangai Pachadi (Raw Mango Pachadi)",
+    "role": "side",
+    "style": "pachadi",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-raw-mango-pickle",
+    "name": "Raw Mango Pickle (Mango Avakaya)",
+    "role": "side",
+    "style": "pickle",
+    "oil_level": "high"
+   }
+  ]
+ },
+ {
+  "key": "pineapple",
+  "name": "Pineapple",
+  "category": "fruit_used_as_vegetable",
+  "aliases": [
+   "annasi pazham"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-pineapple-rasam",
+    "name": "Pineapple Rasam",
+    "role": "main",
+    "style": "rasam",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-pineapple-pachadi",
+    "name": "Pineapple Pachadi",
+    "role": "side",
+    "style": "pachadi",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "green_peas",
+  "name": "Green Peas",
+  "category": "vegetable",
+  "aliases": [
+   "pattani",
+   "matar"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-peas-pulao",
+    "name": "Peas Pulao",
+    "role": "main",
+    "style": "biryani_pulao",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-green-peas-poriyal",
+    "name": "Green Peas Poriyal (Pattani Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "baby_corn",
+  "name": "Baby Corn",
+  "category": "vegetable",
+  "aliases": [
+   "baby corn"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-baby-corn-masala",
+    "name": "Baby Corn Masala",
+    "role": "side",
+    "style": "dry_curry",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "sweet_corn",
+  "name": "Sweet Corn",
+  "category": "vegetable",
+  "aliases": [
+   "sweet corn"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-sweet-corn-poriyal",
+    "name": "Sweet Corn Poriyal",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "mushroom",
+  "name": "Mushroom",
+  "category": "fungus",
+  "aliases": [
+   "kalaan",
+   "button mushroom",
+   "oyster mushroom"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-mushroom-biryani",
+    "name": "Mushroom Biryani",
+    "role": "main",
+    "style": "biryani_pulao",
+    "oil_level": "high"
+   },
+   {
+    "id": "cat-mushroom-pepper-fry",
+    "name": "Mushroom Pepper Fry",
+    "role": "side",
+    "style": "dry_curry",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-mushroom-masala",
+    "name": "Mushroom Masala",
+    "role": "side",
+    "style": "gravy",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "onion",
+  "name": "Onion",
+  "category": "aromatic",
+  "aliases": [
+   "vengayam",
+   "pyaaz",
+   "small onion"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 5,
+  "dishes": [
+   {
+    "id": "cat-small-onion-sambar",
+    "name": "Small Onion Sambar (Vengaya Sambar)",
+    "role": "main",
+    "style": "sambar",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-onion-uttapam",
+    "name": "Onion Uttapam",
+    "role": "main",
+    "style": "uttapam",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-onion-raita",
+    "name": "Onion Raita",
+    "role": "side",
+    "style": "raita",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-onion-tomato-chutney",
+    "name": "Onion Tomato Chutney",
+    "role": "side",
+    "style": "chutney",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-small-onion-chutney",
+    "name": "Small Onion Chutney (Vengaya Chutney)",
+    "role": "side",
+    "style": "chutney",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "ginger",
+  "name": "Ginger",
+  "category": "aromatic",
+  "aliases": [
+   "inji",
+   "adrak"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-ginger-chutney",
+    "name": "Ginger Chutney (Allam Pachadi)",
+    "role": "side",
+    "style": "chutney",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "garlic",
+  "name": "Garlic",
+  "category": "aromatic",
+  "aliases": [
+   "poondu",
+   "lahsun"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-garlic-rasam",
+    "name": "Garlic Rasam (Poondu Rasam)",
+    "role": "main",
+    "style": "rasam",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-poondu-kuzhambu",
+    "name": "Poondu Kuzhambu (Garlic Tamarind Gravy)",
+    "role": "main",
+    "style": "kuzhambu",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "coconut",
+  "name": "Coconut",
+  "category": "aromatic",
+  "aliases": [
+   "thengai",
+   "nariyal"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-mysore-rasam",
+    "name": "Mysore Rasam",
+    "role": "main",
+    "style": "rasam",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-coconut-rice",
+    "name": "Coconut Rice (Thengai Sadam)",
+    "role": "main",
+    "style": "variety_rice",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-coconut-chutney",
+    "name": "Coconut Chutney",
+    "role": "side",
+    "style": "chutney",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "curry_leaves",
+  "name": "Curry Leaves",
+  "category": "herb",
+  "aliases": [
+   "karuveppilai",
+   "kadi patta"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-curry-leaf-rice",
+    "name": "Curry Leaf Rice (Karuveppilai Sadam)",
+    "role": "main",
+    "style": "variety_rice",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-curry-leaf-chutney",
+    "name": "Curry Leaf Chutney (Karuveppilai Thuvaiyal)",
+    "role": "side",
+    "style": "thogayal",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "mint",
+  "name": "Mint",
+  "category": "herb",
+  "aliases": [
+   "pudina"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-mint-rice",
+    "name": "Mint Rice (Pudina Sadam)",
+    "role": "main",
+    "style": "variety_rice",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-mint-raita",
+    "name": "Mint Raita (Pudina Raita)",
+    "role": "side",
+    "style": "raita",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-mint-chutney",
+    "name": "Mint Chutney (Pudina Chutney)",
+    "role": "side",
+    "style": "chutney",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "coriander",
+  "name": "Coriander Leaves",
+  "category": "herb",
+  "aliases": [
+   "kothamalli",
+   "dhania"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-coriander-rice",
+    "name": "Coriander Rice (Kothamalli Sadam)",
+    "role": "main",
+    "style": "variety_rice",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-coriander-chutney",
+    "name": "Coriander Chutney (Kothamalli Chutney)",
+    "role": "side",
+    "style": "chutney",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "spinach",
+  "name": "Spinach",
+  "category": "keerai",
+  "aliases": [
+   "pasalai keerai",
+   "palak"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 5,
+  "dishes": [
+   {
+    "id": "cat-palak-dal",
+    "name": "Palak Dal",
+    "role": "main",
+    "style": "dal",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-palak-paratha",
+    "name": "Palak Paratha",
+    "role": "main",
+    "style": "paratha",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-spinach-poriyal",
+    "name": "Spinach Poriyal (Pasalai Keerai Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-spinach-kootu",
+    "name": "Spinach Kootu (Keerai Kootu)",
+    "role": "side",
+    "style": "kootu",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-palak-paneer",
+    "name": "Palak Paneer",
+    "role": "side",
+    "style": "gravy",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "amaranth",
+  "name": "Amaranth Greens",
+  "category": "keerai",
+  "aliases": [
+   "mulai keerai",
+   "thandu keerai",
+   "arai keerai"
+  ],
+  "types_or_varieties": [
+   "red amaranth",
+   "green amaranth",
+   "thandu type"
+  ],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-amaranth-poriyal",
+    "name": "Amaranth Poriyal (Mulai Keerai Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-keerai-masiyal",
+    "name": "Keerai Masiyal (Mashed Greens)",
+    "role": "side",
+    "style": "masiyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-keerai-molagootal",
+    "name": "Keerai Molagootal",
+    "role": "side",
+    "style": "kootu",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "fenugreek",
+  "name": "Fenugreek Leaves",
+  "category": "keerai",
+  "aliases": [
+   "venthaya keerai",
+   "methi"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 4,
+  "dishes": [
+   {
+    "id": "cat-methi-paratha",
+    "name": "Methi Paratha",
+    "role": "main",
+    "style": "paratha",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-methi-thepla",
+    "name": "Methi Thepla",
+    "role": "main",
+    "style": "paratha",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-fenugreek-leaves-poriyal",
+    "name": "Fenugreek Leaves Poriyal (Venthaya Keerai Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-aloo-methi",
+    "name": "Aloo Methi",
+    "role": "side",
+    "style": "dry_curry",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "black_nightshade",
+  "name": "Black Nightshade Greens",
+  "category": "keerai",
+  "aliases": [
+   "manathakkali keerai"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-manathakkali-keerai-kootu",
+    "name": "Manathakkali Keerai Kootu",
+    "role": "side",
+    "style": "kootu",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "ponnanganni",
+  "name": "Ponnanganni Greens",
+  "category": "keerai",
+  "aliases": [
+   "ponnanganni keerai"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-ponnanganni-keerai-poriyal",
+    "name": "Ponnanganni Keerai Poriyal",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "agathi",
+  "name": "Agathi Greens",
+  "category": "keerai",
+  "aliases": [
+   "agathi keerai",
+   "sesbania"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-agathi-keerai-poriyal",
+    "name": "Agathi Keerai Poriyal",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "drumstick_leaves",
+  "name": "Drumstick Leaves",
+  "category": "keerai",
+  "aliases": [
+   "murungai keerai",
+   "moringa leaves"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-drumstick-leaves-poriyal",
+    "name": "Drumstick Leaves Poriyal (Murungai Keerai Poriyal)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "gongura",
+  "name": "Gongura",
+  "category": "keerai",
+  "aliases": [
+   "pulicha keerai",
+   "roselle leaves"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-gongura-pappu",
+    "name": "Gongura Pappu",
+    "role": "main",
+    "style": "dal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-gongura-pachadi",
+    "name": "Gongura Pachadi (Roselle Leaves Chutney)",
+    "role": "side",
+    "style": "chutney",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-gongura-pickle",
+    "name": "Gongura Pickle",
+    "role": "side",
+    "style": "pickle",
+    "oil_level": "high"
+   }
+  ]
+ },
+ {
+  "key": "pennywort",
+  "name": "Indian Pennywort",
+  "category": "keerai",
+  "aliases": [
+   "vallarai keerai"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-vallarai-keerai-thuvaiyal",
+    "name": "Vallarai Keerai Thuvaiyal (Pennywort Chutney)",
+    "role": "side",
+    "style": "thogayal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "pirandai",
+  "name": "Veldt Grape Stem",
+  "category": "stem_vegetable",
+  "aliases": [
+   "pirandai"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-pirandai-thuvaiyal",
+    "name": "Pirandai Thuvaiyal (Veldt Grape Chutney)",
+    "role": "side",
+    "style": "thogayal",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "black_chana",
+  "name": "Black Chana",
+  "category": "legume",
+  "aliases": [
+   "kondakadalai",
+   "kala chana"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-kondakadalai-kuzhambu",
+    "name": "Kondakadalai Kuzhambu (Black Chana Gravy)",
+    "role": "main",
+    "style": "kuzhambu",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-kadala-curry",
+    "name": "Kadala Curry (Kerala Black Chana Curry)",
+    "role": "side",
+    "style": "legume_masala",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-black-chana-masala",
+    "name": "Black Chana Masala (Kala Chana Curry)",
+    "role": "side",
+    "style": "legume_masala",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "white_chickpeas",
+  "name": "White Chickpeas",
+  "category": "legume",
+  "aliases": [
+   "vellai kondakadalai",
+   "kabuli chana",
+   "chole"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-chana-masala",
+    "name": "Chana Masala (Chole)",
+    "role": "side",
+    "style": "legume_masala",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "rajma",
+  "name": "Rajma",
+  "category": "legume",
+  "aliases": [
+   "rajma",
+   "kidney beans"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-rajma-chawal",
+    "name": "Rajma Chawal (Kidney Bean Rice Bowl)",
+    "role": "main",
+    "style": "variety_rice",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-rajma-masala",
+    "name": "Rajma Masala",
+    "role": "side",
+    "style": "legume_masala",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "green_gram",
+  "name": "Green Gram",
+  "category": "legume",
+  "aliases": [
+   "pachai payaru",
+   "whole moong"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 6,
+  "dishes": [
+   {
+    "id": "cat-pesarattu",
+    "name": "Pesarattu",
+    "role": "main",
+    "style": "adai",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-cherupayar-curry",
+    "name": "Cherupayar Curry (Kerala Green Gram Curry)",
+    "role": "side",
+    "style": "legume_masala",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-moong-dal-kosambari",
+    "name": "Moong Dal Kosambari",
+    "role": "side",
+    "style": "salad",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-sprouted-moong-salad",
+    "name": "Sprouted Moong Salad",
+    "role": "side",
+    "style": "salad",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-pachai-payaru-poriyal",
+    "name": "Pachai Payaru Poriyal (Green Gram Stir Fry)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-sprouted-moong-poriyal",
+    "name": "Sprouted Moong Poriyal",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "black_eyed_peas",
+  "name": "Black Eyed Peas",
+  "category": "legume",
+  "aliases": [
+   "karamani",
+   "lobia",
+   "thatta payaru"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-lobia-masala",
+    "name": "Lobia Masala (Black Eyed Peas Curry)",
+    "role": "side",
+    "style": "legume_masala",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-karamani-poriyal",
+    "name": "Karamani Poriyal (Black Eyed Peas Stir Fry)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "horse_gram",
+  "name": "Horse Gram",
+  "category": "legume",
+  "aliases": [
+   "kollu",
+   "ulavalu"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 3,
+  "dishes": [
+   {
+    "id": "cat-horse-gram-rasam",
+    "name": "Horse Gram Rasam (Kollu Rasam)",
+    "role": "main",
+    "style": "rasam",
+    "oil_level": "low"
+   },
+   {
+    "id": "cat-horse-gram-chutney",
+    "name": "Horse Gram Chutney (Kollu Thuvaiyal)",
+    "role": "side",
+    "style": "thogayal",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-kollu-poriyal",
+    "name": "Kollu Poriyal (Horse Gram Stir Fry)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "field_beans",
+  "name": "Field Beans",
+  "category": "legume",
+  "aliases": [
+   "mochai"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-mochai-kottai-kuzhambu",
+    "name": "Mochai Kottai Kuzhambu (Field Beans Gravy)",
+    "role": "main",
+    "style": "kuzhambu",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-mochai-poriyal",
+    "name": "Mochai Poriyal (Field Beans Stir Fry)",
+    "role": "side",
+    "style": "poriyal",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "soya_chunks",
+  "name": "Soya Chunks",
+  "category": "legume",
+  "aliases": [
+   "meal maker",
+   "soya nuggets"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-soya-chunks-masala",
+    "name": "Soya Chunks Masala",
+    "role": "side",
+    "style": "legume_masala",
+    "oil_level": "medium"
+   }
+  ]
+ },
+ {
+  "key": "peanut",
+  "name": "Peanut",
+  "category": "legume",
+  "aliases": [
+   "verkadalai",
+   "groundnut",
+   "moongphali"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 1,
+  "dishes": [
+   {
+    "id": "cat-peanut-chutney",
+    "name": "Peanut Chutney (Verkadalai Chutney)",
+    "role": "side",
+    "style": "chutney",
+    "oil_level": "low"
+   }
+  ]
+ },
+ {
+  "key": "sesame",
+  "name": "Sesame",
+  "category": "seed",
+  "aliases": [
+   "ellu",
+   "til"
+  ],
+  "types_or_varieties": [],
+  "dish_count": 2,
+  "dishes": [
+   {
+    "id": "cat-sesame-rice",
+    "name": "Sesame Rice (Ellu Sadam)",
+    "role": "main",
+    "style": "variety_rice",
+    "oil_level": "medium"
+   },
+   {
+    "id": "cat-sesame-chutney",
+    "name": "Sesame Chutney (Ellu Thuvaiyal)",
+    "role": "side",
+    "style": "thogayal",
+    "oil_level": "medium"
+   }
+  ]
+ }
+]
