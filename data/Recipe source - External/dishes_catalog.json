@@ -38,7 +38,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "sambar",
+    "category_label": "Sambar",
+    "subcategory": "sambar",
+    "subcategory_label": "Sambar"
   },
   {
     "id": "cat-arachuvitta-sambar",
@@ -80,7 +84,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "sambar",
+    "category_label": "Sambar",
+    "subcategory": "sambar",
+    "subcategory_label": "Sambar"
   },
   {
     "id": "cat-small-onion-sambar",
@@ -120,7 +128,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "sambar",
+    "category_label": "Sambar",
+    "subcategory": "sambar",
+    "subcategory_label": "Sambar"
   },
   {
     "id": "cat-drumstick-sambar",
@@ -160,7 +172,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "sambar",
+    "category_label": "Sambar",
+    "subcategory": "sambar",
+    "subcategory_label": "Sambar"
   },
   {
     "id": "cat-pumpkin-sambar",
@@ -200,7 +216,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "sambar",
+    "category_label": "Sambar",
+    "subcategory": "sambar",
+    "subcategory_label": "Sambar"
   },
   {
     "id": "cat-brinjal-sambar",
@@ -240,7 +260,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "sambar",
+    "category_label": "Sambar",
+    "subcategory": "sambar",
+    "subcategory_label": "Sambar"
   },
   {
     "id": "cat-radish-sambar",
@@ -280,7 +304,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "sambar",
+    "category_label": "Sambar",
+    "subcategory": "sambar",
+    "subcategory_label": "Sambar"
   },
   {
     "id": "cat-okra-sambar",
@@ -320,7 +348,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "sambar",
+    "category_label": "Sambar",
+    "subcategory": "sambar",
+    "subcategory_label": "Sambar"
   },
   {
     "id": "cat-udupi-style-sambar",
@@ -361,7 +393,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "sambar",
+    "category_label": "Sambar",
+    "subcategory": "sambar",
+    "subcategory_label": "Sambar"
   },
   {
     "id": "cat-sambar-rice",
@@ -402,7 +438,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "sambar_rice",
+    "subcategory_label": "Sambar Rice"
   },
   {
     "id": "cat-tomato-rasam",
@@ -443,7 +483,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "rasam",
+    "category_label": "Rasam",
+    "subcategory": "rasam",
+    "subcategory_label": "Rasam"
   },
   {
     "id": "cat-pepper-rasam",
@@ -483,7 +527,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "rasam",
+    "category_label": "Rasam",
+    "subcategory": "rasam",
+    "subcategory_label": "Rasam"
   },
   {
     "id": "cat-lemon-rasam",
@@ -524,7 +572,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "rasam",
+    "category_label": "Rasam",
+    "subcategory": "rasam",
+    "subcategory_label": "Rasam"
   },
   {
     "id": "cat-dal-rasam",
@@ -564,7 +616,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "rasam",
+    "category_label": "Rasam",
+    "subcategory": "rasam",
+    "subcategory_label": "Rasam"
   },
   {
     "id": "cat-mysore-rasam",
@@ -604,7 +660,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "rasam",
+    "category_label": "Rasam",
+    "subcategory": "rasam",
+    "subcategory_label": "Rasam"
   },
   {
     "id": "cat-cumin-rasam",
@@ -644,7 +704,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "rasam",
+    "category_label": "Rasam",
+    "subcategory": "rasam",
+    "subcategory_label": "Rasam"
   },
   {
     "id": "cat-horse-gram-rasam",
@@ -684,7 +748,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "rasam",
+    "category_label": "Rasam",
+    "subcategory": "rasam",
+    "subcategory_label": "Rasam"
   },
   {
     "id": "cat-pineapple-rasam",
@@ -724,7 +792,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "rasam",
+    "category_label": "Rasam",
+    "subcategory": "rasam",
+    "subcategory_label": "Rasam"
   },
   {
     "id": "cat-garlic-rasam",
@@ -765,7 +837,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "rasam",
+    "category_label": "Rasam",
+    "subcategory": "rasam",
+    "subcategory_label": "Rasam"
   },
   {
     "id": "cat-vatha-kuzhambu",
@@ -805,7 +881,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "kuzhambu",
+    "category_label": "Kuzhambu and Rice Gravies",
+    "subcategory": "kuzhambu",
+    "subcategory_label": "Kuzhambu and Rice Gravies"
   },
   {
     "id": "cat-vendakkai-puli-kuzhambu",
@@ -845,7 +925,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "kuzhambu",
+    "category_label": "Kuzhambu and Rice Gravies",
+    "subcategory": "kuzhambu",
+    "subcategory_label": "Kuzhambu and Rice Gravies"
   },
   {
     "id": "cat-kathirikai-kara-kuzhambu",
@@ -885,7 +969,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "kuzhambu",
+    "category_label": "Kuzhambu and Rice Gravies",
+    "subcategory": "kuzhambu",
+    "subcategory_label": "Kuzhambu and Rice Gravies"
   },
   {
     "id": "cat-ennai-kathirikai-kuzhambu",
@@ -926,7 +1014,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "kuzhambu",
+    "category_label": "Kuzhambu and Rice Gravies",
+    "subcategory": "kuzhambu",
+    "subcategory_label": "Kuzhambu and Rice Gravies"
   },
   {
     "id": "cat-poondu-kuzhambu",
@@ -966,7 +1058,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "kuzhambu",
+    "category_label": "Kuzhambu and Rice Gravies",
+    "subcategory": "kuzhambu",
+    "subcategory_label": "Kuzhambu and Rice Gravies"
   },
   {
     "id": "cat-milagu-kuzhambu",
@@ -1006,7 +1102,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "kuzhambu",
+    "category_label": "Kuzhambu and Rice Gravies",
+    "subcategory": "kuzhambu",
+    "subcategory_label": "Kuzhambu and Rice Gravies"
   },
   {
     "id": "cat-mor-kuzhambu",
@@ -1046,7 +1146,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "kuzhambu",
+    "category_label": "Kuzhambu and Rice Gravies",
+    "subcategory": "kuzhambu",
+    "subcategory_label": "Kuzhambu and Rice Gravies"
   },
   {
     "id": "cat-mochai-kottai-kuzhambu",
@@ -1086,7 +1190,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "kuzhambu",
+    "category_label": "Kuzhambu and Rice Gravies",
+    "subcategory": "kuzhambu",
+    "subcategory_label": "Kuzhambu and Rice Gravies"
   },
   {
     "id": "cat-kondakadalai-kuzhambu",
@@ -1126,7 +1234,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "kuzhambu",
+    "category_label": "Kuzhambu and Rice Gravies",
+    "subcategory": "kuzhambu",
+    "subcategory_label": "Kuzhambu and Rice Gravies"
   },
   {
     "id": "cat-paruppu-urundai-kuzhambu",
@@ -1167,7 +1279,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "kuzhambu",
+    "category_label": "Kuzhambu and Rice Gravies",
+    "subcategory": "kuzhambu",
+    "subcategory_label": "Kuzhambu and Rice Gravies"
   },
   {
     "id": "cat-moru-curry",
@@ -1207,7 +1323,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "kuzhambu",
+    "category_label": "Kuzhambu and Rice Gravies",
+    "subcategory": "kuzhambu",
+    "subcategory_label": "Kuzhambu and Rice Gravies"
   },
   {
     "id": "cat-majjige-huli",
@@ -1247,7 +1367,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "kuzhambu",
+    "category_label": "Kuzhambu and Rice Gravies",
+    "subcategory": "kuzhambu",
+    "subcategory_label": "Kuzhambu and Rice Gravies"
   },
   {
     "id": "cat-mukkala-pulusu",
@@ -1286,7 +1410,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "kuzhambu",
+    "category_label": "Kuzhambu and Rice Gravies",
+    "subcategory": "kuzhambu",
+    "subcategory_label": "Kuzhambu and Rice Gravies"
   },
   {
     "id": "cat-parippu-curry",
@@ -1326,7 +1454,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "dal",
+    "category_label": "Dal and Pappu",
+    "subcategory": "dal",
+    "subcategory_label": "Dal and Pappu"
   },
   {
     "id": "cat-tomato-pappu",
@@ -1366,7 +1498,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "dal",
+    "category_label": "Dal and Pappu",
+    "subcategory": "dal",
+    "subcategory_label": "Dal and Pappu"
   },
   {
     "id": "cat-gongura-pappu",
@@ -1405,7 +1541,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "dal",
+    "category_label": "Dal and Pappu",
+    "subcategory": "dal",
+    "subcategory_label": "Dal and Pappu"
   },
   {
     "id": "cat-dosakaya-pappu",
@@ -1444,7 +1584,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "dal",
+    "category_label": "Dal and Pappu",
+    "subcategory": "dal",
+    "subcategory_label": "Dal and Pappu"
   },
   {
     "id": "cat-bottle-gourd-dal",
@@ -1483,7 +1627,11 @@
     ],
     "serve_with": [
       "plain rice"
-    ]
+    ],
+    "category": "dal",
+    "category_label": "Dal and Pappu",
+    "subcategory": "dal",
+    "subcategory_label": "Dal and Pappu"
   },
   {
     "id": "cat-paruppu-sadam",
@@ -1523,7 +1671,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dal",
+    "category_label": "Dal and Pappu",
+    "subcategory": "dal",
+    "subcategory_label": "Dal and Pappu"
   },
   {
     "id": "cat-palak-dal",
@@ -1566,7 +1718,11 @@
     "serve_with": [
       "plain rice",
       "chapati"
-    ]
+    ],
+    "category": "dal",
+    "category_label": "Dal and Pappu",
+    "subcategory": "dal",
+    "subcategory_label": "Dal and Pappu"
   },
   {
     "id": "cat-moong-dal-tadka",
@@ -1609,7 +1765,11 @@
     "serve_with": [
       "plain rice",
       "chapati"
-    ]
+    ],
+    "category": "dal",
+    "category_label": "Dal and Pappu",
+    "subcategory": "dal",
+    "subcategory_label": "Dal and Pappu"
   },
   {
     "id": "cat-masoor-dal",
@@ -1651,7 +1811,11 @@
     "serve_with": [
       "plain rice",
       "chapati"
-    ]
+    ],
+    "category": "dal",
+    "category_label": "Dal and Pappu",
+    "subcategory": "dal",
+    "subcategory_label": "Dal and Pappu"
   },
   {
     "id": "cat-mixed-dal",
@@ -1695,7 +1859,11 @@
     "serve_with": [
       "plain rice",
       "chapati"
-    ]
+    ],
+    "category": "dal",
+    "category_label": "Dal and Pappu",
+    "subcategory": "dal",
+    "subcategory_label": "Dal and Pappu"
   },
   {
     "id": "cat-tomato-rice",
@@ -1735,7 +1903,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-mint-rice",
@@ -1775,7 +1947,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-coriander-rice",
@@ -1815,7 +1991,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-curry-leaf-rice",
@@ -1855,7 +2035,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-lemon-rice",
@@ -1896,7 +2080,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-tamarind-rice",
@@ -1937,7 +2125,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-coconut-rice",
@@ -1977,7 +2169,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-sesame-rice",
@@ -2017,7 +2213,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-raw-mango-rice",
@@ -2057,7 +2257,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-curd-rice",
@@ -2098,7 +2302,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "curd_rice",
+    "subcategory_label": "Curd Rice"
   },
   {
     "id": "cat-beetroot-rice",
@@ -2139,7 +2347,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-carrot-rice",
@@ -2180,7 +2392,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-capsicum-rice",
@@ -2221,7 +2437,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-bisi-bele-bath",
@@ -2264,7 +2484,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-vangi-bath",
@@ -2304,7 +2528,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-jeera-rice",
@@ -2345,7 +2573,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-ghee-rice",
@@ -2386,7 +2618,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-vegetable-pulao",
@@ -2427,7 +2663,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "biryani_pulao",
+    "category_label": "Biryani and Pulao",
+    "subcategory": "biryani_pulao",
+    "subcategory_label": "Biryani and Pulao"
   },
   {
     "id": "cat-peas-pulao",
@@ -2468,7 +2708,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "biryani_pulao",
+    "category_label": "Biryani and Pulao",
+    "subcategory": "biryani_pulao",
+    "subcategory_label": "Biryani and Pulao"
   },
   {
     "id": "cat-vegetable-biryani",
@@ -2510,7 +2754,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "biryani_pulao",
+    "category_label": "Biryani and Pulao",
+    "subcategory": "biryani_pulao",
+    "subcategory_label": "Biryani and Pulao"
   },
   {
     "id": "cat-mushroom-biryani",
@@ -2552,7 +2800,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "biryani_pulao",
+    "category_label": "Biryani and Pulao",
+    "subcategory": "biryani_pulao",
+    "subcategory_label": "Biryani and Pulao"
   },
   {
     "id": "cat-kuska",
@@ -2592,7 +2844,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "biryani_pulao",
+    "category_label": "Biryani and Pulao",
+    "subcategory": "biryani_pulao",
+    "subcategory_label": "Biryani and Pulao"
   },
   {
     "id": "cat-vegetable-fried-rice",
@@ -2634,7 +2890,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-moong-dal-khichdi",
@@ -2676,7 +2936,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "khichdi_pongal",
+    "category_label": "Khichdi and Pongal",
+    "subcategory": "khichdi",
+    "subcategory_label": "Khichdi"
   },
   {
     "id": "cat-vegetable-khichdi",
@@ -2717,7 +2981,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "khichdi_pongal",
+    "category_label": "Khichdi and Pongal",
+    "subcategory": "khichdi",
+    "subcategory_label": "Khichdi"
   },
   {
     "id": "cat-ven-pongal",
@@ -2760,7 +3028,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "khichdi_pongal",
+    "category_label": "Khichdi and Pongal",
+    "subcategory": "pongal",
+    "subcategory_label": "Pongal"
   },
   {
     "id": "cat-millet-pongal",
@@ -2802,7 +3074,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "khichdi_pongal",
+    "category_label": "Khichdi and Pongal",
+    "subcategory": "pongal",
+    "subcategory_label": "Pongal"
   },
   {
     "id": "cat-rajma-chawal",
@@ -2844,7 +3120,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-egg-curry",
@@ -2887,7 +3167,11 @@
     "serve_with": [
       "plain rice",
       "chapati"
-    ]
+    ],
+    "category": "kuzhambu",
+    "category_label": "Kuzhambu and Rice Gravies",
+    "subcategory": "kuzhambu",
+    "subcategory_label": "Kuzhambu and Rice Gravies"
   },
   {
     "id": "cat-egg-biryani",
@@ -2929,7 +3213,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "biryani_pulao",
+    "category_label": "Biryani and Pulao",
+    "subcategory": "biryani_pulao",
+    "subcategory_label": "Biryani and Pulao"
   },
   {
     "id": "cat-egg-fried-rice",
@@ -2972,7 +3260,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "variety_rice",
+    "category_label": "Variety Rice",
+    "subcategory": "variety_rice",
+    "subcategory_label": "Mixed Rice"
   },
   {
     "id": "cat-egg-dosa",
@@ -3013,7 +3305,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "dosa",
+    "subcategory_label": "Dosa"
   },
   {
     "id": "cat-idli",
@@ -3052,7 +3348,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "idli",
+    "category_label": "Idli",
+    "subcategory": "idli",
+    "subcategory_label": "Idli"
   },
   {
     "id": "cat-rava-idli",
@@ -3092,7 +3392,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "idli",
+    "category_label": "Idli",
+    "subcategory": "idli",
+    "subcategory_label": "Idli"
   },
   {
     "id": "cat-ragi-idli",
@@ -3131,7 +3435,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "idli",
+    "category_label": "Idli",
+    "subcategory": "idli",
+    "subcategory_label": "Idli"
   },
   {
     "id": "cat-plain-dosa",
@@ -3170,7 +3478,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "dosa",
+    "subcategory_label": "Dosa"
   },
   {
     "id": "cat-set-dosa",
@@ -3210,7 +3522,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "dosa",
+    "subcategory_label": "Dosa"
   },
   {
     "id": "cat-masala-dosa",
@@ -3251,7 +3567,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "dosa",
+    "subcategory_label": "Dosa"
   },
   {
     "id": "cat-rava-dosa",
@@ -3291,7 +3611,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "dosa",
+    "subcategory_label": "Dosa"
   },
   {
     "id": "cat-ghee-roast",
@@ -3331,7 +3655,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "dosa",
+    "subcategory_label": "Dosa"
   },
   {
     "id": "cat-neer-dosa",
@@ -3370,7 +3698,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "dosa",
+    "subcategory_label": "Dosa"
   },
   {
     "id": "cat-ragi-dosa",
@@ -3409,7 +3741,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "dosa",
+    "subcategory_label": "Dosa"
   },
   {
     "id": "cat-wheat-dosa",
@@ -3448,7 +3784,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "dosa",
+    "subcategory_label": "Dosa"
   },
   {
     "id": "cat-adai",
@@ -3490,7 +3830,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "adai",
+    "subcategory_label": "Adai and Chilla"
   },
   {
     "id": "cat-pesarattu",
@@ -3530,7 +3874,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "adai",
+    "subcategory_label": "Adai and Chilla"
   },
   {
     "id": "cat-moong-dal-chilla",
@@ -3570,7 +3918,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "adai",
+    "subcategory_label": "Adai and Chilla"
   },
   {
     "id": "cat-besan-chilla",
@@ -3610,7 +3962,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "adai",
+    "subcategory_label": "Adai and Chilla"
   },
   {
     "id": "cat-onion-uttapam",
@@ -3649,7 +4005,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "uttapam",
+    "subcategory_label": "Uttapam"
   },
   {
     "id": "cat-vegetable-uttapam",
@@ -3690,7 +4050,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "dosa_family",
+    "category_label": "Dosa, Uttapam and Adai",
+    "subcategory": "uttapam",
+    "subcategory_label": "Uttapam"
   },
   {
     "id": "cat-appam",
@@ -3729,7 +4093,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "kerala_tiffin",
+    "category_label": "Kerala Tiffins",
+    "subcategory": "kerala_steamed",
+    "subcategory_label": "Puttu, Appam and Idiyappam"
   },
   {
     "id": "cat-idiyappam",
@@ -3767,7 +4135,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "kerala_tiffin",
+    "category_label": "Kerala Tiffins",
+    "subcategory": "kerala_steamed",
+    "subcategory_label": "Puttu, Appam and Idiyappam"
   },
   {
     "id": "cat-puttu",
@@ -3806,7 +4178,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "kerala_tiffin",
+    "category_label": "Kerala Tiffins",
+    "subcategory": "kerala_steamed",
+    "subcategory_label": "Puttu, Appam and Idiyappam"
   },
   {
     "id": "cat-ragi-puttu",
@@ -3845,7 +4221,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "kerala_tiffin",
+    "category_label": "Kerala Tiffins",
+    "subcategory": "kerala_steamed",
+    "subcategory_label": "Puttu, Appam and Idiyappam"
   },
   {
     "id": "cat-kerala-parotta",
@@ -3885,7 +4265,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "kerala_tiffin",
+    "category_label": "Kerala Tiffins",
+    "subcategory": "parotta",
+    "subcategory_label": "Parotta"
   },
   {
     "id": "cat-chapati",
@@ -3924,7 +4308,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "flatbread",
+    "subcategory_label": "Roti and Chapati"
   },
   {
     "id": "cat-phulka",
@@ -3963,7 +4351,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "flatbread",
+    "subcategory_label": "Roti and Chapati"
   },
   {
     "id": "cat-jowar-roti",
@@ -4001,7 +4393,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "flatbread",
+    "subcategory_label": "Roti and Chapati"
   },
   {
     "id": "cat-ragi-roti",
@@ -4040,7 +4436,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "flatbread",
+    "subcategory_label": "Roti and Chapati"
   },
   {
     "id": "cat-akki-roti",
@@ -4080,7 +4480,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "flatbread",
+    "subcategory_label": "Roti and Chapati"
   },
   {
     "id": "cat-missi-roti",
@@ -4119,7 +4523,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "flatbread",
+    "subcategory_label": "Roti and Chapati"
   },
   {
     "id": "cat-plain-paratha",
@@ -4158,7 +4566,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "paratha",
+    "subcategory_label": "Paratha and Thepla"
   },
   {
     "id": "cat-aloo-paratha",
@@ -4197,7 +4609,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "paratha",
+    "subcategory_label": "Paratha and Thepla"
   },
   {
     "id": "cat-gobi-paratha",
@@ -4236,7 +4652,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "paratha",
+    "subcategory_label": "Paratha and Thepla"
   },
   {
     "id": "cat-mooli-paratha",
@@ -4275,7 +4695,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "paratha",
+    "subcategory_label": "Paratha and Thepla"
   },
   {
     "id": "cat-methi-paratha",
@@ -4314,7 +4738,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "paratha",
+    "subcategory_label": "Paratha and Thepla"
   },
   {
     "id": "cat-palak-paratha",
@@ -4353,7 +4781,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "paratha",
+    "subcategory_label": "Paratha and Thepla"
   },
   {
     "id": "cat-paneer-paratha",
@@ -4392,7 +4824,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "paratha",
+    "subcategory_label": "Paratha and Thepla"
   },
   {
     "id": "cat-methi-thepla",
@@ -4432,7 +4868,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "paratha",
+    "subcategory_label": "Paratha and Thepla"
   },
   {
     "id": "cat-poori",
@@ -4472,7 +4912,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "bread",
+    "category_label": "Rotis, Parathas and Poori",
+    "subcategory": "puri",
+    "subcategory_label": "Poori"
   },
   {
     "id": "cat-rava-upma",
@@ -4512,7 +4956,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "upma_sevai",
+    "category_label": "Upma and Sevai",
+    "subcategory": "upma",
+    "subcategory_label": "Upma and Kichadi"
   },
   {
     "id": "cat-semiya-upma",
@@ -4552,7 +5000,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "upma_sevai",
+    "category_label": "Upma and Sevai",
+    "subcategory": "upma",
+    "subcategory_label": "Upma and Kichadi"
   },
   {
     "id": "cat-millet-upma",
@@ -4592,7 +5044,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "upma_sevai",
+    "category_label": "Upma and Sevai",
+    "subcategory": "upma",
+    "subcategory_label": "Upma and Kichadi"
   },
   {
     "id": "cat-broken-wheat-upma",
@@ -4631,7 +5087,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "upma_sevai",
+    "category_label": "Upma and Sevai",
+    "subcategory": "upma",
+    "subcategory_label": "Upma and Kichadi"
   },
   {
     "id": "cat-poha",
@@ -4671,7 +5131,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "upma_sevai",
+    "category_label": "Upma and Sevai",
+    "subcategory": "upma",
+    "subcategory_label": "Upma and Kichadi"
   },
   {
     "id": "cat-rava-kichadi",
@@ -4711,7 +5175,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "upma_sevai",
+    "category_label": "Upma and Sevai",
+    "subcategory": "upma",
+    "subcategory_label": "Upma and Kichadi"
   },
   {
     "id": "cat-lemon-sevai",
@@ -4752,7 +5220,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "upma_sevai",
+    "category_label": "Upma and Sevai",
+    "subcategory": "sevai",
+    "subcategory_label": "Sevai"
   },
   {
     "id": "cat-coconut-sevai",
@@ -4792,7 +5264,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "upma_sevai",
+    "category_label": "Upma and Sevai",
+    "subcategory": "sevai",
+    "subcategory_label": "Sevai"
   },
   {
     "id": "cat-tomato-sevai",
@@ -4833,7 +5309,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "upma_sevai",
+    "category_label": "Upma and Sevai",
+    "subcategory": "sevai",
+    "subcategory_label": "Sevai"
   },
   {
     "id": "cat-ragi-mudde",
@@ -4872,7 +5352,11 @@
     ],
     "serve_with": [
       "none"
-    ]
+    ],
+    "category": "millet_meal",
+    "category_label": "Millet Meals",
+    "subcategory": "ragi_mudde",
+    "subcategory_label": "Ragi Mudde"
   },
   {
     "id": "cat-beans-poriyal",
@@ -4910,7 +5394,11 @@
       "beans",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-cluster-beans-poriyal",
@@ -4948,7 +5436,11 @@
       "cluster beans",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-broad-beans-poriyal",
@@ -4986,7 +5478,11 @@
       "broad beans",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-cabbage-poriyal",
@@ -5025,7 +5521,11 @@
       "coconut",
       "channa dal"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-cabbage-thoran",
@@ -5064,7 +5564,11 @@
       "coconut",
       "green chilli"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "thoran",
+    "subcategory_label": "Thoran"
   },
   {
     "id": "cat-carrot-poriyal",
@@ -5102,7 +5606,11 @@
       "carrot",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-beetroot-poriyal",
@@ -5140,7 +5648,11 @@
       "beetroot",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-cauliflower-poriyal",
@@ -5178,7 +5690,11 @@
       "cauliflower",
       "onion"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-broccoli-poriyal",
@@ -5217,7 +5733,11 @@
       "broccoli",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-kohlrabi-poriyal",
@@ -5255,7 +5775,11 @@
       "kohlrabi",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-turnip-poriyal",
@@ -5294,7 +5818,11 @@
       "turnip",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-radish-poriyal",
@@ -5332,7 +5860,11 @@
       "radish",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-brinjal-poriyal",
@@ -5371,7 +5903,11 @@
       "onion",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-brinjal-fry",
@@ -5409,7 +5945,11 @@
       "brinjal",
       "chilli powder"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "roast_fry",
+    "category_label": "Roasts and Fries",
+    "subcategory": "fry",
+    "subcategory_label": "Roasts and Fries"
   },
   {
     "id": "cat-okra-poriyal",
@@ -5447,7 +5987,11 @@
       "okra",
       "onion"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-bottle-gourd-poriyal",
@@ -5485,7 +6029,11 @@
       "bottle gourd",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-ridge-gourd-poriyal",
@@ -5523,7 +6071,11 @@
       "ridge gourd",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-snake-gourd-poriyal",
@@ -5561,7 +6113,11 @@
       "snake gourd",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-snake-gourd-thoran",
@@ -5599,7 +6155,11 @@
       "snake gourd",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "thoran",
+    "subcategory_label": "Thoran"
   },
   {
     "id": "cat-bitter-gourd-poriyal",
@@ -5637,7 +6197,11 @@
       "bitter gourd",
       "onion"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-bitter-gourd-fry",
@@ -5675,7 +6239,11 @@
       "bitter gourd",
       "chilli powder"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "roast_fry",
+    "category_label": "Roasts and Fries",
+    "subcategory": "fry",
+    "subcategory_label": "Roasts and Fries"
   },
   {
     "id": "cat-pumpkin-poriyal",
@@ -5713,7 +6281,11 @@
       "pumpkin",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-ivy-gourd-poriyal",
@@ -5751,7 +6323,11 @@
       "ivy gourd",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-ivy-gourd-fry",
@@ -5789,7 +6365,11 @@
       "ivy gourd",
       "chilli powder"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "roast_fry",
+    "category_label": "Roasts and Fries",
+    "subcategory": "fry",
+    "subcategory_label": "Roasts and Fries"
   },
   {
     "id": "cat-raw-banana-poriyal",
@@ -5827,7 +6407,11 @@
       "raw banana",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-raw-banana-fry",
@@ -5865,7 +6449,11 @@
       "raw banana",
       "chilli powder"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "roast_fry",
+    "category_label": "Roasts and Fries",
+    "subcategory": "fry",
+    "subcategory_label": "Roasts and Fries"
   },
   {
     "id": "cat-raw-banana-podimas",
@@ -5904,7 +6492,11 @@
       "coconut",
       "onion"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "podimas",
+    "subcategory_label": "Podimas"
   },
   {
     "id": "cat-banana-stem-poriyal",
@@ -5942,7 +6534,11 @@
       "banana stem",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-banana-flower-poriyal",
@@ -5980,7 +6576,11 @@
       "banana flower",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-drumstick-leaves-poriyal",
@@ -6019,7 +6619,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-drumstick-masala",
@@ -6058,7 +6662,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-potato-podimas",
@@ -6096,7 +6704,11 @@
       "potato",
       "onion"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "podimas",
+    "subcategory_label": "Podimas"
   },
   {
     "id": "cat-potato-roast",
@@ -6134,7 +6746,11 @@
       "potato",
       "chilli powder"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "roast_fry",
+    "category_label": "Roasts and Fries",
+    "subcategory": "fry",
+    "subcategory_label": "Roasts and Fries"
   },
   {
     "id": "cat-jeera-aloo",
@@ -6172,7 +6788,11 @@
       "potato",
       "cumin"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-sweet-potato-poriyal",
@@ -6210,7 +6830,11 @@
       "sweet potato",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-yam-poriyal",
@@ -6248,7 +6872,11 @@
       "elephant foot yam",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-yam-roast",
@@ -6286,7 +6914,11 @@
       "elephant foot yam",
       "chilli powder"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "roast_fry",
+    "category_label": "Roasts and Fries",
+    "subcategory": "fry",
+    "subcategory_label": "Roasts and Fries"
   },
   {
     "id": "cat-colocasia-roast",
@@ -6324,7 +6956,11 @@
       "colocasia",
       "chilli powder"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "roast_fry",
+    "category_label": "Roasts and Fries",
+    "subcategory": "fry",
+    "subcategory_label": "Roasts and Fries"
   },
   {
     "id": "cat-arbi-masala",
@@ -6363,7 +6999,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-raw-papaya-poriyal",
@@ -6401,7 +7041,11 @@
       "raw papaya",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-capsicum-masala",
@@ -6440,7 +7084,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-green-peas-poriyal",
@@ -6478,7 +7126,11 @@
       "green peas",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-parwal-masala",
@@ -6516,7 +7168,11 @@
       "pointed gourd",
       "onion"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-tinda-masala",
@@ -6555,7 +7211,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-baby-corn-masala",
@@ -6595,7 +7255,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-sweet-corn-poriyal",
@@ -6634,7 +7298,11 @@
       "sweet corn",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-raw-jackfruit-thoran",
@@ -6672,7 +7340,11 @@
       "raw jackfruit",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "thoran",
+    "subcategory_label": "Thoran"
   },
   {
     "id": "cat-raw-jackfruit-masala",
@@ -6711,7 +7383,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-mushroom-pepper-fry",
@@ -6750,7 +7426,11 @@
       "black pepper",
       "onion"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-chow-chow-poriyal",
@@ -6788,7 +7468,11 @@
       "chayote",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-mixed-vegetable-poriyal",
@@ -6827,7 +7511,11 @@
       "beans",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-kerala-mixed-vegetable-thoran",
@@ -6865,7 +7553,11 @@
       "mixed vegetables",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "thoran",
+    "subcategory_label": "Thoran"
   },
   {
     "id": "cat-beans-paruppu-usili",
@@ -6904,7 +7596,11 @@
       "toor dal",
       "channa dal"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "usili",
+    "subcategory_label": "Usili"
   },
   {
     "id": "cat-cluster-beans-paruppu-usili",
@@ -6943,7 +7639,11 @@
       "toor dal",
       "channa dal"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "usili",
+    "subcategory_label": "Usili"
   },
   {
     "id": "cat-banana-flower-usili",
@@ -6982,7 +7682,11 @@
       "toor dal",
       "channa dal"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "usili",
+    "subcategory_label": "Usili"
   },
   {
     "id": "cat-spinach-poriyal",
@@ -7021,7 +7725,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-amaranth-poriyal",
@@ -7060,7 +7768,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-fenugreek-leaves-poriyal",
@@ -7099,7 +7811,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-ponnanganni-keerai-poriyal",
@@ -7138,7 +7854,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-agathi-keerai-poriyal",
@@ -7177,7 +7897,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-keerai-masiyal",
@@ -7216,7 +7940,11 @@
       "toor dal",
       "cumin"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "masiyal",
+    "subcategory_label": "Masiyal"
   },
   {
     "id": "cat-spinach-kootu",
@@ -7255,7 +7983,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-manathakkali-keerai-kootu",
@@ -7294,7 +8026,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-keerai-molagootal",
@@ -7333,7 +8069,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-aloo-methi",
@@ -7371,7 +8111,11 @@
       "potato",
       "fenugreek leaves"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-palak-paneer",
@@ -7410,7 +8154,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "gravy",
+    "subcategory_label": "Gravies for Roti"
   },
   {
     "id": "cat-gongura-pachadi",
@@ -7449,7 +8197,11 @@
       "red chilli",
       "garlic"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "chutney",
+    "subcategory_label": "Chutney"
   },
   {
     "id": "cat-vallarai-keerai-thuvaiyal",
@@ -7488,7 +8240,11 @@
       "coconut",
       "urad dal"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "thogayal",
+    "subcategory_label": "Thuvaiyal and Thogayal"
   },
   {
     "id": "cat-pirandai-thuvaiyal",
@@ -7528,7 +8284,11 @@
       "coconut",
       "urad dal"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "thogayal",
+    "subcategory_label": "Thuvaiyal and Thogayal"
   },
   {
     "id": "cat-peerkangai-thol-thuvaiyal",
@@ -7567,7 +8327,11 @@
       "coconut",
       "urad dal"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "thogayal",
+    "subcategory_label": "Thuvaiyal and Thogayal"
   },
   {
     "id": "cat-sorakkai-kootu",
@@ -7606,7 +8370,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-peerkangai-kootu",
@@ -7645,7 +8413,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-pudalangai-kootu",
@@ -7684,7 +8456,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-poosanikai-kootu",
@@ -7723,7 +8499,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-parangikai-kootu",
@@ -7762,7 +8542,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-chow-chow-kootu",
@@ -7801,7 +8585,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-raw-papaya-kootu",
@@ -7840,7 +8628,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-banana-stem-kootu",
@@ -7879,7 +8671,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-cabbage-kootu",
@@ -7918,7 +8714,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-mixed-vegetable-kootu",
@@ -7957,7 +8757,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-tomato-kootu",
@@ -7996,7 +8800,11 @@
       "moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-pavakkai-pitlai",
@@ -8035,7 +8843,11 @@
       "tamarind",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kootu",
+    "category_label": "Kootu and Masiyal",
+    "subcategory": "kootu",
+    "subcategory_label": "Kootu"
   },
   {
     "id": "cat-avial",
@@ -8076,7 +8888,11 @@
       "coconut",
       "yogurt"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kerala_curry",
+    "category_label": "Kerala Curries",
+    "subcategory": "kerala_curry",
+    "subcategory_label": "Avial, Olan, Erissery and Stew"
   },
   {
     "id": "cat-olan",
@@ -8115,7 +8931,11 @@
       "red cowpeas",
       "coconut milk"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kerala_curry",
+    "category_label": "Kerala Curries",
+    "subcategory": "kerala_curry",
+    "subcategory_label": "Avial, Olan, Erissery and Stew"
   },
   {
     "id": "cat-mathanga-erissery",
@@ -8154,7 +8974,11 @@
       "cowpeas",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kerala_curry",
+    "category_label": "Kerala Curries",
+    "subcategory": "kerala_curry",
+    "subcategory_label": "Avial, Olan, Erissery and Stew"
   },
   {
     "id": "cat-kerala-vegetable-stew",
@@ -8193,7 +9017,11 @@
       "carrot",
       "beans"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "kerala_curry",
+    "category_label": "Kerala Curries",
+    "subcategory": "kerala_curry",
+    "subcategory_label": "Avial, Olan, Erissery and Stew"
   },
   {
     "id": "cat-kadala-curry",
@@ -8231,7 +9059,11 @@
       "coconut",
       "onion"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "legume_curry",
+    "category_label": "Legume Curries",
+    "subcategory": "legume_masala",
+    "subcategory_label": "Chana, Rajma and Other Legume Curries"
   },
   {
     "id": "cat-cherupayar-curry",
@@ -8268,7 +9100,11 @@
       "whole green gram",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "legume_curry",
+    "category_label": "Legume Curries",
+    "subcategory": "legume_masala",
+    "subcategory_label": "Chana, Rajma and Other Legume Curries"
   },
   {
     "id": "cat-kerala-egg-roast",
@@ -8306,7 +9142,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-vendakkai-pachadi",
@@ -8344,7 +9184,11 @@
       "yogurt",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pachadi",
+    "category_label": "Pachadi",
+    "subcategory": "pachadi",
+    "subcategory_label": "Pachadi"
   },
   {
     "id": "cat-beetroot-pachadi",
@@ -8383,7 +9227,11 @@
       "yogurt",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pachadi",
+    "category_label": "Pachadi",
+    "subcategory": "pachadi",
+    "subcategory_label": "Pachadi"
   },
   {
     "id": "cat-cucumber-pachadi",
@@ -8422,7 +9270,11 @@
       "yogurt",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pachadi",
+    "category_label": "Pachadi",
+    "subcategory": "pachadi",
+    "subcategory_label": "Pachadi"
   },
   {
     "id": "cat-pineapple-pachadi",
@@ -8461,7 +9313,11 @@
       "yogurt",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pachadi",
+    "category_label": "Pachadi",
+    "subcategory": "pachadi",
+    "subcategory_label": "Pachadi"
   },
   {
     "id": "cat-maangai-pachadi",
@@ -8500,7 +9356,11 @@
       "jaggery",
       "green chilli"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pachadi",
+    "category_label": "Pachadi",
+    "subcategory": "pachadi",
+    "subcategory_label": "Pachadi"
   },
   {
     "id": "cat-kathirikai-pachadi",
@@ -8538,7 +9398,11 @@
       "yogurt",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pachadi",
+    "category_label": "Pachadi",
+    "subcategory": "pachadi",
+    "subcategory_label": "Pachadi"
   },
   {
     "id": "cat-pavakkai-pachadi",
@@ -8576,7 +9440,11 @@
       "yogurt",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pachadi",
+    "category_label": "Pachadi",
+    "subcategory": "pachadi",
+    "subcategory_label": "Pachadi"
   },
   {
     "id": "cat-cucumber-raita",
@@ -8614,7 +9482,11 @@
       "cucumber",
       "yogurt"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "raita_salad",
+    "category_label": "Raita and Salads",
+    "subcategory": "raita",
+    "subcategory_label": "Raita"
   },
   {
     "id": "cat-onion-raita",
@@ -8652,7 +9524,11 @@
       "onion",
       "yogurt"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "raita_salad",
+    "category_label": "Raita and Salads",
+    "subcategory": "raita",
+    "subcategory_label": "Raita"
   },
   {
     "id": "cat-tomato-raita",
@@ -8690,7 +9566,11 @@
       "tomato",
       "yogurt"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "raita_salad",
+    "category_label": "Raita and Salads",
+    "subcategory": "raita",
+    "subcategory_label": "Raita"
   },
   {
     "id": "cat-mixed-vegetable-raita",
@@ -8730,7 +9610,11 @@
       "tomato",
       "yogurt"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "raita_salad",
+    "category_label": "Raita and Salads",
+    "subcategory": "raita",
+    "subcategory_label": "Raita"
   },
   {
     "id": "cat-beetroot-raita",
@@ -8768,7 +9652,11 @@
       "beetroot",
       "yogurt"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "raita_salad",
+    "category_label": "Raita and Salads",
+    "subcategory": "raita",
+    "subcategory_label": "Raita"
   },
   {
     "id": "cat-carrot-raita",
@@ -8806,7 +9694,11 @@
       "carrot",
       "yogurt"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "raita_salad",
+    "category_label": "Raita and Salads",
+    "subcategory": "raita",
+    "subcategory_label": "Raita"
   },
   {
     "id": "cat-mint-raita",
@@ -8844,7 +9736,11 @@
       "mint",
       "yogurt"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "raita_salad",
+    "category_label": "Raita and Salads",
+    "subcategory": "raita",
+    "subcategory_label": "Raita"
   },
   {
     "id": "cat-carrot-kosambari",
@@ -8883,7 +9779,11 @@
       "soaked moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "raita_salad",
+    "category_label": "Raita and Salads",
+    "subcategory": "salad",
+    "subcategory_label": "Salads and Kosambari"
   },
   {
     "id": "cat-cucumber-kosambari",
@@ -8922,7 +9822,11 @@
       "soaked moong dal",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "raita_salad",
+    "category_label": "Raita and Salads",
+    "subcategory": "salad",
+    "subcategory_label": "Salads and Kosambari"
   },
   {
     "id": "cat-moong-dal-kosambari",
@@ -8961,7 +9865,11 @@
       "coconut",
       "lemon"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "raita_salad",
+    "category_label": "Raita and Salads",
+    "subcategory": "salad",
+    "subcategory_label": "Salads and Kosambari"
   },
   {
     "id": "cat-kachumber-salad",
@@ -9000,7 +9908,11 @@
       "tomato",
       "onion"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "raita_salad",
+    "category_label": "Raita and Salads",
+    "subcategory": "salad",
+    "subcategory_label": "Salads and Kosambari"
   },
   {
     "id": "cat-sprouted-moong-salad",
@@ -9040,7 +9952,11 @@
       "tomato",
       "lemon"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "raita_salad",
+    "category_label": "Raita and Salads",
+    "subcategory": "salad",
+    "subcategory_label": "Salads and Kosambari"
   },
   {
     "id": "cat-coconut-chutney",
@@ -9079,7 +9995,11 @@
       "roasted gram",
       "green chilli"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "chutney",
+    "subcategory_label": "Chutney"
   },
   {
     "id": "cat-mint-chutney",
@@ -9118,7 +10038,11 @@
       "coconut",
       "green chilli"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "chutney",
+    "subcategory_label": "Chutney"
   },
   {
     "id": "cat-coriander-chutney",
@@ -9157,7 +10081,11 @@
       "coconut",
       "green chilli"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "chutney",
+    "subcategory_label": "Chutney"
   },
   {
     "id": "cat-tomato-chutney",
@@ -9196,7 +10124,11 @@
       "onion",
       "red chilli"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "chutney",
+    "subcategory_label": "Chutney"
   },
   {
     "id": "cat-onion-tomato-chutney",
@@ -9235,7 +10167,11 @@
       "tomato",
       "red chilli"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "chutney",
+    "subcategory_label": "Chutney"
   },
   {
     "id": "cat-small-onion-chutney",
@@ -9274,7 +10210,11 @@
       "red chilli",
       "tamarind"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "chutney",
+    "subcategory_label": "Chutney"
   },
   {
     "id": "cat-peanut-chutney",
@@ -9313,7 +10253,11 @@
       "red chilli",
       "garlic"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "chutney",
+    "subcategory_label": "Chutney"
   },
   {
     "id": "cat-roasted-gram-chutney",
@@ -9352,7 +10296,11 @@
       "coconut",
       "green chilli"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "chutney",
+    "subcategory_label": "Chutney"
   },
   {
     "id": "cat-red-chilli-chutney",
@@ -9391,7 +10339,11 @@
       "onion",
       "tamarind"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "chutney",
+    "subcategory_label": "Chutney"
   },
   {
     "id": "cat-ginger-chutney",
@@ -9430,7 +10382,11 @@
       "tamarind",
       "jaggery"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "chutney",
+    "subcategory_label": "Chutney"
   },
   {
     "id": "cat-curry-leaf-chutney",
@@ -9469,7 +10425,11 @@
       "urad dal",
       "red chilli"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "thogayal",
+    "subcategory_label": "Thuvaiyal and Thogayal"
   },
   {
     "id": "cat-paruppu-thuvaiyal",
@@ -9508,7 +10468,11 @@
       "coconut",
       "red chilli"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "thogayal",
+    "subcategory_label": "Thuvaiyal and Thogayal"
   },
   {
     "id": "cat-brinjal-chutney",
@@ -9547,7 +10511,11 @@
       "onion",
       "tamarind"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "thogayal",
+    "subcategory_label": "Thuvaiyal and Thogayal"
   },
   {
     "id": "cat-beetroot-chutney",
@@ -9586,7 +10554,11 @@
       "coconut",
       "red chilli"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "chutney",
+    "subcategory_label": "Chutney"
   },
   {
     "id": "cat-sesame-chutney",
@@ -9625,7 +10597,11 @@
       "red chilli",
       "tamarind"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "thogayal",
+    "subcategory_label": "Thuvaiyal and Thogayal"
   },
   {
     "id": "cat-horse-gram-chutney",
@@ -9664,7 +10640,11 @@
       "red chilli",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "thogayal",
+    "subcategory_label": "Thuvaiyal and Thogayal"
   },
   {
     "id": "cat-dosakaya-pachadi",
@@ -9703,7 +10683,11 @@
       "green chilli",
       "tamarind"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "chutney",
+    "category_label": "Chutney and Thuvaiyal",
+    "subcategory": "chutney",
+    "subcategory_label": "Chutney"
   },
   {
     "id": "cat-chana-masala",
@@ -9742,7 +10726,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "legume_curry",
+    "category_label": "Legume Curries",
+    "subcategory": "legume_masala",
+    "subcategory_label": "Chana, Rajma and Other Legume Curries"
   },
   {
     "id": "cat-black-chana-masala",
@@ -9781,7 +10769,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "legume_curry",
+    "category_label": "Legume Curries",
+    "subcategory": "legume_masala",
+    "subcategory_label": "Chana, Rajma and Other Legume Curries"
   },
   {
     "id": "cat-rajma-masala",
@@ -9820,7 +10812,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "legume_curry",
+    "category_label": "Legume Curries",
+    "subcategory": "legume_masala",
+    "subcategory_label": "Chana, Rajma and Other Legume Curries"
   },
   {
     "id": "cat-lobia-masala",
@@ -9859,7 +10855,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "legume_curry",
+    "category_label": "Legume Curries",
+    "subcategory": "legume_masala",
+    "subcategory_label": "Chana, Rajma and Other Legume Curries"
   },
   {
     "id": "cat-karamani-poriyal",
@@ -9897,7 +10897,11 @@
       "black eyed peas",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-kollu-poriyal",
@@ -9935,7 +10939,11 @@
       "horse gram",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-pachai-payaru-poriyal",
@@ -9973,7 +10981,11 @@
       "whole green gram",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-sprouted-moong-poriyal",
@@ -10011,7 +11023,11 @@
       "sprouted moong",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-mochai-poriyal",
@@ -10049,7 +11065,11 @@
       "field beans",
       "coconut"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "poriyal",
+    "category_label": "Poriyal, Thoran and Usili",
+    "subcategory": "poriyal",
+    "subcategory_label": "Poriyal"
   },
   {
     "id": "cat-soya-chunks-masala",
@@ -10089,7 +11109,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "legume_curry",
+    "category_label": "Legume Curries",
+    "subcategory": "legume_masala",
+    "subcategory_label": "Chana, Rajma and Other Legume Curries"
   },
   {
     "id": "cat-vegetable-kurma",
@@ -10127,7 +11151,11 @@
       "coconut",
       "fennel"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "gravy",
+    "subcategory_label": "Gravies for Roti"
   },
   {
     "id": "cat-veg-salna",
@@ -10165,7 +11193,11 @@
       "coconut",
       "fennel"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "gravy",
+    "subcategory_label": "Gravies for Roti"
   },
   {
     "id": "cat-tiffin-sambar",
@@ -10203,7 +11235,11 @@
       "small onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "tiffin_gravy",
+    "subcategory_label": "Gravies for Tiffin"
   },
   {
     "id": "cat-kathirikai-gotsu",
@@ -10241,7 +11277,11 @@
       "tamarind",
       "moong dal"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "tiffin_gravy",
+    "subcategory_label": "Gravies for Tiffin"
   },
   {
     "id": "cat-dal-tadka",
@@ -10282,7 +11322,11 @@
       "tomato",
       "ghee"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "gravy",
+    "subcategory_label": "Gravies for Roti"
   },
   {
     "id": "cat-dal-fry",
@@ -10322,7 +11366,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "gravy",
+    "subcategory_label": "Gravies for Roti"
   },
   {
     "id": "cat-dal-makhani",
@@ -10362,7 +11410,11 @@
       "butter",
       "cream"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "gravy",
+    "subcategory_label": "Gravies for Roti"
   },
   {
     "id": "cat-paneer-butter-masala",
@@ -10402,7 +11454,11 @@
       "butter",
       "cream"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "gravy",
+    "subcategory_label": "Gravies for Roti"
   },
   {
     "id": "cat-kadai-paneer",
@@ -10441,7 +11497,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "gravy",
+    "subcategory_label": "Gravies for Roti"
   },
   {
     "id": "cat-matar-paneer",
@@ -10480,7 +11540,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "gravy",
+    "subcategory_label": "Gravies for Roti"
   },
   {
     "id": "cat-paneer-bhurji",
@@ -10518,7 +11582,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-mushroom-masala",
@@ -10556,7 +11624,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "gravy",
+    "subcategory_label": "Gravies for Roti"
   },
   {
     "id": "cat-aloo-matar",
@@ -10595,7 +11667,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "gravy",
+    "subcategory_label": "Gravies for Roti"
   },
   {
     "id": "cat-aloo-gobi",
@@ -10635,7 +11711,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-mixed-vegetable-sabzi",
@@ -10674,7 +11754,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-baingan-bharta",
@@ -10712,7 +11796,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-bhindi-masala",
@@ -10751,7 +11839,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-poori-masala",
@@ -10789,7 +11881,11 @@
       "onion",
       "turmeric"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "tiffin_gravy",
+    "subcategory_label": "Gravies for Tiffin"
   },
   {
     "id": "cat-egg-masala-gravy",
@@ -10827,7 +11923,11 @@
       "onion",
       "tomato"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "gravy",
+    "category_label": "Gravies for Roti and Tiffin",
+    "subcategory": "gravy",
+    "subcategory_label": "Gravies for Roti"
   },
   {
     "id": "cat-egg-podimas",
@@ -10866,7 +11966,11 @@
       "onion",
       "pepper"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-egg-bhurji",
@@ -10906,7 +12010,11 @@
       "tomato",
       "green chilli"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "dry_curry",
+    "category_label": "Dry Curries and Sabzi",
+    "subcategory": "dry_curry",
+    "subcategory_label": "Dry Curries and Sabzi"
   },
   {
     "id": "cat-masala-omelette",
@@ -10945,7 +12053,11 @@
       "onion",
       "green chilli"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "roast_fry",
+    "category_label": "Roasts and Fries",
+    "subcategory": "egg_fry",
+    "subcategory_label": "Egg Fries"
   },
   {
     "id": "cat-egg-pepper-fry",
@@ -10984,7 +12096,11 @@
       "black pepper",
       "onion"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "roast_fry",
+    "category_label": "Roasts and Fries",
+    "subcategory": "egg_fry",
+    "subcategory_label": "Egg Fries"
   },
   {
     "id": "cat-lemon-pickle",
@@ -11023,7 +12139,11 @@
       "chilli powder",
       "salt"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pickle_papad",
+    "category_label": "Pickles, Papad and Crisps",
+    "subcategory": "pickle",
+    "subcategory_label": "Pickles"
   },
   {
     "id": "cat-raw-mango-pickle",
@@ -11063,7 +12183,11 @@
       "chilli powder",
       "oil"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pickle_papad",
+    "category_label": "Pickles, Papad and Crisps",
+    "subcategory": "pickle",
+    "subcategory_label": "Pickles"
   },
   {
     "id": "cat-gooseberry-pickle",
@@ -11102,7 +12226,11 @@
       "chilli powder",
       "salt"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pickle_papad",
+    "category_label": "Pickles, Papad and Crisps",
+    "subcategory": "pickle",
+    "subcategory_label": "Pickles"
   },
   {
     "id": "cat-gongura-pickle",
@@ -11141,7 +12269,11 @@
       "chilli powder",
       "oil"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pickle_papad",
+    "category_label": "Pickles, Papad and Crisps",
+    "subcategory": "pickle",
+    "subcategory_label": "Pickles"
   },
   {
     "id": "cat-tomato-thokku",
@@ -11180,7 +12312,11 @@
       "chilli powder",
       "tamarind"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pickle_papad",
+    "category_label": "Pickles, Papad and Crisps",
+    "subcategory": "pickle",
+    "subcategory_label": "Pickles"
   },
   {
     "id": "cat-roasted-papad",
@@ -11217,7 +12353,11 @@
     "key_ingredients": [
       "papad"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pickle_papad",
+    "category_label": "Pickles, Papad and Crisps",
+    "subcategory": "papad",
+    "subcategory_label": "Papad"
   },
   {
     "id": "cat-fried-appalam",
@@ -11255,7 +12395,11 @@
     "key_ingredients": [
       "appalam"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pickle_papad",
+    "category_label": "Pickles, Papad and Crisps",
+    "subcategory": "papad",
+    "subcategory_label": "Papad"
   },
   {
     "id": "cat-curd-chilli-fry",
@@ -11293,7 +12437,11 @@
     "key_ingredients": [
       "sun dried curd chillies"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pickle_papad",
+    "category_label": "Pickles, Papad and Crisps",
+    "subcategory": "vathal",
+    "subcategory_label": "Vathal and Fried Chillies"
   },
   {
     "id": "cat-sundakkai-vathal-fry",
@@ -11330,6 +12478,10 @@
     "key_ingredients": [
       "dried turkey berry"
     ],
-    "serve_with": null
+    "serve_with": null,
+    "category": "pickle_papad",
+    "category_label": "Pickles, Papad and Crisps",
+    "subcategory": "vathal",
+    "subcategory_label": "Vathal and Fried Chillies"
   }
 ]

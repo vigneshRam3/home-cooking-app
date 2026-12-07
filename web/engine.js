@@ -74,6 +74,7 @@
   /**
    * Generate up to `count` pair keys for a meal.
    * `pinned` = pair keys that must stay in the set (already cooked).
+   * `accept` = optional function(pair) -> boolean, extra rules chosen by the user (see filters.js).
    */
   function generate(index, state, date, meal, opts) {
     opts = opts || {};
@@ -97,6 +98,7 @@
       if (cons.mains[p.main.id] || cons.sides[p.side.id]) return false;
       if (p.egg && cons.eggToday) return false;
       if (p.fry === 2 && cons.deepWeek >= DEEP_FRIED_PER_WEEK) return false;
+      if (opts.accept && !opts.accept(p)) return false;   // user rules from the filter panel
       return true;
     });
 
@@ -167,7 +169,7 @@
   function newSet(index, state, date, meal, opts) {
     opts = opts || {};
     var cooked = cookedKeys(state, date, meal);
-    var keys = generate(index, state, date, meal, { rng: opts.rng, count: opts.count, pinned: cooked });
+    var keys = generate(index, state, date, meal, { rng: opts.rng, count: opts.count, pinned: cooked, accept: opts.accept });
     state.sets[date] = state.sets[date] || {};
     state.sets[date][meal] = keys;
     recordShown(state, date, meal, keys);

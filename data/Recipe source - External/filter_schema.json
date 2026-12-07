@@ -1,0 +1,1962 @@
+{
+ "version": "1.0",
+ "panes": [
+  {
+   "id": "today",
+   "label": "Today suggestions",
+   "scope": "combos of one main and one side for lunch and dinner",
+   "filters_visible_by_default": [
+    "meal_type",
+    "diet",
+    "fried_free",
+    "category",
+    "combo_no_same_ingredient"
+   ]
+  },
+  {
+   "id": "library",
+   "label": "All dishes library",
+   "scope": "every dish with full filter set",
+   "filters_visible_by_default": [
+    "name_text",
+    "category",
+    "role",
+    "meal_type",
+    "primary_ingredient",
+    "oil_level"
+   ]
+  },
+  {
+   "id": "swap",
+   "label": "Swap or pair picker",
+   "scope": "replace one dish of a combination, role and meal are locked",
+   "filters_visible_by_default": [
+    "pairs_with",
+    "pair_confidence",
+    "category",
+    "oil_level",
+    "name_text"
+   ]
+  },
+  {
+   "id": "history",
+   "label": "History and planner",
+   "scope": "what was served, when",
+   "filters_visible_by_default": [
+    "last_served",
+    "meal_type",
+    "category",
+    "rating"
+   ]
+  },
+  {
+   "id": "favorites",
+   "label": "Favourites and hidden",
+   "scope": "dishes the family marked",
+   "filters_visible_by_default": [
+    "name_text",
+    "category",
+    "role",
+    "rating"
+   ]
+  }
+ ],
+ "operators": {
+  "contains": "name contains the text anywhere",
+  "not_contains": "name does not contain the text",
+  "starts_with": "name begins with the text",
+  "not_starts_with": "name does not begin with the text",
+  "ends_with": "name ends with the text",
+  "not_ends_with": "name does not end with the text",
+  "equals": "exact match",
+  "not_equals": "anything except exact match",
+  "whole_word": "text matches a complete word, so rice does not match licensed",
+  "any_word": "at least one of several words matches",
+  "all_words": "every word matches, in any order",
+  "phrase": "words appear together in the given order",
+  "fuzzy": "tolerates spelling mistakes, max edit distance 1 for 4 to 6 letters and 2 for longer",
+  "regex": "regular expression, advanced users only, length limited and time limited",
+  "is_empty": "field is empty",
+  "is_not_empty": "field has a value",
+  "any_of": "matches at least one chosen value",
+  "all_of": "matches every chosen value",
+  "none_of": "matches none of the chosen values",
+  "only": "matches this value and nothing else",
+  "lt": "less than",
+  "lte": "less than or equal",
+  "gt": "greater than",
+  "gte": "greater than or equal",
+  "between": "inside a range, ends included",
+  "is_null": "value is missing",
+  "before": "earlier than a date",
+  "after": "later than a date",
+  "within_last_days": "inside the last N days",
+  "not_within_last_days": "older than N days",
+  "never": "has no date at all",
+  "is_true": "flag is on",
+  "is_false": "flag is off"
+ },
+ "filters": [
+  {
+   "id": "name_text",
+   "label": "Dish name",
+   "family": "text",
+   "type": "text",
+   "operators": [
+    "contains",
+    "not_contains",
+    "starts_with",
+    "not_starts_with",
+    "ends_with",
+    "not_ends_with",
+    "equals",
+    "not_equals",
+    "whole_word",
+    "any_word",
+    "all_words",
+    "phrase",
+    "fuzzy",
+    "regex",
+    "is_empty",
+    "is_not_empty"
+   ],
+   "field": "name_en",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "search box with operator dropdown",
+   "data_ready": "now",
+   "notes": "Modifiers: case_insensitive (default on), ignore_diacritics (default on), include_aliases (default on), expand_synonyms (default on), match_inside_brackets (default on)."
+  },
+  {
+   "id": "search_scope",
+   "label": "Search in",
+   "family": "text",
+   "type": "enum",
+   "operators": [
+    "any_of"
+   ],
+   "field": "scope",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "chips under the search box",
+   "data_ready": "now",
+   "notes": "ingredients_full_text and steps_text need recipe data.",
+   "values": [
+    "name",
+    "aliases_and_synonyms",
+    "category",
+    "key_ingredients",
+    "primary_ingredient",
+    "region",
+    "flags",
+    "ingredients_full_text",
+    "steps_text"
+   ]
+  },
+  {
+   "id": "first_letter",
+   "label": "Starts with letter",
+   "family": "text",
+   "type": "enum",
+   "operators": [
+    "any_of"
+   ],
+   "field": "name_en[0]",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "swap",
+    "favorites"
+   ],
+   "ui": "A to Z strip on the edge of the list",
+   "data_ready": "now",
+   "notes": ""
+  },
+  {
+   "id": "word_count",
+   "label": "Number of words in name",
+   "family": "text",
+   "type": "number",
+   "operators": [
+    "lt",
+    "lte",
+    "gt",
+    "gte",
+    "between",
+    "equals",
+    "is_null"
+   ],
+   "field": "name_en.wordCount",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "advanced only",
+   "data_ready": "now",
+   "notes": "Useful to find short everyday names."
+  },
+  {
+   "id": "name_contains_bracket_alias",
+   "label": "Match local name in brackets",
+   "family": "text",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "name_en bracket part",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "toggle",
+   "data_ready": "now",
+   "notes": "Names like Brinjal Sambar (Kathirikai Sambar) hold the local name in brackets. Searching kathirikai must find it."
+  },
+  {
+   "id": "category",
+   "label": "Category",
+   "family": "category",
+   "type": "enum",
+   "operators": [
+    "any_of",
+    "all_of",
+    "none_of"
+   ],
+   "field": "category",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "category grid with icons, multi select",
+   "data_ready": "now",
+   "notes": "24 categories. Example: all sambars are in category sambar.",
+   "values": "categories.json ids"
+  },
+  {
+   "id": "subcategory",
+   "label": "Sub category",
+   "family": "category",
+   "type": "enum",
+   "operators": [
+    "any_of",
+    "all_of",
+    "none_of"
+   ],
+   "field": "subcategory",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "appears after a category is chosen",
+   "data_ready": "now",
+   "notes": "",
+   "values": "categories.json subcategory ids"
+  },
+  {
+   "id": "role",
+   "label": "Main or side",
+   "family": "category",
+   "type": "enum",
+   "operators": [
+    "any_of"
+   ],
+   "field": "role",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "favorites",
+    "history"
+   ],
+   "ui": "segmented control",
+   "data_ready": "now",
+   "notes": "Locked automatically inside the swap pane.",
+   "values": [
+    "main",
+    "side"
+   ]
+  },
+  {
+   "id": "dish_style_text",
+   "label": "Style name contains",
+   "family": "category",
+   "type": "text",
+   "operators": [
+    "contains",
+    "not_contains",
+    "starts_with",
+    "not_starts_with",
+    "ends_with",
+    "not_ends_with",
+    "equals",
+    "not_equals",
+    "whole_word",
+    "any_word",
+    "all_words",
+    "phrase",
+    "fuzzy",
+    "regex",
+    "is_empty",
+    "is_not_empty"
+   ],
+   "field": "dish_style",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "advanced only",
+   "data_ready": "now",
+   "notes": ""
+  },
+  {
+   "id": "serve_with",
+   "label": "Eaten with",
+   "family": "category",
+   "type": "enum",
+   "operators": [
+    "any_of",
+    "all_of",
+    "none_of"
+   ],
+   "field": "serve_with",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today",
+    "swap"
+   ],
+   "ui": "chips",
+   "data_ready": "now",
+   "notes": "Mains only. A dish eaten with plain rice needs rice at the table.",
+   "values": [
+    "plain rice",
+    "chapati",
+    "none"
+   ]
+  },
+  {
+   "id": "meal_type",
+   "label": "Meal",
+   "family": "meal",
+   "type": "enum",
+   "operators": [
+    "any_of",
+    "all_of",
+    "only"
+   ],
+   "field": "meal_types",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "lunch and dinner toggle chips",
+   "data_ready": "now",
+   "notes": "any_of lunch = lunch or both. all_of = suitable for both. only lunch = lunch and not dinner.",
+   "values": [
+    "lunch",
+    "dinner"
+   ]
+  },
+  {
+   "id": "diet",
+   "label": "Diet",
+   "family": "diet",
+   "type": "enum",
+   "operators": [
+    "any_of",
+    "none_of"
+   ],
+   "field": "diet",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "veg and egg toggle",
+   "data_ready": "now",
+   "notes": "Global preference should also be a profile setting that applies in every pane.",
+   "values": [
+    "veg",
+    "egg"
+   ]
+  },
+  {
+   "id": "method",
+   "label": "Cooking method",
+   "family": "method",
+   "type": "enum",
+   "operators": [
+    "any_of",
+    "all_of",
+    "none_of"
+   ],
+   "field": "method",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "chips",
+   "data_ready": "now",
+   "notes": "",
+   "values": [
+    "steamed",
+    "boiled",
+    "sauteed",
+    "roasted",
+    "baked",
+    "shallow_fried",
+    "deep_fried",
+    "raw",
+    "other"
+   ]
+  },
+  {
+   "id": "oil_level",
+   "label": "Oil level",
+   "family": "method",
+   "type": "ordinal",
+   "operators": [
+    "lte",
+    "gte",
+    "equals",
+    "any_of"
+   ],
+   "field": "oil_level",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "3 step slider: low, medium, high",
+   "data_ready": "now",
+   "notes": "Low oil preference = oil_level lte medium by default, with high only on request.",
+   "values": [
+    "low",
+    "medium",
+    "high"
+   ]
+  },
+  {
+   "id": "fried_free",
+   "label": "No fried food",
+   "family": "method",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "method not in shallow_fried, deep_fried",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "one tap toggle",
+   "data_ready": "now",
+   "notes": "Derived. Shown as a top level chip because of the family preference."
+  },
+  {
+   "id": "region",
+   "label": "Regional style",
+   "family": "origin",
+   "type": "enum",
+   "operators": [
+    "any_of",
+    "all_of",
+    "none_of"
+   ],
+   "field": "region",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today",
+    "swap"
+   ],
+   "ui": "chips",
+   "data_ready": "now",
+   "notes": "",
+   "values": [
+    "TN",
+    "KL",
+    "KA",
+    "AP",
+    "NI",
+    "PAN",
+    "IC"
+   ]
+  },
+  {
+   "id": "traditional_only",
+   "label": "Traditional dishes only",
+   "family": "origin",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "flags excludes modern adaptation, Indo Chinese",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today"
+   ],
+   "ui": "toggle",
+   "data_ready": "now",
+   "notes": ""
+  },
+  {
+   "id": "flag_text",
+   "label": "Review flag contains",
+   "family": "admin",
+   "type": "text",
+   "operators": [
+    "contains",
+    "not_contains",
+    "starts_with",
+    "not_starts_with",
+    "ends_with",
+    "not_ends_with",
+    "equals",
+    "not_equals",
+    "whole_word",
+    "any_word",
+    "all_words",
+    "phrase",
+    "fuzzy",
+    "regex",
+    "is_empty",
+    "is_not_empty"
+   ],
+   "field": "flags",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "admin only",
+   "data_ready": "now",
+   "notes": ""
+  },
+  {
+   "id": "primary_ingredient",
+   "label": "Main vegetable or ingredient",
+   "family": "ingredient",
+   "type": "enum",
+   "operators": [
+    "any_of",
+    "all_of",
+    "none_of"
+   ],
+   "field": "primary_ingredient",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "searchable picker built from vegetable_matrix.json",
+   "data_ready": "now",
+   "notes": "Example: choose cabbage to see every cabbage dish across poriyal, kootu, thoran and raita."
+  },
+  {
+   "id": "ingredient_family",
+   "label": "Ingredient family",
+   "family": "ingredient",
+   "type": "enum",
+   "operators": [
+    "any_of",
+    "all_of",
+    "none_of"
+   ],
+   "field": "vegetable_matrix.category",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today"
+   ],
+   "ui": "chips",
+   "data_ready": "now",
+   "notes": "Example: all keerai dishes, all gourd dishes, all legume dishes.",
+   "values": [
+    "vegetable",
+    "brassica",
+    "root",
+    "fruit_vegetable",
+    "gourd",
+    "banana",
+    "fruit_used_as_vegetable",
+    "keerai",
+    "legume",
+    "herb",
+    "aromatic",
+    "seed",
+    "fungus",
+    "stem_vegetable"
+   ]
+  },
+  {
+   "id": "key_ingredient_text",
+   "label": "Key ingredient contains",
+   "family": "ingredient",
+   "type": "text",
+   "operators": [
+    "contains",
+    "not_contains",
+    "starts_with",
+    "not_starts_with",
+    "ends_with",
+    "not_ends_with",
+    "equals",
+    "not_equals",
+    "whole_word",
+    "any_word",
+    "all_words",
+    "phrase",
+    "fuzzy",
+    "regex",
+    "is_empty",
+    "is_not_empty"
+   ],
+   "field": "key_ingredients",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "search box operator",
+   "data_ready": "now",
+   "notes": "key_ingredients is a short list, not the full recipe. Do not use it to promise an allergen free result."
+  },
+  {
+   "id": "ingredient_full",
+   "label": "Ingredient in recipe",
+   "family": "ingredient",
+   "type": "text",
+   "operators": [
+    "contains",
+    "not_contains",
+    "starts_with",
+    "not_starts_with",
+    "ends_with",
+    "not_ends_with",
+    "equals",
+    "not_equals",
+    "whole_word",
+    "any_word",
+    "all_words",
+    "phrase",
+    "fuzzy",
+    "regex",
+    "is_empty",
+    "is_not_empty"
+   ],
+   "field": "ingredients[].text",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "search box operator",
+   "data_ready": "recipe_data",
+   "notes": "Needs full recipe text. This is the filter for exclusions like no onion or no garlic."
+  },
+  {
+   "id": "ingredient_must_use",
+   "label": "Must use all of these",
+   "family": "ingredient",
+   "type": "enum",
+   "operators": [
+    "all_of"
+   ],
+   "field": "ingredients",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today"
+   ],
+   "ui": "picker",
+   "data_ready": "recipe_data",
+   "notes": ""
+  },
+  {
+   "id": "ingredient_avoid",
+   "label": "Avoid any of these",
+   "family": "ingredient",
+   "type": "enum",
+   "operators": [
+    "none_of"
+   ],
+   "field": "ingredients",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "picker, also stored in profile",
+   "data_ready": "recipe_data",
+   "notes": ""
+  },
+  {
+   "id": "pantry_match",
+   "label": "Cook with what I have",
+   "family": "ingredient",
+   "type": "number",
+   "operators": [
+    "gte"
+   ],
+   "field": "matched ingredients percent",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today"
+   ],
+   "ui": "pantry checklist and percent slider",
+   "data_ready": "recipe_data",
+   "notes": "Shows dishes where at least N percent of ingredients are in the pantry list."
+  },
+  {
+   "id": "missing_ingredients_max",
+   "label": "Missing ingredients at most",
+   "family": "ingredient",
+   "type": "number",
+   "operators": [
+    "lte"
+   ],
+   "field": "count of ingredients not in pantry",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today"
+   ],
+   "ui": "stepper",
+   "data_ready": "recipe_data",
+   "notes": ""
+  },
+  {
+   "id": "allergen_free",
+   "label": "Free from",
+   "family": "ingredient",
+   "type": "enum",
+   "operators": [
+    "none_of"
+   ],
+   "field": "allergen tags",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "chips",
+   "data_ready": "new_tags",
+   "notes": "Do not derive from key_ingredients alone. Tag after recipes are added and reviewed.",
+   "values": [
+    "onion_garlic",
+    "dairy",
+    "peanut",
+    "tree_nut",
+    "sesame",
+    "gluten",
+    "coconut",
+    "tamarind",
+    "mustard"
+   ]
+  },
+  {
+   "id": "religious_diet",
+   "label": "Special diet",
+   "family": "ingredient",
+   "type": "enum",
+   "operators": [
+    "any_of"
+   ],
+   "field": "diet_tags",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today"
+   ],
+   "ui": "chips",
+   "data_ready": "new_tags",
+   "notes": "",
+   "values": [
+    "jain",
+    "satvik",
+    "fasting_friendly"
+   ]
+  },
+  {
+   "id": "prep_time",
+   "label": "Prep time",
+   "family": "effort",
+   "type": "number",
+   "operators": [
+    "lt",
+    "lte",
+    "gt",
+    "gte",
+    "between",
+    "equals",
+    "is_null"
+   ],
+   "field": "prep_minutes",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today",
+    "swap"
+   ],
+   "ui": "range slider",
+   "data_ready": "recipe_data",
+   "notes": ""
+  },
+  {
+   "id": "cook_time",
+   "label": "Cook time",
+   "family": "effort",
+   "type": "number",
+   "operators": [
+    "lt",
+    "lte",
+    "gt",
+    "gte",
+    "between",
+    "equals",
+    "is_null"
+   ],
+   "field": "cook_minutes",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today",
+    "swap"
+   ],
+   "ui": "range slider",
+   "data_ready": "recipe_data",
+   "notes": ""
+  },
+  {
+   "id": "total_time",
+   "label": "Total time",
+   "family": "effort",
+   "type": "number",
+   "operators": [
+    "lt",
+    "lte",
+    "gt",
+    "gte",
+    "between",
+    "equals",
+    "is_null"
+   ],
+   "field": "total_minutes",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today",
+    "swap"
+   ],
+   "ui": "chips: under 15, 30, 45, 60 minutes",
+   "data_ready": "recipe_data",
+   "notes": ""
+  },
+  {
+   "id": "effort",
+   "label": "Effort",
+   "family": "effort",
+   "type": "enum",
+   "operators": [
+    "any_of"
+   ],
+   "field": "effort",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today"
+   ],
+   "ui": "chips",
+   "data_ready": "recipe_data",
+   "notes": "Derive from step count and techniques.",
+   "values": [
+    "easy",
+    "medium",
+    "involved"
+   ]
+  },
+  {
+   "id": "needs_overnight",
+   "label": "Needs soaking or fermenting",
+   "family": "effort",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "overnight_prep",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today"
+   ],
+   "ui": "toggle",
+   "data_ready": "recipe_data",
+   "notes": "Important for planning idli, dosa and rice soaked dishes. Today pane should warn the evening before."
+  },
+  {
+   "id": "equipment",
+   "label": "Equipment",
+   "family": "effort",
+   "type": "enum",
+   "operators": [
+    "any_of",
+    "all_of",
+    "none_of"
+   ],
+   "field": "equipment",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "chips",
+   "data_ready": "recipe_data",
+   "notes": "",
+   "values": [
+    "pressure_cooker",
+    "mixer_grinder",
+    "tawa",
+    "steamer",
+    "kadai",
+    "oven"
+   ]
+  },
+  {
+   "id": "servings",
+   "label": "Serves",
+   "family": "effort",
+   "type": "number",
+   "operators": [
+    "lt",
+    "lte",
+    "gt",
+    "gte",
+    "between",
+    "equals",
+    "is_null"
+   ],
+   "field": "servings",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "stepper",
+   "data_ready": "recipe_data",
+   "notes": ""
+  },
+  {
+   "id": "leftover_friendly",
+   "label": "Keeps well or reheats well",
+   "family": "effort",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "leftover_friendly",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "toggle",
+   "data_ready": "new_tags",
+   "notes": ""
+  },
+  {
+   "id": "recipe_available",
+   "label": "Has full recipe",
+   "family": "admin",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "recipe_available",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "toggle",
+   "data_ready": "now",
+   "notes": "All true values are false in catalog v1.1."
+  },
+  {
+   "id": "calories",
+   "label": "Calories per serving",
+   "family": "nutrition",
+   "type": "number",
+   "operators": [
+    "lt",
+    "lte",
+    "gt",
+    "gte",
+    "between",
+    "equals",
+    "is_null"
+   ],
+   "field": "nutrition.calories_kcal",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "range slider",
+   "data_ready": "recipe_data",
+   "notes": ""
+  },
+  {
+   "id": "protein",
+   "label": "Protein",
+   "family": "nutrition",
+   "type": "number",
+   "operators": [
+    "lt",
+    "lte",
+    "gt",
+    "gte",
+    "between",
+    "equals",
+    "is_null"
+   ],
+   "field": "nutrition.protein_g",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "slider",
+   "data_ready": "recipe_data",
+   "notes": ""
+  },
+  {
+   "id": "carbs",
+   "label": "Carbohydrates",
+   "family": "nutrition",
+   "type": "number",
+   "operators": [
+    "lt",
+    "lte",
+    "gt",
+    "gte",
+    "between",
+    "equals",
+    "is_null"
+   ],
+   "field": "nutrition.carbs_g",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "slider",
+   "data_ready": "recipe_data",
+   "notes": ""
+  },
+  {
+   "id": "fat",
+   "label": "Fat",
+   "family": "nutrition",
+   "type": "number",
+   "operators": [
+    "lt",
+    "lte",
+    "gt",
+    "gte",
+    "between",
+    "equals",
+    "is_null"
+   ],
+   "field": "nutrition.fat_g",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "slider",
+   "data_ready": "recipe_data",
+   "notes": ""
+  },
+  {
+   "id": "fiber",
+   "label": "Fibre",
+   "family": "nutrition",
+   "type": "number",
+   "operators": [
+    "lt",
+    "lte",
+    "gt",
+    "gte",
+    "between",
+    "equals",
+    "is_null"
+   ],
+   "field": "nutrition.fiber_g",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "slider",
+   "data_ready": "recipe_data",
+   "notes": ""
+  },
+  {
+   "id": "health_tags",
+   "label": "Health tags",
+   "family": "nutrition",
+   "type": "enum",
+   "operators": [
+    "any_of",
+    "all_of",
+    "none_of"
+   ],
+   "field": "health_tags",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "library",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "chips",
+   "data_ready": "new_tags",
+   "notes": "Must come from a reviewed source or from a nutritionist. Never auto generate.",
+   "values": [
+    "diabetic_friendly",
+    "high_fibre",
+    "high_protein",
+    "light_on_stomach",
+    "cooling",
+    "iron_rich",
+    "calcium_rich",
+    "probiotic",
+    "low_sodium"
+   ]
+  },
+  {
+   "id": "texture",
+   "label": "Texture",
+   "family": "nutrition",
+   "type": "enum",
+   "operators": [
+    "any_of",
+    "all_of",
+    "none_of"
+   ],
+   "field": "texture",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today",
+    "swap"
+   ],
+   "ui": "chips",
+   "data_ready": "new_tags",
+   "notes": "Soft food filter matters for elderly users who chew less easily.",
+   "values": [
+    "soft",
+    "crunchy",
+    "semi_solid",
+    "liquid",
+    "dry"
+   ]
+  },
+  {
+   "id": "spice_level",
+   "label": "Spice level",
+   "family": "nutrition",
+   "type": "ordinal",
+   "operators": [
+    "lte",
+    "gte",
+    "equals"
+   ],
+   "field": "spice_level",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today",
+    "swap"
+   ],
+   "ui": "3 step slider",
+   "data_ready": "new_tags",
+   "notes": "",
+   "values": [
+    "mild",
+    "medium",
+    "hot"
+   ]
+  },
+  {
+   "id": "taste",
+   "label": "Taste",
+   "family": "nutrition",
+   "type": "enum",
+   "operators": [
+    "any_of",
+    "all_of",
+    "none_of"
+   ],
+   "field": "taste",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "chips",
+   "data_ready": "new_tags",
+   "notes": "",
+   "values": [
+    "tangy",
+    "mild",
+    "spicy",
+    "sweet_sour",
+    "bitter",
+    "creamy"
+   ]
+  },
+  {
+   "id": "season",
+   "label": "Season",
+   "family": "occasion",
+   "type": "enum",
+   "operators": [
+    "any_of"
+   ],
+   "field": "season",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today"
+   ],
+   "ui": "chips",
+   "data_ready": "new_tags",
+   "notes": "",
+   "values": [
+    "summer",
+    "monsoon",
+    "winter",
+    "all_year"
+   ]
+  },
+  {
+   "id": "occasion",
+   "label": "Occasion",
+   "family": "occasion",
+   "type": "enum",
+   "operators": [
+    "any_of"
+   ],
+   "field": "occasion",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today"
+   ],
+   "ui": "chips",
+   "data_ready": "new_tags",
+   "notes": "",
+   "values": [
+    "everyday",
+    "festival",
+    "guests",
+    "sadya",
+    "tiffin_box",
+    "fasting",
+    "sick_day"
+   ]
+  },
+  {
+   "id": "kid_friendly",
+   "label": "Kid friendly",
+   "family": "occasion",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "kid_friendly",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today"
+   ],
+   "ui": "toggle",
+   "data_ready": "new_tags",
+   "notes": ""
+  },
+  {
+   "id": "commonness",
+   "label": "How common",
+   "family": "occasion",
+   "type": "enum",
+   "operators": [
+    "any_of"
+   ],
+   "field": "commonness",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today"
+   ],
+   "ui": "chips",
+   "data_ready": "new_tags",
+   "notes": "",
+   "values": [
+    "everyday",
+    "occasional",
+    "special"
+   ]
+  },
+  {
+   "id": "favorite",
+   "label": "Favourite",
+   "family": "personal",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "user.favorite",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today",
+    "swap",
+    "history",
+    "favorites"
+   ],
+   "ui": "heart toggle",
+   "data_ready": "user_data",
+   "notes": ""
+  },
+  {
+   "id": "blocked",
+   "label": "Hidden or never suggest",
+   "family": "personal",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "user.blocked",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "favorites"
+   ],
+   "ui": "toggle",
+   "data_ready": "user_data",
+   "notes": "Blocked dishes are excluded from Today and Swap automatically."
+  },
+  {
+   "id": "rating",
+   "label": "My rating",
+   "family": "personal",
+   "type": "number",
+   "operators": [
+    "gte",
+    "lte",
+    "equals",
+    "is_null"
+   ],
+   "field": "user.rating",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "history",
+    "favorites"
+   ],
+   "ui": "star filter",
+   "data_ready": "user_data",
+   "notes": ""
+  },
+  {
+   "id": "times_served",
+   "label": "Times served",
+   "family": "personal",
+   "type": "number",
+   "operators": [
+    "lt",
+    "lte",
+    "gt",
+    "gte",
+    "between",
+    "equals",
+    "is_null"
+   ],
+   "field": "user.timesServed",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "history"
+   ],
+   "ui": "stepper",
+   "data_ready": "user_data",
+   "notes": ""
+  },
+  {
+   "id": "last_served",
+   "label": "Last served",
+   "family": "personal",
+   "type": "date",
+   "operators": [
+    "before",
+    "after",
+    "between",
+    "within_last_days",
+    "not_within_last_days",
+    "never"
+   ],
+   "field": "user.lastServedAt",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "today",
+    "swap",
+    "history"
+   ],
+   "ui": "date chips: this week, this month, over 30 days ago, never",
+   "data_ready": "user_data",
+   "notes": ""
+  },
+  {
+   "id": "repeat_window",
+   "label": "Do not repeat within days",
+   "family": "personal",
+   "type": "number",
+   "operators": [
+    "gte"
+   ],
+   "field": "daysSinceLastServed",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "swap"
+   ],
+   "ui": "stepper in settings and today pane",
+   "data_ready": "user_data",
+   "notes": "Core rule of the app. Default 14 days for a dish, 5 days for a category."
+  },
+  {
+   "id": "category_repeat_window",
+   "label": "Same category not within days",
+   "family": "personal",
+   "type": "number",
+   "operators": [
+    "gte"
+   ],
+   "field": "daysSinceCategoryServed",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "swap"
+   ],
+   "ui": "stepper",
+   "data_ready": "user_data",
+   "notes": "Stops sambar two days in a row even if the dishes differ."
+  },
+  {
+   "id": "skipped_today",
+   "label": "Skipped or swapped away",
+   "family": "personal",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "user.skippedToday",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "swap"
+   ],
+   "ui": "auto",
+   "data_ready": "user_data",
+   "notes": ""
+  },
+  {
+   "id": "has_note",
+   "label": "Has my note",
+   "family": "personal",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "user.note",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "favorites"
+   ],
+   "ui": "toggle",
+   "data_ready": "user_data",
+   "notes": ""
+  },
+  {
+   "id": "user_added",
+   "label": "Added by me",
+   "family": "personal",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "user.custom",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "toggle",
+   "data_ready": "user_data",
+   "notes": ""
+  },
+  {
+   "id": "in_plan",
+   "label": "In meal plan",
+   "family": "personal",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "user.inPlan",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "history"
+   ],
+   "ui": "toggle",
+   "data_ready": "user_data",
+   "notes": ""
+  },
+  {
+   "id": "pairs_with",
+   "label": "Goes well with",
+   "family": "pairing",
+   "type": "enum",
+   "operators": [
+    "any_of"
+   ],
+   "field": "pairings.main_id or side_id",
+   "applies_to": "dish",
+   "panes": [
+    "library",
+    "swap",
+    "today"
+   ],
+   "ui": "pick a dish",
+   "data_ready": "now",
+   "notes": "Main selected shows its sides, side selected shows its mains."
+  },
+  {
+   "id": "pair_confidence",
+   "label": "Pairing confidence",
+   "family": "pairing",
+   "type": "enum",
+   "operators": [
+    "any_of"
+   ],
+   "field": "pairings.confidence",
+   "applies_to": "dish",
+   "panes": [
+    "swap"
+   ],
+   "ui": "chips",
+   "data_ready": "now",
+   "notes": "Default high only.",
+   "values": [
+    "high",
+    "medium"
+   ]
+  },
+  {
+   "id": "has_pairing",
+   "label": "Has at least one pairing",
+   "family": "pairing",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "pairings.count",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "toggle",
+   "data_ready": "now",
+   "notes": ""
+  },
+  {
+   "id": "pairing_count",
+   "label": "Number of pairings",
+   "family": "pairing",
+   "type": "number",
+   "operators": [
+    "lt",
+    "lte",
+    "gt",
+    "gte",
+    "between",
+    "equals",
+    "is_null"
+   ],
+   "field": "pairings.count",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "advanced only",
+   "data_ready": "now",
+   "notes": ""
+  },
+  {
+   "id": "combo_category_rule",
+   "label": "Combination by category",
+   "family": "combo",
+   "type": "enum",
+   "operators": [
+    "any_of"
+   ],
+   "field": "main.category + side.category",
+   "applies_to": "dish",
+   "panes": [
+    "today"
+   ],
+   "ui": "pair of pickers",
+   "data_ready": "now",
+   "notes": "Example: main category sambar with side category poriyal."
+  },
+  {
+   "id": "combo_no_same_ingredient",
+   "label": "Avoid same main vegetable in both dishes",
+   "family": "combo",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "main.primary_ingredient != side.primary_ingredient",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "swap"
+   ],
+   "ui": "default on",
+   "data_ready": "now",
+   "notes": ""
+  },
+  {
+   "id": "combo_no_double_fried",
+   "label": "Avoid two fried dishes",
+   "family": "combo",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "not both fried",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "swap"
+   ],
+   "ui": "default on",
+   "data_ready": "now",
+   "notes": ""
+  },
+  {
+   "id": "combo_oil_budget",
+   "label": "Combined oil level",
+   "family": "combo",
+   "type": "ordinal",
+   "operators": [
+    "lte"
+   ],
+   "field": "main.oil + side.oil",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "swap"
+   ],
+   "ui": "slider",
+   "data_ready": "now",
+   "notes": "low=1, medium=2, high=3. Example: sum at most 4."
+  },
+  {
+   "id": "combo_same_region",
+   "label": "Keep same regional style",
+   "family": "combo",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "main.region == side.region",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "swap"
+   ],
+   "ui": "toggle",
+   "data_ready": "now",
+   "notes": ""
+  },
+  {
+   "id": "combo_nutrition",
+   "label": "Combined nutrition",
+   "family": "combo",
+   "type": "number",
+   "operators": [
+    "lt",
+    "lte",
+    "gt",
+    "gte",
+    "between",
+    "equals",
+    "is_null"
+   ],
+   "field": "sum of nutrition",
+   "applies_to": "dish",
+   "panes": [
+    "today",
+    "swap"
+   ],
+   "ui": "slider",
+   "data_ready": "recipe_data",
+   "notes": ""
+  },
+  {
+   "id": "combo_variety",
+   "label": "Different from yesterday",
+   "family": "combo",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "category not served yesterday",
+   "applies_to": "dish",
+   "panes": [
+    "today"
+   ],
+   "ui": "default on",
+   "data_ready": "user_data",
+   "notes": ""
+  },
+  {
+   "id": "source_license",
+   "label": "Source licence",
+   "family": "admin",
+   "type": "enum",
+   "operators": [
+    "any_of",
+    "none_of"
+   ],
+   "field": "source.license",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "admin only",
+   "data_ready": "now",
+   "notes": ""
+  },
+  {
+   "id": "has_flags",
+   "label": "Has review flags",
+   "family": "admin",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "flags beyond catalog_only",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "admin only",
+   "data_ready": "now",
+   "notes": ""
+  },
+  {
+   "id": "has_photo",
+   "label": "Has photo",
+   "family": "admin",
+   "type": "bool",
+   "operators": [
+    "is_true",
+    "is_false"
+   ],
+   "field": "photo",
+   "applies_to": "dish",
+   "panes": [
+    "library"
+   ],
+   "ui": "toggle",
+   "data_ready": "new_tags",
+   "notes": ""
+  }
+ ],
+ "sort_options": [
+  {
+   "id": "relevance",
+   "label": "Best match",
+   "note": "Exact name, then starts with, then word starts with, then contains, then alias, then fuzzy."
+  },
+  {
+   "id": "name_asc",
+   "label": "A to Z"
+  },
+  {
+   "id": "name_desc",
+   "label": "Z to A"
+  },
+  {
+   "id": "category",
+   "label": "By category"
+  },
+  {
+   "id": "oil_asc",
+   "label": "Lowest oil first"
+  },
+  {
+   "id": "last_served_asc",
+   "label": "Not served for longest"
+  },
+  {
+   "id": "last_served_desc",
+   "label": "Served most recently"
+  },
+  {
+   "id": "times_served_desc",
+   "label": "Most served"
+  },
+  {
+   "id": "times_served_asc",
+   "label": "Least served"
+  },
+  {
+   "id": "rating_desc",
+   "label": "Highest rated"
+  },
+  {
+   "id": "calories_asc",
+   "label": "Lowest calories",
+   "data_ready": "recipe_data"
+  },
+  {
+   "id": "protein_desc",
+   "label": "Highest protein",
+   "data_ready": "recipe_data"
+  },
+  {
+   "id": "time_asc",
+   "label": "Quickest",
+   "data_ready": "recipe_data"
+  },
+  {
+   "id": "pair_confidence",
+   "label": "Best pairing first"
+  },
+  {
+   "id": "random",
+   "label": "Surprise me",
+   "note": "Seeded so the list does not jump on every rotation."
+  }
+ ],
+ "group_by": [
+  "none",
+  "category",
+  "subcategory",
+  "role",
+  "meal_type",
+  "method",
+  "oil_level",
+  "region",
+  "primary_ingredient",
+  "ingredient_family",
+  "first_letter",
+  "last_served_bucket"
+ ],
+ "logic": {
+  "within_one_filter": "OR for any_of, AND for all_of, NOT for none_of",
+  "between_filters": "AND",
+  "advanced": "nested groups with AND, OR, NOT up to depth 3"
+ }
+}

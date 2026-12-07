@@ -1,0 +1,409 @@
+[
+ {
+  "id": "sambar",
+  "label": "Sambar",
+  "role": "main",
+  "dish_count": 9,
+  "subcategories": [
+   {
+    "id": "sambar",
+    "label": "Sambar",
+    "dish_count": 9
+   }
+  ]
+ },
+ {
+  "id": "rasam",
+  "label": "Rasam",
+  "role": "main",
+  "dish_count": 9,
+  "subcategories": [
+   {
+    "id": "rasam",
+    "label": "Rasam",
+    "dish_count": 9
+   }
+  ]
+ },
+ {
+  "id": "kuzhambu",
+  "label": "Kuzhambu and Rice Gravies",
+  "role": "main",
+  "dish_count": 14,
+  "subcategories": [
+   {
+    "id": "kuzhambu",
+    "label": "Kuzhambu and Rice Gravies",
+    "dish_count": 14
+   }
+  ]
+ },
+ {
+  "id": "dal",
+  "label": "Dal and Pappu",
+  "role": "main",
+  "dish_count": 10,
+  "subcategories": [
+   {
+    "id": "dal",
+    "label": "Dal and Pappu",
+    "dish_count": 10
+   }
+  ]
+ },
+ {
+  "id": "variety_rice",
+  "label": "Variety Rice",
+  "role": "main",
+  "dish_count": 21,
+  "subcategories": [
+   {
+    "id": "variety_rice",
+    "label": "Mixed Rice",
+    "dish_count": 19
+   },
+   {
+    "id": "curd_rice",
+    "label": "Curd Rice",
+    "dish_count": 1
+   },
+   {
+    "id": "sambar_rice",
+    "label": "Sambar Rice",
+    "dish_count": 1
+   }
+  ]
+ },
+ {
+  "id": "biryani_pulao",
+  "label": "Biryani and Pulao",
+  "role": "main",
+  "dish_count": 6,
+  "subcategories": [
+   {
+    "id": "biryani_pulao",
+    "label": "Biryani and Pulao",
+    "dish_count": 6
+   }
+  ]
+ },
+ {
+  "id": "khichdi_pongal",
+  "label": "Khichdi and Pongal",
+  "role": "main",
+  "dish_count": 4,
+  "subcategories": [
+   {
+    "id": "khichdi",
+    "label": "Khichdi",
+    "dish_count": 2
+   },
+   {
+    "id": "pongal",
+    "label": "Pongal",
+    "dish_count": 2
+   }
+  ]
+ },
+ {
+  "id": "idli",
+  "label": "Idli",
+  "role": "main",
+  "dish_count": 3,
+  "subcategories": [
+   {
+    "id": "idli",
+    "label": "Idli",
+    "dish_count": 3
+   }
+  ]
+ },
+ {
+  "id": "dosa_family",
+  "label": "Dosa, Uttapam and Adai",
+  "role": "main",
+  "dish_count": 15,
+  "subcategories": [
+   {
+    "id": "dosa",
+    "label": "Dosa",
+    "dish_count": 9
+   },
+   {
+    "id": "uttapam",
+    "label": "Uttapam",
+    "dish_count": 2
+   },
+   {
+    "id": "adai",
+    "label": "Adai and Chilla",
+    "dish_count": 4
+   }
+  ]
+ },
+ {
+  "id": "kerala_tiffin",
+  "label": "Kerala Tiffins",
+  "role": "main",
+  "dish_count": 5,
+  "subcategories": [
+   {
+    "id": "kerala_steamed",
+    "label": "Puttu, Appam and Idiyappam",
+    "dish_count": 4
+   },
+   {
+    "id": "parotta",
+    "label": "Parotta",
+    "dish_count": 1
+   }
+  ]
+ },
+ {
+  "id": "bread",
+  "label": "Rotis, Parathas and Poori",
+  "role": "main",
+  "dish_count": 15,
+  "subcategories": [
+   {
+    "id": "flatbread",
+    "label": "Roti and Chapati",
+    "dish_count": 6
+   },
+   {
+    "id": "paratha",
+    "label": "Paratha and Thepla",
+    "dish_count": 8
+   },
+   {
+    "id": "puri",
+    "label": "Poori",
+    "dish_count": 1
+   }
+  ]
+ },
+ {
+  "id": "upma_sevai",
+  "label": "Upma and Sevai",
+  "role": "main",
+  "dish_count": 9,
+  "subcategories": [
+   {
+    "id": "upma",
+    "label": "Upma and Kichadi",
+    "dish_count": 6
+   },
+   {
+    "id": "sevai",
+    "label": "Sevai",
+    "dish_count": 3
+   }
+  ]
+ },
+ {
+  "id": "millet_meal",
+  "label": "Millet Meals",
+  "role": "main",
+  "dish_count": 1,
+  "subcategories": [
+   {
+    "id": "ragi_mudde",
+    "label": "Ragi Mudde",
+    "dish_count": 1
+   }
+  ]
+ },
+ {
+  "id": "poriyal",
+  "label": "Poriyal, Thoran and Usili",
+  "role": "side",
+  "dish_count": 49,
+  "subcategories": [
+   {
+    "id": "poriyal",
+    "label": "Poriyal",
+    "dish_count": 40
+   },
+   {
+    "id": "thoran",
+    "label": "Thoran",
+    "dish_count": 4
+   },
+   {
+    "id": "usili",
+    "label": "Usili",
+    "dish_count": 3
+   },
+   {
+    "id": "podimas",
+    "label": "Podimas",
+    "dish_count": 2
+   }
+  ]
+ },
+ {
+  "id": "roast_fry",
+  "label": "Roasts and Fries",
+  "role": "side",
+  "dish_count": 9,
+  "subcategories": [
+   {
+    "id": "fry",
+    "label": "Roasts and Fries",
+    "dish_count": 7
+   },
+   {
+    "id": "egg_fry",
+    "label": "Egg Fries",
+    "dish_count": 2
+   }
+  ]
+ },
+ {
+  "id": "dry_curry",
+  "label": "Dry Curries and Sabzi",
+  "role": "side",
+  "dish_count": 18,
+  "subcategories": [
+   {
+    "id": "dry_curry",
+    "label": "Dry Curries and Sabzi",
+    "dish_count": 18
+   }
+  ]
+ },
+ {
+  "id": "kootu",
+  "label": "Kootu and Masiyal",
+  "role": "side",
+  "dish_count": 16,
+  "subcategories": [
+   {
+    "id": "kootu",
+    "label": "Kootu",
+    "dish_count": 15
+   },
+   {
+    "id": "masiyal",
+    "label": "Masiyal",
+    "dish_count": 1
+   }
+  ]
+ },
+ {
+  "id": "kerala_curry",
+  "label": "Kerala Curries",
+  "role": "side",
+  "dish_count": 4,
+  "subcategories": [
+   {
+    "id": "kerala_curry",
+    "label": "Avial, Olan, Erissery and Stew",
+    "dish_count": 4
+   }
+  ]
+ },
+ {
+  "id": "pachadi",
+  "label": "Pachadi",
+  "role": "side",
+  "dish_count": 7,
+  "subcategories": [
+   {
+    "id": "pachadi",
+    "label": "Pachadi",
+    "dish_count": 7
+   }
+  ]
+ },
+ {
+  "id": "raita_salad",
+  "label": "Raita and Salads",
+  "role": "side",
+  "dish_count": 12,
+  "subcategories": [
+   {
+    "id": "raita",
+    "label": "Raita",
+    "dish_count": 7
+   },
+   {
+    "id": "salad",
+    "label": "Salads and Kosambari",
+    "dish_count": 5
+   }
+  ]
+ },
+ {
+  "id": "chutney",
+  "label": "Chutney and Thuvaiyal",
+  "role": "side",
+  "dish_count": 21,
+  "subcategories": [
+   {
+    "id": "chutney",
+    "label": "Chutney",
+    "dish_count": 13
+   },
+   {
+    "id": "thogayal",
+    "label": "Thuvaiyal and Thogayal",
+    "dish_count": 8
+   }
+  ]
+ },
+ {
+  "id": "gravy",
+  "label": "Gravies for Roti and Tiffin",
+  "role": "side",
+  "dish_count": 15,
+  "subcategories": [
+   {
+    "id": "gravy",
+    "label": "Gravies for Roti",
+    "dish_count": 12
+   },
+   {
+    "id": "tiffin_gravy",
+    "label": "Gravies for Tiffin",
+    "dish_count": 3
+   }
+  ]
+ },
+ {
+  "id": "legume_curry",
+  "label": "Legume Curries",
+  "role": "side",
+  "dish_count": 7,
+  "subcategories": [
+   {
+    "id": "legume_masala",
+    "label": "Chana, Rajma and Other Legume Curries",
+    "dish_count": 7
+   }
+  ]
+ },
+ {
+  "id": "pickle_papad",
+  "label": "Pickles, Papad and Crisps",
+  "role": "side",
+  "dish_count": 9,
+  "subcategories": [
+   {
+    "id": "pickle",
+    "label": "Pickles",
+    "dish_count": 5
+   },
+   {
+    "id": "papad",
+    "label": "Papad",
+    "dish_count": 2
+   },
+   {
+    "id": "vathal",
+    "label": "Vathal and Fried Chillies",
+    "dish_count": 2
+   }
+  ]
+ }
+]
