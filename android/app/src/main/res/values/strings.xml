@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Home Cooking</string>
+    <string name="tab_today">Today</string>
+    <string name="tab_all">All</string>
+    <string name="tab_favorites">Favorites</string>
+    <string name="today_title">Today\'s suggestions</string>
+    <string name="all_title">All combinations</string>
+    <string name="favorites_title">Favorite combinations</string>
+    <string name="coming_soon">Coming soon</string>
+</resources>
